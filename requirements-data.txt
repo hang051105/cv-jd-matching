@@ -1,0 +1,4 @@
+-r requirements-dev.txt
+pyarrow==20.0.0
+scikit-learn==1.7.2
+openpyxl

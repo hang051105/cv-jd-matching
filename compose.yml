@@ -1,0 +1,124 @@
+services:
+  mongodb:
+    image: mongo:8.0
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${MONGO_HOST_PORT:-27018}:27017"
+    volumes:
+      - mongodb_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "quit(db.adminCommand({ping:1}).ok ? 0 : 1)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+  reference-init:
+    build:
+      context: .
+      target: production
+    command:
+      - sh
+      - -ec
+      - |
+        python -m scripts.bootstrap_release --if-needed
+        if [ "$$SEMANTIC_ENABLED" = "true" ]; then
+          if [ "$$SEMANTIC_OFFLINE" = "true" ]; then
+            python -m scripts.prepare_semantic_model --cache-dir /app/.cache/huggingface --offline
+          else
+            python -m scripts.prepare_semantic_model --cache-dir /app/.cache/huggingface
+          fi
+        fi
+    environment:
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: ${MONGO_DB_NAME:-cv_jd_matching}
+      SEMANTIC_ENABLED: ${SEMANTIC_ENABLED:-true}
+      SEMANTIC_OFFLINE: ${SEMANTIC_OFFLINE:-false}
+    volumes:
+      - semantic_cache:/app/.cache/huggingface
+    depends_on:
+      mongodb:
+        condition: service_healthy
+  backend:
+    init: true
+    restart: unless-stopped
+    build:
+      context: .
+      target: production
+    environment:
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB_NAME: ${MONGO_DB_NAME:-cv_jd_matching}
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in .env (at least 32 bytes)}
+      JWT_EXPIRE_MINUTES: ${JWT_EXPIRE_MINUTES:-60}
+      LANGUAGE_CONVERSION_VERSION: ${LANGUAGE_CONVERSION_VERSION:-1.0.0}
+      UPLOAD_DIR: /app/uploads
+      PROCESSING_WORKERS: ${PROCESSING_WORKERS:-4}
+      PROCESSING_TASK_PROCESSES: ${PROCESSING_TASK_PROCESSES:-1}
+      PROCESSING_TASK_TIMEOUT_SECONDS: ${PROCESSING_TASK_TIMEOUT_SECONDS:-300}
+      PROCESSING_TASK_MAX_RSS_MB: ${PROCESSING_TASK_MAX_RSS_MB:-1536}
+      PARSER_TIMEOUT_SECONDS: ${PARSER_TIMEOUT_SECONDS:-60}
+      SEMANTIC_TIMEOUT_SECONDS: ${SEMANTIC_TIMEOUT_SECONDS:-120}
+      SEMANTIC_PROCESS_ISOLATION: ${SEMANTIC_PROCESS_ISOLATION:-true}
+      AUTH_RATE_LIMIT: ${AUTH_RATE_LIMIT:-30}
+      PUBLIC_APPLY_RATE_LIMIT: ${PUBLIC_APPLY_RATE_LIMIT:-60}
+      REGISTRATION_RATE_LIMIT: ${REGISTRATION_RATE_LIMIT:-5}
+      TRACKING_RATE_LIMIT: ${TRACKING_RATE_LIMIT:-120}
+      MAX_PENDING_TASKS: ${MAX_PENDING_TASKS:-1000}
+      TRUSTED_PROXY_NETWORKS: ${TRUSTED_PROXY_NETWORKS:-127.0.0.1/32,172.16.0.0/12}
+      LEGACY_UPLOAD_ROOT: ${LEGACY_UPLOAD_ROOT:-}
+      SEMANTIC_ENABLED: ${SEMANTIC_ENABLED:-true}
+      OCR_ENABLED: ${OCR_ENABLED:-true}
+      # Normal recruiter extraction retains unresolved requirements for review.
+      # Experiments opt into automatic projection explicitly.
+      JD_AUTOMATIC_INTERPRETATION: ${JD_AUTOMATIC_INTERPRETATION:-false}
+      SEMANTIC_MODEL_NAME: ${SEMANTIC_MODEL_NAME:-paraphrase-multilingual-MiniLM-L12-v2}
+      SEMANTIC_MIN_SIMILARITY: ${SEMANTIC_MIN_SIMILARITY:-0.35}
+      SEMANTIC_MATCH_MIN_SIMILARITY: ${SEMANTIC_MATCH_MIN_SIMILARITY:-0.65}
+      SEMANTIC_OFFLINE: ${SEMANTIC_OFFLINE:-false}
+      SEMANTIC_CACHE_DIR: /app/.cache/huggingface
+    ports:
+      - "127.0.0.1:${BACKEND_HOST_PORT:-8000}:8000"
+    volumes:
+      - ${UPLOAD_HOST_DIR:-./uploads}:/app/uploads
+      - semantic_cache:/app/.cache/huggingface
+    depends_on:
+      reference-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready', timeout=4).close()"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 120s
+  frontend:
+    restart: unless-stopped
+    build:
+      context: ./frontend
+      args:
+        VITE_ADMIN_CONTACT_EMAIL: ${VITE_ADMIN_CONTACT_EMAIL:-}
+    ports:
+      - "127.0.0.1:${FRONTEND_HOST_PORT:-5173}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/api/health/ready"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+  backend-tests:
+    profiles: [test]
+    build:
+      context: .
+      target: test
+    network_mode: none
+  frontend-tests:
+    profiles: [test]
+    build:
+      context: ./frontend
+      target: build
+    command: ["npm", "test"]
+    network_mode: none
+volumes:
+  mongodb_data:
+  semantic_cache:
+

@@ -1,0 +1,115 @@
+Mô tả công việc
+1. Sứ mệnh của vị trí
+Bạn không chỉ phát triển tính năng. Bạn là người làm chủ kỹ thuật của một hệ thống quan trọng, nâng tầm đội ngũ xung quanh mình và mang tư duy AI-first vào cách Evotek xây dựng phần mềm. Lộ trình kỳ vọng (tùy năng lực và đóng góp thực tế):
+
+Giai đoạn
+
+Bạn sẽ đạt được
+
+0 – 6 tháng
+
+Làm chủ kiến trúc và nghiệp vụ của một hệ thống lõi; trở thành “người kỹ thuật được tin cậy” của dự án.
+
+6 – 12 tháng
+
+Dẫn dắt một module/nhóm nhỏ; chủ trì code review, thiết lập chuẩn kỹ thuật và mentor các thành viên trẻ.
+
+12 – 24 tháng
+
+Sẵn sàng cho vai trò Senior/Tech Lead: tham gia thiết kế giải pháp, xây dựng đội ngũ và dẫn dắt các sáng kiến công nghệ, AI mới.
+2. Bạn sẽ làm gì
+
+● Xây dựng hệ thống lớn: thiết kế và phát triển full-stack (Front-end + Back-end) cho các hệ thống nghiệp vụ lõi trong Ngân hàng, Tài chính, Chứng khoán, Viễn thông.
+
+● Giải bài toán khó: cùng Dev Lead/Solution Architect thiết kế kiến trúc, API, mô hình dữ liệu; xử lý các vấn đề về hiệu năng, an toàn thông tin, tính sẵn sàng cao.
+
+● Biến nghiệp vụ thành giải pháp: phối hợp với BA/PM/QA và team khách hàng, phân tích yêu cầu và đề xuất phương án kỹ thuật tối ưu.
+
+● Dẫn dắt & đào tạo: code review, xây dựng coding convention, mentor thành viên junior, tổ chức chia sẻ kiến thức và tham gia phỏng vấn, xây dựng đội ngũ.
+
+● Làm việc theo cách AI-first: ứng dụng các công cụ AI (GitHub Copilot, Cursor, ChatGPT, Claude...) vào thiết kế, lập trình, kiểm thử, review và viết tài liệu — đồng thời lan tỏa cách làm hiệu quả cho cả team.
+
+● Đề xuất và hiện thực hóa ý tưởng: chủ động đưa ra sáng kiến cải tiến kỹ thuật, ý tưởng ứng dụng Agentic AI vào sản phẩm/dự án của Evotek và khách hàng.
+
+Yêu cầu ứng viên
+3. Chúng tôi tìm kiếm bạn nếu
+
+3.1 Bạn có nền tảng kỹ thuật vững
+
+● Tốt nghiệp Đại học chuyên ngành Công nghệ thông tin hoặc ngành liên quan.
+
+● Từ 3 năm kinh nghiệm phát triển phần mềm, trong đó có kinh nghiệm thực tế ở vai trò Fullstack (hoặc Front-end + Back-end).
+
+● Thành thạo tối thiểu 1 ngôn ngữ Back-end (Java, Node.js, .NET, Python, Go...) và 1 Front-end framework (React, Vue, Angular...); đọc hiểu và làm việc được với stack khác ngoài stack sở trường.
+
+● Kiến thức nền tảng chắc chắn: cấu trúc dữ liệu & giải thuật, OOP, design pattern, clean code, RESTful API, SQL/NoSQL, Git và CI/CD.
+
+3.2 Bạn hiểu cách hệ thống lớn vận hành
+
+● Đã tham gia xây dựng/vận hành hệ thống có quy mô lớn, nhiều người dùng hoặc nghiệp vụ phức tạp; hoặc có kiến thức vững về system design: microservices, message queue (Kafka, RabbitMQ...), caching (Redis...), khả năng mở rộng và tính sẵn sàng cao.
+
+● Có kinh nghiệm với Docker/Kubernetes, cloud (AWS/GCP/Azure); hiểu biết về bảo mật ứng dụng và tối ưu hiệu năng.
+
+● Điểm cộng: từng làm việc với domain Ngân hàng, Tài chính, Chứng khoán, Bảo hiểm hoặc Viễn thông.
+
+3.3 Bạn làm việc cùng AI mỗi ngày
+
+● Sử dụng thành thạo các công cụ AI trong công việc hằng ngày và biết kiểm soát chất lượng đầu ra của AI: review, kiểm thử, bảo mật dữ liệu — đặc biệt quan trọng trong môi trường tài chính.
+
+● Điểm cộng: đã thử nghiệm tích hợp LLM API, RAG, AI Agent hoặc tự xây dựng công cụ AI phục vụ công việc.
+
+3.4 Bạn là một “builder” có tầm nhìn
+
+● Đã từng hoặc thực sự muốn dẫn dắt, đào tạo và xây dựng đội ngũ; thích chia sẻ kiến thức và nhìn thấy người khác trưởng thành.
+
+● Mong muốn phát triển sâu về công nghệ, tự học không ngừng và không ngại những bài toán chưa có lời giải sẵn.
+
+● Giàu tham vọng, nhiều ý tưởng, tư duy làm chủ (ownership); giao tiếp rõ ràng và đủ tự tin trao đổi với khách hàng.
+
+● Điểm cộng lớn: có side project, sản phẩm cá nhân, từng tham gia startup/hackathon hoặc đang ấp ủ ý tưởng khởi nghiệp của riêng mình.
+4. Mô hình làm việc:
+● Onsite theo team: làm việc trực tiếp tại khách hàng theo đội dự án, có PM/Leader của Evotek quản lý và hỗ trợ xuyên suốt — tiếp cận hệ thống và nghiệp vụ thực tế rất nhanh.
+
+● Dự án Package: làm việc cùng team Evotek dưới sự quản lý trực tiếp của PM/Leader, phối hợp và hỗ trợ nội bộ chặt chẽ.
+
+● Mô hình được sắp xếp dựa trên nhu cầu dự án và định hướng phát triển của bạn — hãy chia sẻ mong muốn của mình khi trao đổi.
+
+● Thứ 2 – Thứ 6, giờ hành chính; một số dự án onsite linh hoạt theo lịch khách hàng. Trường hợp làm sáng Thứ 7 được hưởng đầy đủ chế độ theo chính sách công ty.
+
+● OT (nếu có) phát sinh theo giai đoạn dự án, được ghi nhận đầy đủ và tính theo chính sách công ty, đúng Luật Lao động — không có OT “ngầm”.
+
+
+Quyền lợi ứng viên
+Thu nhập xứng đáng
+
+● Upto 40.000.000 VND/tháng — Evotek không áp dụng khung lương cứng; mức đãi ngộ được trao đổi theo năng lực, kinh nghiệm và kỳ vọng thực tế của bạn.
+
+● Thưởng tháng lương thứ 13, thưởng KPI theo hiệu quả công việc; thưởng tiền mặt/quà sinh nhật, lễ, Tết.
+
+● Review lương 02 lần/năm — thành tích nổi bật có thể được xét tăng lương sớm hơn kỳ định kỳ.
+
+● Thử việc 02 tháng; một số dự án ký hợp đồng chính thức ngay, hưởng đầy đủ lương và BHXH từ ngày đầu.
+
+Tăng tốc sự nghiệp
+
+● Lộ trình rõ ràng: Middle → Senior → Tech Lead → Solution Architect.
+
+● Học trực tiếp từ Dev Lead và Solution Architect qua các bài toán thực chiến về hiệu năng, an toàn thông tin, nghiệp vụ tài chính phức tạp.
+
+● Cơ hội tham gia các dự án Agentic AI và mở rộng sang hướng AI khi bạn sẵn sàng.
+
+● Một profile đáng giá: kinh nghiệm xây dựng hệ thống lõi cho những doanh nghiệp hàng đầu Việt Nam.
+
+Chăm sóc toàn diện
+
+● BHXH, BHYT, BHTN đầy đủ; bảo hiểm sức khỏe cao cấp BIC.
+
+● Phụ cấp ăn trưa, gửi xe theo chính sách từng dự án/thời điểm; nhân sự onsite có thêm phụ cấp onsite và phụ cấp đi lại tùy dự án.
+
+● Nghỉ mát, team building và các hoạt động gắn kết nội bộ.
+
+Địa điểm và thời gian
+Địa điểm làm việc
+Hà Nội: Tòa nhà Kim Hoàn, ngõ 19 Duy Tân, Phường Cầu Giấy (Phường Cầu Giấy thuộc quận Cầu Giấy cũ)
+Thời gian làm việc
+Thứ 2 - Thứ 6 (từ 08:30 đến 17:30)

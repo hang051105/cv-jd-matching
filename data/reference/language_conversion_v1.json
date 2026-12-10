@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "status": "PUBLISHED",
+  "source": "User-approved production v1: official IELTS overall-band CEFR guidance and ETS TOEIC Listening/Reading CEFR section cut scores; total-score estimates are a project policy, not section-level equivalence.",
+  "references": [
+    "https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr",
+    "https://ielts.org/news-and-insights/finding-the-right-english-proficiency-test-for-you",
+    "https://www.ets.org/pdfs/toeic/toeic-mapping-cefr-reference.pdf"
+  ],
+  "provenance": {
+    "approval": "Explicit user-approved production Language Conversion artifact v1",
+    "version_namespace": "language_conversion_tables; independent of taxonomy version",
+    "scope": ["IELTS_OVERALL", "TOEIC_LISTENING_READING_TOTAL"],
+    "ielts": {
+      "reference": "https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr",
+      "range_reference": "https://ielts.org/news-and-insights/finding-the-right-english-proficiency-test-for-you",
+      "interpretation": "Overall band only, not individual Listening/Reading/Writing/Speaking scores. CEFR alignment is guidance, not exact equivalence of examinations.",
+      "unmapped": "Scores below 4.0 and gaps between the approved intervals have no mapping in v1."
+    },
+    "toeic": {
+      "reference": "https://www.ets.org/pdfs/toeic/toeic-mapping-cefr-reference.pdf",
+      "method": "Total minimum score estimates derived by summing official Listening and Reading minimum cut scores at each CEFR level; upper boundaries follow the next total minimum.",
+      "listening_minimums": {"A1": 60, "A2": 110, "B1": 275, "B2": 400, "C1": 490},
+      "reading_minimums": {"A1": 60, "A2": 115, "B1": 275, "B2": 385, "C1": 455},
+      "total_minimum_estimates": {"A1": 120, "A2": 225, "B1": 550, "B2": 785, "C1": 945},
+      "limitations": "ETS provides separate Listening/Reading levels; use individual levels when section data is available. A total threshold does not prove both sections meet that CEFR level. ETS treats cut scores as guidelines. The Reading C1 cut score has a lower panel-agreement caveat in the source.",
+      "source_scope": "Use ETS section cut scores for TOEIC; do not import TOEIC totals from the IELTS comparison article.",
+      "increments": "ETS reports section scores in five-point increments. This artifact does not introduce a new score-increment validation rule into the numeric matching domain.",
+      "unmapped": "Below 120 and above 990 are unmapped; no C2 mapping for TOEIC Listening and Reading."
+    },
+    "unsupported": "TOEFL, PTE, other test types and unapproved generic-name aliases have no CEFR mapping in v1. No semantic/model inference fills a missing mapping.",
+    "naming": "No implicit IELTS -> IELTS_OVERALL or TOEIC -> TOEIC_LISTENING_READING_TOTAL alias. Test/score-type resolution needs an explicit approved rule.",
+    "immutability": "Published content must never be overwritten; changed content requires a separately approved new version."
+  },
+  "mappings": [
+    {"test_name": "IELTS_OVERALL", "min_score": 4.0, "max_score": 5.0, "min_inclusive": true, "max_inclusive": true, "cefr_level": "B1"},
+    {"test_name": "IELTS_OVERALL", "min_score": 5.5, "max_score": 6.5, "min_inclusive": true, "max_inclusive": true, "cefr_level": "B2"},
+    {"test_name": "IELTS_OVERALL", "min_score": 7.0, "max_score": 8.0, "min_inclusive": true, "max_inclusive": true, "cefr_level": "C1"},
+    {"test_name": "IELTS_OVERALL", "min_score": 8.5, "max_score": 9.0, "min_inclusive": true, "max_inclusive": true, "cefr_level": "C2"},
+    {"test_name": "TOEIC_LISTENING_READING_TOTAL", "min_score": 120, "max_score": 225, "min_inclusive": true, "max_inclusive": false, "cefr_level": "A1"},
+    {"test_name": "TOEIC_LISTENING_READING_TOTAL", "min_score": 225, "max_score": 550, "min_inclusive": true, "max_inclusive": false, "cefr_level": "A2"},
+    {"test_name": "TOEIC_LISTENING_READING_TOTAL", "min_score": 550, "max_score": 785, "min_inclusive": true, "max_inclusive": false, "cefr_level": "B1"},
+    {"test_name": "TOEIC_LISTENING_READING_TOTAL", "min_score": 785, "max_score": 945, "min_inclusive": true, "max_inclusive": false, "cefr_level": "B2"},
+    {"test_name": "TOEIC_LISTENING_READING_TOTAL", "min_score": 945, "max_score": 990, "min_inclusive": true, "max_inclusive": true, "cefr_level": "C1"}
+  ]
+}

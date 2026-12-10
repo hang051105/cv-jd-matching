@@ -1,0 +1,34 @@
+[
+  {
+    "id": "vietjobs",
+    "revision": "ea140511b77935704e93d21c2973b72f46d48902",
+    "url": "https://huggingface.co/datasets/dinhieufam/VietJobs/resolve/ea140511b77935704e93d21c2973b72f46d48902/VietJobs.csv",
+    "sha256": "85862b06fda4e814fe0c1d8622f173d189c92758345f77df16d1232d0c49d477",
+    "format": "csv",
+    "title_field": "job_title",
+    "text_fields": ["description", "requirements_text"],
+    "license_note": "No license card in repository metadata checked 2026-09-11; retain source attribution, local research only pending verification."
+  },
+  {
+    "id": "it_job_posting",
+    "revision": "6af3d7cb7fbd05dcff7962fd40f85a20129fc9ac",
+    "url": "https://raw.githubusercontent.com/SonPhatTranDeveloper/IT-Job-Posting/6af3d7cb7fbd05dcff7962fd40f85a20129fc9ac/job_descriptions.csv",
+    "sha256": "68c70420d9a12381a5731f0dbee1cc2b4d2123a94882eb95bd0104a1201e8b69",
+    "format": "csv",
+    "title_field": "title",
+    "text_fields": ["description"],
+    "url_field": "job_url",
+    "license_note": "README: educational purpose only; standard license not verified. LLM-derived fields are not used."
+  },
+  {
+    "id": "tinix",
+    "revision": "679c3a17347ff6ce769d9bf510c122a087493cf6",
+    "url": "https://huggingface.co/datasets/tinixai/vietnamese-job-descriptions/resolve/679c3a17347ff6ce769d9bf510c122a087493cf6/data.parquet",
+    "sha256": "4d5e11b58490edc40900386986de71e844cd9f0f3a5fc714418747f66462f834",
+    "format": "parquet",
+    "title_field": "job_title",
+    "text_fields": ["job_description", "requirements"],
+    "id_field": "id",
+    "license_note": "Dataset card: CC BY-NC 4.0. No original per-job URL in supplied schema."
+  }
+]

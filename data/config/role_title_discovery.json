@@ -1,0 +1,17 @@
+{
+  "version": "title-discovery-seeds-v1",
+  "rules": [
+    {"rule_id": "backend_phrase", "candidate_group": "BACKEND", "strength": "STRONG", "phrases": ["backend", "back-end", "back end", "server-side developer", "server side developer"]},
+    {"rule_id": "frontend_phrase", "candidate_group": "FRONTEND", "strength": "STRONG", "phrases": ["frontend", "front-end", "front end", "react developer", "reactjs developer", "angular developer", "vue developer", "vuejs developer", "ui developer"]},
+    {"rule_id": "fullstack_phrase", "candidate_group": "FULLSTACK", "strength": "STRONG", "phrases": ["fullstack", "full-stack", "full stack"]},
+    {"rule_id": "business_analyst_phrase", "candidate_group": "BUSINESS_ANALYST", "strength": "STRONG", "phrases": ["business analyst", "business analysis", "business systems analyst", "business system analyst", "it business analyst", "technical business analyst"]},
+    {"rule_id": "coordinated_business_data", "candidate_group": "BUSINESS_ANALYST", "strength": "STRONG", "pattern": "business\\s*(?:/|&|and)\\s*data\\s+analyst"},
+    {"rule_id": "data_analyst_phrase", "candidate_group": "DATA_ANALYST", "strength": "STRONG", "phrases": ["data analyst", "bi analyst", "business intelligence analyst", "data analytics analyst", "reporting analyst"]},
+    {"rule_id": "software_testing_phrase", "candidate_group": "QA_QC_TEST", "strength": "STRONG", "phrases": ["software tester", "tester", "manual tester", "automation tester", "qa engineer", "qa tester", "quality assurance engineer", "software qa", "software test engineer", "qa automation"], "exclude_pattern": "manufacturing|construction|food|pharma(?:ceutical)?|industrial"},
+    {"rule_id": "qa_title_without_software_context", "candidate_group": "QA_QC_TEST", "strength": "POSSIBLE", "phrases": ["qa", "qc", "qa/qc", "qc engineer", "quality control", "test engineer", "quality assurance engineer"]},
+    {"rule_id": "industrial_testing_context", "candidate_group": "QA_QC_TEST", "strength": "AMBIGUOUS", "pattern": "(?:qa|qc|tester|test engineer|quality assurance|quality control)", "require_pattern": "manufacturing|construction|food|pharma(?:ceutical)?|industrial"},
+    {"rule_id": "ba_acronym", "candidate_group": "BUSINESS_ANALYST", "strength": "POSSIBLE", "phrases": ["ba"]},
+    {"rule_id": "bi_acronym", "candidate_group": "DATA_ANALYST", "strength": "POSSIBLE", "phrases": ["bi"]},
+    {"rule_id": "generic_title", "candidate_group": null, "strength": "POSSIBLE", "phrases": ["developer", "software engineer", "engineer", "system analyst", "systems analyst", "analyst"], "exclude_pattern": "financial analyst|risk analyst|investment analyst|marketing analyst|security analyst|data scientist|data engineer|machine learning engineer|ai engineer|llm engineer|mobile developer|security engineer|system administrator|network engineer|product manager|scrum master|game developer|embedded developer|devops|ui/ux designer|ux designer|graphic designer"}
+  ]
+}

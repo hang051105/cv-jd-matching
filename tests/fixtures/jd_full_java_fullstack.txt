@@ -1,0 +1,13 @@
+5 years of experience in Java Full Stack development
+Experience in financial services (insurance or banking) digital channel development
+Strong experience with Java, Spring, and Spring Boot for back-end development
+Experience with front-end technologies such as JavaScript, HTML5, CSS, and at least one modern framework (React, Vue, or Angular)
+Hands-on experience in RESTful API design and integration
+Experience in RDBMS-based system design and development
+Business-level English communication skills (mandatory)
+Proficiency in English (Toeic 700+, business communication), sufficient for business discussions, technical meetings, and documentation
+Experience working in global or multicultural collaboration environments.
+Domain knowledge of insurance digital channels, such as online policy enrollment, application, and customer portals
+Experience handling high-traffic systems or global service platforms
+Experience with Microservices Architecture and cloud platforms (AWS, Azure, or GCP)
+Understanding of CI/CD pipelines and DevOps environments

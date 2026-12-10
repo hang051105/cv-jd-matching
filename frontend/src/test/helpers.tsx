@@ -1,0 +1,3 @@
+import {render} from '@testing-library/react';import {MemoryRouter} from 'react-router-dom';import {vi} from 'vitest';import {AuthProvider} from '../auth';import {App} from '../App';import {api} from '../api/services';import {TOKEN_KEY} from '../api/client';import {user,job} from './fixtures';import type {User} from '../api/types';
+export function app(path:string,actor:User|null=user){if(actor){sessionStorage.setItem(TOKEN_KEY,'test-token');vi.spyOn(api,'me').mockResolvedValue(actor);}vi.spyOn(api,'jobs').mockResolvedValue([job]);return render(<MemoryRouter initialEntries={[path]}><AuthProvider><App/></AuthProvider></MemoryRouter>);}
+

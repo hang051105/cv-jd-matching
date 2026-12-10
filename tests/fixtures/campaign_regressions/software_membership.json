@@ -1,0 +1,940 @@
+{
+  "origin": "artifacts\\jd-finalization-20261028\\taxonomy-review.json",
+  "purpose": "Reviewed class membership and bounded historical inventory dispositions; inventory completeness is not runtime coverage.",
+  "software_membership_decisions": [
+    {
+      "canonical": "Matplotlib",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Seaborn",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Bokeh",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Plotly",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Chart.js",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "D3.js",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Google Charts",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Highcharts",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "ggplot2 qplot",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Looker",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Spotfire",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Sisense",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "QlikView",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "SQL Server Analysis Services (SSAS)",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "SQL Server Reporting Services (SSRS)",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Power Pivot",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Adobe Analytics",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Mixpanel",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Mode Analytics",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Yellowfin",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "MicroStrategy",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "JasperReports",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Weka",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "RapidMiner",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "SAP BusinessObjects",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "SAP Crystal Reports",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "SAP Lumira",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "SAS Enterprise Miner",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "SAS/STAT",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Oracle Reports",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Oracle Transactional Business Intelligence",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Oracle Business Intelligence Enterprise Edition (OBIEE)",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "WebFOCUS",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Stripe Sigma",
+      "parent": "Data Analysis Software"
+    },
+    {
+      "canonical": "Oracle Hyperion Planning",
+      "parent": "Financial Software"
+    },
+    {
+      "canonical": "Oracle Hyperion Financial Management",
+      "parent": "Financial Software"
+    },
+    {
+      "canonical": "Oracle EPBCS",
+      "parent": "Financial Software"
+    },
+    {
+      "canonical": "Oracle FCCS",
+      "parent": "Financial Software"
+    },
+    {
+      "canonical": "IBM Planning Analytics (TM1)",
+      "parent": "Financial Software"
+    },
+    {
+      "canonical": "SAP BPC",
+      "parent": "Financial Software"
+    }
+  ],
+  "inventory": [
+    {
+      "canonical": "Accounting Software",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Adjust Attribution Platform",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Adobe Analytics",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Advanced Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Amazon QuickSight",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Analytics Engines",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Anaplan",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "ANOVA",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Apache Druid",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Apache Superset",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "ARIMA",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Bayesian Modeling",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Biostatistics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Bokeh",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Business Intelligence (BI)",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Business Intelligence Tools",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "CHAID",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Chart.js",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "CleverTap",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "ClickHouse",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Competitive Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Correlation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Cost Estimation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Customer Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Customer Segmentation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "D3.js",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Dashboard Design",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Dashboard Development",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Dashboard Maintenance",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Accuracy",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Exploration",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Integrity",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Interpretation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Mining",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Preparation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Presentation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Profiling",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Reporting",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Research",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Visualization",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Data Visualization Tools",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "DAX",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Demand Forecasting",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Descriptive Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Diagnostic Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Econometrics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Experimental Design",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Exploratory Data Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Factor Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Financial Systems",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Forecasting",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Generalized Linear Models",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "ggplot2 qplot",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Google Charts",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Google Data Studio",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Graph Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Graph Database Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Healthcare Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Highcharts",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Hypothesis Testing",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "IBM Cognos Analytics",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "IBM Planning Analytics (TM1)",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "JasperReports",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "JAX",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "JMP",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Key Performance Indicators",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "KNIME",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Linear Regression",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Logistic Regression",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Looker",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Management Reporting",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "MAQL",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Market Basket Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Marketing Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Marketing Mix Modeling",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Matplotlib",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Metabase",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Microsoft Business Intelligence (MSBI)",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "MicroStrategy",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Minitab",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "MIS Reporting",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Mixpanel",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Mode Analytics",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Model Validation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Monte Carlo Simulation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Multivariate Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "NumPy",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Oracle Analytics Cloud",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Oracle Business Intelligence Enterprise Edition (OBIEE)",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Oracle EPBCS",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Oracle FCCS",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Oracle Hyperion",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Oracle Hyperion Financial Management",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Oracle Hyperion Planning",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Oracle Reports",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Oracle Transactional Business Intelligence",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Pandas",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Pentaho",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Plotly",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Power BI",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Power BI Desktop",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Power Pivot",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Predictive Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Prescriptive Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Pricing Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Prophix",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Qlik",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Qlik Sense",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "QlikView",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "QuickBooks",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "RapidMiner",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Regression Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Regression Discontinuity Design",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Report Automation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Report Design",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Report Development",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Report Generation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Report Testing",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Retail Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Risk Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Sales Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Sales Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "SAP Ariba",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP Basis",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP BOPF",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP BPC",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SAP BRIM",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP Business ByDesign",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP Business One",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP BusinessObjects",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SAP Concur",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP Crystal Reports",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SAP ECC",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP ERP",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP FI",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SAP FICO",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP GTS",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP IHC",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP Implementation",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "SAP IS-Oil",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP LE",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP Lumira",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SAP MM",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP PLM",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP PP",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP PS",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP QM",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP RE-FX",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP S/4HANA",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP SD",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP TRM",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAP Workflow",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAS",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAS Enterprise Miner",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SAS Management Console",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "SAS Viya",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SAS/STAT",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Seaborn",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Sensitivity Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "SharePoint Business Intelligence",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Shiny",
+      "disposition": "LOCAL_PURPOSE_REQUIRED_NO_STATIC_PROOF"
+    },
+    {
+      "canonical": "Sisense",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Spotfire",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SPSS",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SQL Server Analysis Services (SSAS)",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "SQL Server Reporting Services (SSRS)",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "STATA",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Statistical Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Statistical Inference",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Statistical Modeling",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Statistical Programming",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Statsmodels",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Stripe Sigma",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Supply Chain Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Survival Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "t-test",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Tableau",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Tableau Desktop",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Tableau Server",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Tagetik",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Tally",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Time Series",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Time Series Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Time Series Forecasting",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Trend Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Variance Analysis",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Visual Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "Web Analytics",
+      "disposition": "METHOD_OR_COMPETENCY_NOT_SOFTWARE_PROOF"
+    },
+    {
+      "canonical": "WebFOCUS",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Weka",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Xero",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    },
+    {
+      "canonical": "Yellowfin",
+      "disposition": "REVIEWED_DIRECTED_CLASS_MEMBERSHIP"
+    }
+  ]
+}

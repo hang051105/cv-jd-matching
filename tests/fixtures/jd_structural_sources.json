@@ -1,0 +1,47 @@
+{
+  "scope": "Source-backed regressions; not independently annotated gold",
+  "cases": {
+    "vietjobs-2e42e7188c5e9f7e0f9317ef": {
+      "text": "Từ 2 năm kinh nghiệm tại các vị trí: System Engineer/SRE hoặc Devops engineer. Có kinh nghiệm quản trị vận hành Linux và các ứng dụng phổ biến trên Linux như docker, web server, LB, ... Có kiến thức về network (switch, firewall). Có kinh nghiệm triển khai, vận hành với Kubernetes, Ceph storage, VMWare ESXi và các công cụ giám sát là một lợi thế. Có khả năng coding: Bash/Python, Terraform/Pulumi. Khả năng đọc hiểu các tài liệu tiếng Anh. Tư duy logic tốt, linh hoạt, nhanh nhẹn.",
+      "input_context": "REQUIREMENTS",
+      "title": "SRE - Kỹ sư độ tin cậy trang web (Devop, AWS)",
+      "source": "vietjobs"
+    },
+    "it_job_posting-023b4393ab0f0123d83197d1": {
+      "text": "Job Description:\n- Develop, apply, optimize, and integrate AI models for business and banking applications in areas such as Computer Vision and NLP.\n- Participate in service deployment stages: system architecture, model design, workflow, functionality, and performance optimization.\n- Perform coding, test metrics, service, and unit testing following DevOps and MLOps methodologies.\n- Research and study the latest scientific papers on AI, Machine Learning (ML), and Deep Learning (DL).\n- For talented students and freshers: participate in training programs and trainee projects aimed at development into official positions.\n\nJob Requirement:\n- Graduated from university in majors such as Information Technology, Computer Science, Telecommunications Electronics, Software Engineering, Information Systems, etc.\n- Preference for candidates with at least 1.5 years of equivalent experience.\n- Knowledge and skills in one or more of the following areas:\n- Programming languages: Python, C/C++\n- Service/Microservice development using frameworks like FastAPI, Flask, Django\n- TensorFlow, PyTorch, DGL, PyG, ONNX\n- APIs (RESTful/gRPC), secure programming, ensuring and optimizing performance\n- Git and Git Flow, Docker/Kubernetes, Kubeflow/MLFlow, Triton Server/TensorFlow Serving\n- Supervised learning, Reinforcement learning problems\n- Image processing (Computer Vision), Video, Audio, Natural Language Processing (NLP)\n- CNN, RNN, Transformer, Attention mechanisms; SVM, KNN, Clustering, GNN, etc.\n- Knowledge Distillation, Model Pruning, Model Quantization techniques.",
+      "input_context": "AUTO",
+      "title": "Kỹ sư Phát triển AI - AI Engineer (Python,C++) - Khối Công nghệ thông tin (HOLT.13)",
+      "source": "it_job_posting"
+    },
+    "tinix-1047ccee2cf83da94e8584bc": {
+      "text": "Tốt nghiệp Đại học các chuyên ngành: Công nghệ thông tin, Khoa học máy tính, Điện tử viễn thông, Công nghệ phần mềm, Hệ thống thông tin.... Có kiến thức và kỹ năng về MỘT TRONG NHỮNG nội dung sau: + Xử lý Ảnh (Computer Vision)/Video/Âm thanh/Ngôn ngữ tự nhiên (NLP) + API (Restful/gRPC), Lập trình an toàn, đảm bảo & tối ưu hiệu năng + CNN/RNN/Transformer/Attention, SVM/KNN/Clustering, GNN vv... + Service/MicroService với một trong các framework FastAPI/Flask/Django + Tensorflow/Pytorch/DGL/PyG/Onnx + Kỹ thuật Knowledge Distiller/ Model Prune, Model Quantization + Git và Git Flow, Docker/ Kubernete, Kubeflow/MLFlow, TritonServer/ Tensorflow Serving + Ngôn ngữ lập trình Python, C/C++ + Các dạng bài toán Supervised learning, Reinforcement learning MB Bank yêu cầu ứng viên ứng tuyển cần cung cấp chi tiết các thông tin sau: - Số điện thoại và Email liên hệ - Kinh nghiệm làm việc - Từ 3- 5 kỹ năng nổi bật - Thông tin cá nhân: Họ và tên, Ngày tháng năm sinh, Giới tính - Nguồn Tuyển dụng - Trình độ học vấn, Trường đã tốt nghiệp Vì sao Bạn nên đảm bảo đầy đủ thông tin khi ứng tuyển? - Hồ sơ của Bạn sẽ được đánh giá nhanh chóng. - Ứng viên vui lòng kiểm tra email và điện thoại thường xuyên để không bỏ lỡ lịch hẹn phỏng vấn. - Đối với các hồ sơ đáp ứng đầy đủ thông tin và tiêu chí tuyển dụng phù hợp, MB Bank sẽ chủ động liên hệ phỏng vấn trong thời gian sớm nhất. Cập nhật ngay thông tin mới nhất về các Chương trình do MB tổ chức tại FanPage: - Ai yêu Miền Trung hơn MBers - Ai yêu Miền Bắc hơn MBers - Ai yêu Miền Nam hơn MBers",
+      "input_context": "REQUIREMENTS",
+      "title": "AI Engineer (Computer Vision/NPL/LLM) - Khối Công nghệ thông tin (HOLT.13)",
+      "source": "tinix"
+    },
+    "tinix-1fd1dfe082a88f4572267ef0": {
+      "text": "Hard Skills Requirements: Ability to comprehend technical documents, scientific articles, and stay up- to- date with the State of The Art (SOTA). Proficient in programming languages, especially Python (knowledge of C/C++ is an advantage), and capable of using frameworks such as Tensorflow, Keras, PyTorch. Significant experience with Large Language Models (LLM) is a major advantage.Proficient use of Git, Docker. Bachelor&039;s or Master&039;s degree in Computer Science or related fields. At least 2 years of experience in the field of Natural Language Processing (NLP). Experience with data organization systems: Database (Postgres, MySQL), Cache (Redis), Queue (RabbitMQ, Kafka) is an advantage. Expertise in building, analyzing data, training, and optimizing NLP models. Strong analytical and problem- solving skills. Experience in model serving (using RayServe, Triton, TorchServe, etc.) and service integration and deployment is an advantage. Soft Skills Requirements: Fluency in English and Chinese is an advantage. High enthusiasm and responsibility. Good communication skills, proactive, flexible at work, collaborative, and friendly within the team. Careful in work and considerate of customers.",
+      "input_context": "REQUIREMENTS",
+      "title": "Senior AI / NLP Engineer (Salary Up To 40M Gross + Bonus)",
+      "source": "tinix"
+    },
+    "tinix-0826f19ec94823770630dcbf": {
+      "text": "Kinh nghiệm sử dụng công nghệ quản lý mã nguồn: GIT Thành thạo sử dụng HTML5, CSS3, JavaScript, SCSS, Styled Component Có kinh nghiệm trong HTTP, API, REST, JSON, UNIT TEST",
+      "input_context": "REQUIREMENTS",
+      "title": "Frontend Developer",
+      "source": "tinix"
+    },
+    "tinix-8d09eaa5fcb5d2d44928d312": {
+      "text": "Tốt nghiệp các chương trình đạo tạo về đồ hoạ Cần có mắt thẩm mỹ tốt Đã có sản phẩm thiết kế (cho cá nhân hoặc công việc) Thành thạo Figma và Photoshop Có kinh nghiệm sử dụng các phần mềm khác là một lợi thế",
+      "input_context": "REQUIREMENTS",
+      "title": "Ui / Ux Designer",
+      "source": "tinix"
+    },
+    "tinix-1c29d25aa6db0d2faf90020f": {
+      "text": "Có ít nhất 6 tháng kinh nghiệm ở vị trí QA/QC. Có kiến thức và kinh nghiệm trong lĩnh vực telesales. Nhạy bén trong việc phát hiện và nhận diện hành vi không tuân thủ. Có kinh nghiệm đào tạo và huấn luyện là một lợi thế. Có kỹ năng phân tích dữ liệu ghi âm để đưa ra vấn đề và giải pháp. Có khả năng giao tiếp và truyền cảm hứng cho nhân viên",
+      "input_context": "REQUIREMENTS",
+      "title": "Nhân Viên Kiểm Soát Chất Lượng Cuộc Gọi (QA / QC) - Công Việc Ổn Định - Việc Văn Phòng",
+      "source": "tinix"
+    }
+  }
+}

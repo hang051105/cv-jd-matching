@@ -1,0 +1,1844 @@
+{
+  "CERT_FINANCE": {
+    "definition": "Classification for cert finance concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_QUALITY": {
+    "definition": "Classification for cert quality concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_CLOUD": {
+    "definition": "Classification for cert cloud concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_TESTING": {
+    "definition": "Classification for cert testing concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_BUSINESS_ANALYSIS": {
+    "definition": "Classification for cert business analysis concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_NETWORK": {
+    "definition": "Classification for cert network concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_SECURITY": {
+    "definition": "Classification for cert security concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_PROJECT_AGILE": {
+    "definition": "Classification for cert project agile concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_MATERIAL_TESTING": {
+    "definition": "Primary functional category: cert material testing. Group membership is classification only and does not imply semantic equivalence or a hierarchy.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_LANGUAGE": {
+    "definition": "Classification for cert language concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_SYSTEM_ADMIN": {
+    "definition": "Classification for cert system admin concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_VENDOR_MICROSOFT": {
+    "definition": "Microsoft vendor certification with product/track unspecified; do not assume Windows administration proficiency.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_UX": {
+    "definition": "Classification for cert ux concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_VENDOR_ORACLE": {
+    "definition": "Oracle vendor certification with track unspecified; do not assume database or Java proficiency.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_PEGA": {
+    "definition": "Classification for cert pega concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "CERT_SALESFORCE": {
+    "definition": "Classification for cert salesforce concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "DEGREE_LEVEL": {
+    "definition": "Academic qualification level only. This is not a skill subtype hierarchy or automatic replacement of a required degree.",
+    "entity_types": [
+      "DEGREE"
+    ]
+  },
+  "INDUSTRY_MEDIA_AD": {
+    "definition": "Classification for industry media ad concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_AEROSPACE": {
+    "definition": "Classification for industry aerospace concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_BANKING": {
+    "definition": "Classification for industry banking concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_MANUFACTURING": {
+    "definition": "Classification for industry manufacturing concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_PROFESSIONAL_SERVICES": {
+    "definition": "Classification for industry professional services concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_COMMERCE": {
+    "definition": "Classification for industry commerce concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_PAYMENTS": {
+    "definition": "Classification for industry payments concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_INSURANCE": {
+    "definition": "Classification for industry insurance concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_CONSTRUCTION_REAL_ESTATE": {
+    "definition": "Classification for industry construction real estate concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_FINANCE": {
+    "definition": "Classification for industry finance concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_TECHNOLOGY": {
+    "definition": "Classification for industry technology concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_LOGISTICS": {
+    "definition": "Classification for industry logistics concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_PUBLIC_SECTOR": {
+    "definition": "Classification for industry public sector concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_CRYPTO": {
+    "definition": "Classification for industry crypto concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_DEFENSE": {
+    "definition": "Classification for industry defense concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_HOSPITALITY_FOOD": {
+    "definition": "Classification for industry hospitality food concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_HEALTHCARE": {
+    "definition": "Classification for industry healthcare concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_EDUCATION": {
+    "definition": "Classification for industry education concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_GAME": {
+    "definition": "Classification for industry game concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_MARKET_RESEARCH": {
+    "definition": "Classification for industry market research concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_AUTOMOTIVE": {
+    "definition": "Classification for industry automotive concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_JEWELRY": {
+    "definition": "Classification for industry jewelry concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_TELECOM": {
+    "definition": "Classification for industry telecom concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "NATURAL_LANGUAGE": {
+    "definition": "Named natural languages. Family or geographic co-occurrence does not imply language proficiency equivalence.",
+    "entity_types": [
+      "LANGUAGE"
+    ]
+  },
+  "MAJOR_COMPUTER_IT": {
+    "definition": "Classification for major computer it concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_DATA_AI": {
+    "definition": "Classification for major data ai concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_MEDIA_DESIGN": {
+    "definition": "Classification for major media design concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_FINANCE_ECONOMICS": {
+    "definition": "Classification for major finance economics concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_AGRICULTURE_FOOD": {
+    "definition": "Classification for major agriculture food concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_CONSTRUCTION": {
+    "definition": "Classification for major construction concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_SCIENCE_ENGINEERING": {
+    "definition": "Classification for major science engineering concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_MECHANICAL": {
+    "definition": "Classification for major mechanical concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_ELECTRICAL_ELECTRONICS": {
+    "definition": "Classification for major electrical electronics concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_TOURISM": {
+    "definition": "Classification for major tourism concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_PHARMACY": {
+    "definition": "Classification for major pharmacy concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_BUSINESS": {
+    "definition": "Classification for major business concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_ENGINEERING": {
+    "definition": "Classification for major engineering concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_INDUSTRIAL_ENGINEERING": {
+    "definition": "Classification for major industrial engineering concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_LOGISTICS": {
+    "definition": "Classification for major logistics concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_LAW": {
+    "definition": "Classification for major law concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_MARKETING_COMMERCE": {
+    "definition": "Classification for major marketing commerce concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_LANGUAGE": {
+    "definition": "Classification for major language concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "MAJOR_MATH_STATS": {
+    "definition": "Classification for major math stats concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "ROLE_SOFTWARE_DEVELOPMENT": {
+    "definition": "Classification for role software development concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_DESIGN_CONTENT": {
+    "definition": "Classification for role design content concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_SALES_MARKETING": {
+    "definition": "Classification for role sales marketing concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_FINANCE": {
+    "definition": "Classification for role finance concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_DATA_AI": {
+    "definition": "Classification for role data ai concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_ANALYTICS": {
+    "definition": "Classification for role analytics concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "QA_QC_TEST": {
+    "definition": "Quality-assurance, quality-control and testing occupations; not restricted to software.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "BUSINESS_ANALYST": {
+    "definition": "Business-analysis occupations, requirements discovery, modeling and analysis practices.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ROLE_CULINARY": {
+    "definition": "Professional cooking roles.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_ENGINEERING": {
+    "definition": "Physical/civil/mechanical/electrical/industrial engineering roles.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_HEALTHCARE": {
+    "definition": "Classification for role healthcare concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_ARCHITECTURE": {
+    "definition": "Classification for role architecture concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_ADMINISTRATION": {
+    "definition": "Computer operation and data-entry roles.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_CUSTOMER_SERVICE": {
+    "definition": "Customer service, support and customer success roles.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_INFRASTRUCTURE": {
+    "definition": "Infrastructure operations roles administering networks, operating systems, databases and related production IT services; role membership does not imply equivalent skills.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_DEVOPS": {
+    "definition": "Classification for role devops concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_ENGINEERING_MANAGEMENT": {
+    "definition": "Classification for role engineering management concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_HR": {
+    "definition": "Classification for role hr concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_SECURITY": {
+    "definition": "Information/cybersecurity analysis and security operations roles.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_LEGAL": {
+    "definition": "Classification for role legal concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_OPERATIONS": {
+    "definition": "Classification for role operations concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_PRODUCT": {
+    "definition": "Classification for role product concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_EDUCATION_RESEARCH": {
+    "definition": "Classification for role education research concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_PROJECT_DELIVERY": {
+    "definition": "Classification for role project delivery concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_RESEARCH": {
+    "definition": "Generic research roles whose discipline cannot be determined from the role name alone.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_CONSULTING": {
+    "definition": "Classification for role consulting concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "COMMUNICATION": {
+    "definition": "Classification for communication concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "CREATIVITY": {
+    "definition": "Classification for creativity concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "PROFESSIONAL_CONDUCT": {
+    "definition": "Distinct professional conduct and ethical attributes; no mutual equivalence is inferred.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "DETAIL_ORIENTED": {
+    "definition": "Classification for detail oriented concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "SELF_MANAGEMENT": {
+    "definition": "Personal attitudes and self-management capabilities. These remain distinct competencies.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "LEADERSHIP": {
+    "definition": "Classification for leadership concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "NEGOTIATION": {
+    "definition": "Classification for negotiation concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "ADAPTABILITY": {
+    "definition": "Classification for adaptability concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "PROBLEM_SOLVING": {
+    "definition": "Classification for problem solving concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "LEARNING": {
+    "definition": "Classification for learning concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "TEAMWORK": {
+    "definition": "Classification for teamwork concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "ORGANIZATION": {
+    "definition": "Classification for organization concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "THINKING": {
+    "definition": "Classification for thinking concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "RUNTIME_PLATFORM": {
+    "definition": "Classification for runtime platform concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DEV_TOOL": {
+    "definition": "Classification for dev tool concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MOBILE": {
+    "definition": "Classification for mobile concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "REGULATORY_COMPLIANCE": {
+    "definition": "Classification for regulatory compliance concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MEDIA_PRODUCTION": {
+    "definition": "Creation, animation, editing and production of audiovisual media.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "GRAPHICS_COMPUTING": {
+    "definition": "Classification for graphics computing concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "NETWORKING": {
+    "definition": "Classification for networking concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PROCESS_ENGINEERING": {
+    "definition": "Industrial/process design, production standards, validation and process improvement.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DIGITAL_MARKETING": {
+    "definition": "Classification for digital marketing concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_ENGINEERING": {
+    "definition": "Data ingestion, integration, storage architecture, transformation and delivery practices and supporting parsers, query engines and orchestration tools.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CAE_SIMULATION": {
+    "definition": "Classification for cae simulation concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SOFTWARE_ENGINEERING": {
+    "definition": "Classification for software engineering concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DESKTOP_UI": {
+    "definition": "Classification for desktop ui concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SOFTWARE_TESTING": {
+    "definition": "Software verification, test design, test execution and testing tools.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CYBERSECURITY": {
+    "definition": "Protection of digital systems, applications, data and access against security threats.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SALES_PRACTICE": {
+    "definition": "Classification for sales practice concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "FINANCE_ACCOUNTING": {
+    "definition": "Classification for finance accounting concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENTERPRISE_FINANCE_SYSTEM": {
+    "definition": "Software for accounting, financial consolidation, planning, budgeting and expense management.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PAYMENT_TECHNOLOGY": {
+    "definition": "Payment processing, clearing, wallets, gateways and payment-message technology.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATABASE_SQL": {
+    "definition": "Relational database engines, SQL dialects, SQL-specific practices and their database components; generic database practices are excluded.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENTERPRISE_BUSINESS_TOOL": {
+    "definition": "Named enterprise business software with heterogeneous functions; group is not identity.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PROGRAMMING_LANGUAGE": {
+    "definition": "Classification for programming language concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "IDENTITY_ACCESS": {
+    "definition": "Classification for identity access concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATABASE_ORM": {
+    "definition": "Classification for database orm concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_ACCESS": {
+    "definition": "Client drivers, APIs and tools generating application data-access interfaces; distinct from hosted database engines.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_AI": {
+    "definition": "Artificial intelligence, machine learning and associated modeling technologies and methods.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DOCUMENT_TOOLS": {
+    "definition": "Classification for document tools concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_ANALYTICS": {
+    "definition": "Statistical or business data analysis, reporting, visualization and analytical tools.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MARKETING_PLATFORM": {
+    "definition": "Classification for marketing platform concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CONTENT_MANAGEMENT": {
+    "definition": "Content-management systems and their development practices.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CREATIVE_DESIGN": {
+    "definition": "Classification for creative design concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DESIGN": {
+    "definition": "Classification for design concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "WEB_DEV_TOOL": {
+    "definition": "Classification for web dev tool concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DESIGN_UI_UX": {
+    "definition": "Classification for design ui ux concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "AUTOMOTIVE_ENGINEERING": {
+    "definition": "Classification for automotive engineering concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "OFFICE_TOOL": {
+    "definition": "Classification for office tool concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "QUALITY_MANAGEMENT": {
+    "definition": "General product/process quality management and assurance; broader than software testing.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATABASE_NOSQL": {
+    "definition": "Nonrelational database models, engines and specific design practices; client drivers and cache-only tools are not database engines.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PROJECT_MANAGEMENT": {
+    "definition": "Classification for project management concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "AGRICULTURAL_FOOD_SCIENCE": {
+    "definition": "Agronomy, soil and food science.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "BACKEND": {
+    "definition": "Classification for backend concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "LOW_CODE_AUTOMATION": {
+    "definition": "Classification for low code automation concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "OPERATING_SYSTEM": {
+    "definition": "Classification for operating system concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "API_INTEGRATION": {
+    "definition": "Classification for api integration concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "STATE_MANAGEMENT": {
+    "definition": "Classification for state management concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DISTRIBUTED_COMPUTING": {
+    "definition": "Classification for distributed computing concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "VERSION_CONTROL": {
+    "definition": "Classification for version control concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CLOUD": {
+    "definition": "Cloud services, deployment platforms and cloud-specific operations.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MESSAGING_STREAMING": {
+    "definition": "Classification for messaging streaming concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "GAME_DEV": {
+    "definition": "Classification for game dev concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENTERPRISE_CRM": {
+    "definition": "Classification for enterprise crm concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "HARDWARE_ENGINEERING": {
+    "definition": "Classification for hardware engineering concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CHEMICAL_SCIENCE": {
+    "definition": "Chemical disciplines and biochemical/chemical analysis.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "LABORATORY_METHOD": {
+    "definition": "Laboratory analytical procedures, instruments and experimental methods.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "FRONTEND": {
+    "definition": "Classification for frontend concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DEVOPS": {
+    "definition": "Classification for devops concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_FORMAT": {
+    "definition": "Classification for data format concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SYSTEM_INTEGRATION": {
+    "definition": "Classification for system integration concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "BANKING_SYSTEM": {
+    "definition": "Classification for banking system concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "WEB_INFRASTRUCTURE": {
+    "definition": "Classification for web infrastructure concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATABASE_SEARCH": {
+    "definition": "Search indexing libraries, engines and platforms; ecosystem membership does not imply all are DBMS products.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SOFTWARE_ARCHITECTURE": {
+    "definition": "Classification for software architecture concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ALM_ITSM": {
+    "definition": "Classification for alm itsm concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "IT_SERVICE_MANAGEMENT": {
+    "definition": "Classification for it service management concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "GEOSPATIAL": {
+    "definition": "Classification for geospatial concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CIVIL_DESIGN": {
+    "definition": "Classification for civil design concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DRUG_SAFETY": {
+    "definition": "Classification for drug safety concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "TECHNICAL_STANDARD": {
+    "definition": "Classification for technical standard concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "TELECOM": {
+    "definition": "Classification for telecom concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CAD_3D": {
+    "definition": "Computer-aided design, geometric modeling, texturing and rendering tools or practices.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "AUTOMATION": {
+    "definition": "Classification for automation concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "WEB_BUILD_TOOL": {
+    "definition": "Classification for web build tool concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "OFFICE_PRACTICE": {
+    "definition": "Classification for office practice concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "HR_PRACTICE": {
+    "definition": "Classification for hr practice concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_PROTECTION": {
+    "definition": "Classification for data protection concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_ENCODING": {
+    "definition": "Classification for data encoding concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "AUTOMATION_SCRIPT": {
+    "definition": "Classification for automation script concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENERGY_SYSTEM": {
+    "definition": "Classification for energy system concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ECOMMERCE_PLATFORM": {
+    "definition": "Classification for ecommerce platform concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MANUFACTURING_PLANNING": {
+    "definition": "Classification for manufacturing planning concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SCIENTIFIC_COMPUTING": {
+    "definition": "Computational modeling, scientific simulation and computational scientific methods.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "BIOLOGICAL_SCIENCE": {
+    "definition": "Life sciences including organismal, cellular, molecular, genetic and microbial disciplines.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "LEARNING_TECHNOLOGY": {
+    "definition": "Classification for learning technology concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "BLOCKCHAIN_WEB3": {
+    "definition": "Classification for blockchain web3 concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "VISUAL_PROGRAMMING": {
+    "definition": "Classification for visual programming concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "FINANCIAL_MARKET_SYSTEM": {
+    "definition": "Market-data providers, trading systems and financial-market communication protocols.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENTERPRISE_SUPPLY_CHAIN_SYSTEM": {
+    "definition": "Software for warehouse, transportation, order fulfilment and supply-chain planning.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "EMBEDDED_SYSTEMS": {
+    "definition": "Classification for embedded systems concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "RISK_MANAGEMENT": {
+    "definition": "Classification for risk management concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "BUSINESS_MANAGEMENT": {
+    "definition": "Classification for business management concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "RESEARCH_METHODS": {
+    "definition": "Primary/secondary, qualitative/quantitative and business research methods.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MATHEMATICS": {
+    "definition": "Mathematical foundations and methods, including discrete, continuous and optimization topics.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "OPERATIONS_PLANNING": {
+    "definition": "Planning and coordination of operational, inventory and supply-chain activities.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENTERPRISE_SYSTEM": {
+    "definition": "General enterprise applications not classified into a narrower reviewed platform family.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATABASE_VECTOR": {
+    "definition": "Vector storage and similarity retrieval systems, categories and extensions; extensions remain distinct from standalone engines.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "HEALTHCARE_KNOWLEDGE": {
+    "definition": "Clinical disciplines, healthcare terminology and patient-care knowledge.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CLINICAL_RESEARCH": {
+    "definition": "Classification for clinical research concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "HEALTHCARE_SYSTEM": {
+    "definition": "Healthcare information systems, interoperability and related software.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MECHANICAL_ENGINEERING": {
+    "definition": "Classification for mechanical engineering concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "IT_GOVERNANCE": {
+    "definition": "Classification for it governance concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_GOVERNANCE": {
+    "definition": "Classification for data governance concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MARKETING_RESEARCH": {
+    "definition": "Market, competitive and industry analysis/research practices.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "LEGAL_PRACTICE": {
+    "definition": "Classification for legal practice concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MARKETING_SALES": {
+    "definition": "Classification for marketing sales concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CONTENT_MARKETING": {
+    "definition": "Classification for content marketing concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SUPPLY_CHAIN_LOGISTICS": {
+    "definition": "Classification for supply chain logistics concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CULINARY_PRACTICE": {
+    "definition": "Classification for culinary practice concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MAINTENANCE_ENGINEERING": {
+    "definition": "Equipment calibration, metrology and corrective/preventive/predictive maintenance practices.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "IOT": {
+    "definition": "Classification for iot concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "EDUCATION_PRACTICE": {
+    "definition": "Pedagogy, curriculum and instructional design; separate from HR administration.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATABASE": {
+    "definition": "Database concepts, architecture, administration and database ecosystem tools, including caching; members need not be standalone or durable database engines.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENVIRONMENTAL_ENGINEERING": {
+    "definition": "Classification for environmental engineering concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "STORAGE_SYSTEM": {
+    "definition": "Classification for storage system concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SOFTWARE_DESIGN": {
+    "definition": "Classification for software design concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DESIGN_METHODOLOGY": {
+    "definition": "Classification for design methodology concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ELECTRICAL_ENGINEERING": {
+    "definition": "Electrical installation, fault diagnosis and electrical-system design/calculation tools.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MEDIA_ENCODING": {
+    "definition": "Classification for media encoding concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "COLLABORATION_TOOL": {
+    "definition": "Classification for collaboration tool concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "INDUSTRIAL_AUTOMATION": {
+    "definition": "Classification for industrial automation concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DOCUMENTATION_PRACTICE": {
+    "definition": "Classification for documentation practice concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MODELING_TOOL": {
+    "definition": "Classification for modeling tool concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "INSURANCE_SYSTEM": {
+    "definition": "Insurance administration platforms, including policy and claim systems.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENTERPRISE_ARCHITECTURE": {
+    "definition": "Classification for enterprise architecture concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SAFETY_MANAGEMENT": {
+    "definition": "Occupational, process and food safety practices, hazard assessment and relevant management standards.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "BUSINESS_INFORMATION_PROVIDER": {
+    "definition": "Classification for business information provider concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CONTACT_CENTER_SYSTEM": {
+    "definition": "Classification for contact center system concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "BROWSER_AUTOMATION": {
+    "definition": "Classification for browser automation concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "GEOSCIENCE": {
+    "definition": "Geography, geophysics, earth sciences and hydrology.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "AI_CODING_TOOLS": {
+    "definition": "Classification for ai coding tools concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "JVM_RUNTIME": {
+    "definition": "Classification for jvm runtime concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "LANGUAGE_PRACTICE": {
+    "definition": "Classification for language practice concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MATERIAL_TESTING": {
+    "definition": "Physical material inspection, mechanical and non-destructive testing; distinct from software testing.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENTERPRISE_HR_SYSTEM": {
+    "definition": "Software for workforce, payroll, recruitment and human capital management.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "INDUSTRIAL_ENGINEERING": {
+    "definition": "Industrial engineering and human factors/ergonomics practices.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "REQUIREMENTS_TOOL": {
+    "definition": "Classification for requirements tool concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENTERPRISE_ASSET_MANAGEMENT": {
+    "definition": "Software for physical asset lifecycle, servicing and maintenance; distinguished from IT asset inventory.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATABASE_TIMESERIES": {
+    "definition": "Databases optimized for time-series data.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_SEARCH": {
+    "definition": "Classification for data search concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "TEMPLATE_ENGINE": {
+    "definition": "Classification for template engine concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MAINFRAME": {
+    "definition": "Classification for mainframe concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "LABORATORY_SYSTEM": {
+    "definition": "Laboratory information and data-management systems; not laboratory techniques themselves.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENTERPRISE_MANUFACTURING_SYSTEM": {
+    "definition": "Manufacturing execution and material/production planning software.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MATERIAL_SCIENCE": {
+    "definition": "Material science, metallurgy, nanoscale materials and rheology.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "RESEARCH_TOOL": {
+    "definition": "Survey and customer/experience research software. Classification does not certify any specific research method.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CONTENT_WRITING": {
+    "definition": "Classification for content writing concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MEDICAL_WRITING": {
+    "definition": "Classification for medical writing concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PACKAGE_MANAGEMENT": {
+    "definition": "Classification for package management concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ERP_ORACLE": {
+    "definition": "Classification for erp oracle concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATABASE_ANALYTICAL": {
+    "definition": "Analytical and multidimensional database systems.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PHARMACEUTICAL_SCIENCE": {
+    "definition": "Pharmacology, pharmaceutics, pharmacognosy, pharmacokinetics and toxicology.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATA_TRANSFORMATION": {
+    "definition": "Classification for data transformation concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PRODUCT_MANAGEMENT": {
+    "definition": "Classification for product management concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PRODUCT_LIFECYCLE_SYSTEM": {
+    "definition": "Product lifecycle, engineering/product data and product information management software.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PUBLIC_ADMINISTRATION": {
+    "definition": "Public administration and public-policy knowledge.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SOFTWARE_DEVELOPMENT_PROCESS": {
+    "definition": "Classification for software development process concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "REACTIVE_PROGRAMMING": {
+    "definition": "Reactive programming abstractions, observable streams and associated operators; not restricted to browser frontend development.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ROBOTICS": {
+    "definition": "Classification for robotics concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "WEB_BROWSER": {
+    "definition": "Classification for web browser concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ERP_SAP": {
+    "definition": "Classification for erp sap concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "INTERNAL_BUSINESS_TOOL": {
+    "definition": "Classification for internal business tool concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "WEB_APPLICATION": {
+    "definition": "Classification for web application concepts, using primary functional scope; membership never establishes semantic equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ROLE_BUSINESS_ANALYST": {
+    "definition": "Business analysis roles; distinct namespace from technical business-analysis practices.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "CERT_VENDOR_RED_HAT": {
+    "definition": "Red Hat professional certification families across product specializations; an unspecified family does not infer a specific Linux/automation/cloud/AI track.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "ROLE_TEAM_LEADERSHIP": {
+    "definition": "Domain-unspecified team-lead roles; domain-specific engineering/operational responsibilities require separate evidence.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "ROLE_SYSTEMS_ENGINEERING": {
+    "definition": "Multidisciplinary systems-engineering roles concerned with integrated engineered-system lifecycle; distinguish IT administration and software development specialties.",
+    "entity_types": [
+      "ROLE"
+    ]
+  },
+  "CERT_IT_SERVICE_MANAGEMENT": {
+    "definition": "Credentials in IT service management across service value, people, technology, suppliers and processes; group membership does not establish equivalence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "INDUSTRY_MINING": {
+    "definition": "Mining and quarrying economic activities extracting naturally occurring minerals, oil and gas; separate from manufacturing transformation.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "CERT_DATA_AI": {
+    "definition": "Credentials/certificates in data and AI; completion credentials do not imply professional licence.",
+    "entity_types": [
+      "CERTIFICATION"
+    ]
+  },
+  "INDUSTRY_AVIATION": {
+    "definition": "Reviewed classification for INDUSTRY_AVIATION; membership never establishes equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_BEAUTY": {
+    "definition": "Reviewed classification for INDUSTRY_BEAUTY; membership never establishes equivalence.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "INDUSTRY_GAMING": {
+    "definition": "Industries and market segments producing or operating digital games; not development skills.",
+    "entity_types": [
+      "INDUSTRY"
+    ]
+  },
+  "MAJOR_EDUCATION": {
+    "definition": "Reviewed classification for MAJOR_EDUCATION; membership never establishes equivalence.",
+    "entity_types": [
+      "MAJOR"
+    ]
+  },
+  "STATIC_ANALYSIS_TOOL": {
+    "definition": "Tools that analyze program artifacts without executing the program.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "API_MANAGEMENT_PLATFORM": {
+    "definition": "Platforms for API lifecycle management.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "EXTENDED_REALITY": {
+    "definition": "Reviewed classification for EXTENDED_REALITY; membership never establishes equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "CLOUD_ANALYTICS_SERVICE": {
+    "definition": "Managed cloud services for analytical data models.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "LEARNING_INTEROPERABILITY": {
+    "definition": "Specifications for interoperability of learning content and learning systems.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "AI_SEQUENCE_MODEL": {
+    "definition": "Models for structured or sequential prediction; distinct from annotation tools.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SIMULATION_SOFTWARE": {
+    "definition": "Software that simulates or emulates execution environments; members are not interchangeable.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DISTRIBUTED_SYSTEMS": {
+    "definition": "Properties and mechanisms of computation and data distributed across multiple nodes.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "PROPERTY_BASED_TESTING_TOOL": {
+    "definition": "Tools that generate/check properties over generated inputs.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "WEB_TEMPLATE_FORMAT": {
+    "definition": "Template/page artifact formats used by web application frameworks.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "AI_ANNOTATION_TOOL": {
+    "definition": "Tools for creating labelled AI training/evaluation data.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "OBSERVABILITY_TOOL": {
+    "definition": "Products for collecting, examining or monitoring operational telemetry.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "NETWORK_PROGRAMMING": {
+    "definition": "Practices for implementing software communication over networks.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "DATABASE_DEV_TOOL": {
+    "definition": "Tools for developing and inspecting database code; group membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "LOGGING_PROTOCOL": {
+    "definition": "Protocols for carrying event/log messages.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "WORK_STYLE": {
+    "definition": "Reviewed work style classification; membership is not equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "DECISION_MAKING": {
+    "definition": "Reviewed decision making classification; membership is not equivalence.",
+    "entity_types": [
+      "SOFT_SKILL"
+    ]
+  },
+  "GAME_DEVELOPMENT": {
+    "definition": "Reviewed game development classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "AUDIO_ENGINEERING": {
+    "definition": "Reviewed audio engineering classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "MESSAGE_BROKER": {
+    "definition": "Reviewed message broker classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SIGNAL_PROCESSING": {
+    "definition": "Reviewed signal processing classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SYSTEMS_ENGINEERING": {
+    "definition": "Reviewed systems engineering classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "ENGINEERING_TESTING": {
+    "definition": "Reviewed engineering testing classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "REQUIREMENTS_ENGINEERING": {
+    "definition": "Reviewed requirements engineering classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "USER_INTERFACE": {
+    "definition": "Reviewed user interface classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "AUDIO_TEST_TOOL": {
+    "definition": "Reviewed audio test tool classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "COMPUTER_PLATFORM": {
+    "definition": "Reviewed computer platform classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "COMPUTER_VISION": {
+    "definition": "Reviewed computer vision classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "IT_OPERATIONS": {
+    "definition": "Reviewed it operations classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SCIENTIFIC_IMAGING": {
+    "definition": "Reviewed scientific imaging classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "GUI_TOOLKIT": {
+    "definition": "Reviewed gui toolkit classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "OPTICAL_ENGINEERING": {
+    "definition": "Reviewed optical engineering classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "LIFE_SCIENCES": {
+    "definition": "Reviewed life sciences classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "SALES": {
+    "definition": "Reviewed sales classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "USER_EXPERIENCE": {
+    "definition": "Reviewed user experience classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  },
+  "WEB": {
+    "definition": "Reviewed web classification; membership is not equivalence.",
+    "entity_types": [
+      "TECHNICAL_SKILL"
+    ]
+  }
+}

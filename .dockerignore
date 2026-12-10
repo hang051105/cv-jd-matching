@@ -1,0 +1,35 @@
+**/.env
+**/.env.*
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+.venv
+.git
+.codex
+.agents
+frontend
+uploads
+backups
+mongo_backup*
+data/*
+!data/config
+!data/config/**
+!data/reference
+!data/reference/**
+!data/taxonomy_runtime
+!data/taxonomy_runtime/**
+coverage
+dist
+
+.docker-smoke
+**/*.pem
+**/*.key
+.cache
+.semantic-cache
+
+# Local UI test credentials and session artifacts
+artifacts/docker-ui-*
+
+# Audit fixtures, private receipts and runtime environments are never build inputs
+artifacts

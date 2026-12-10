@@ -1,0 +1,152 @@
+{
+  "purpose": "Lossless reconstruction for historical migration assertions only; application behavior uses repository release.",
+  "base": "data\\taxonomy_runtime\\taxonomy_v4.2.0.json",
+  "base_sha256": "b76ba6d5e9b535f8f4fb90c32a0bd18aaea19a637f1dd86be451a924709f79d1",
+  "versions": {
+    "4.3.0": {
+      "origin": "artifacts\\full-it-jd-repair-20261023-r1\\taxonomy_v4.3.0.candidate.json",
+      "sha256": "93414b34e4db028da0e6aaa53fa23e483d649452e47ba213cfddfb45a586a72d",
+      "metadata": {
+        "version": "4.3.0",
+        "status": "VALIDATED",
+        "concept_count": 5255,
+        "alias_count": 2119,
+        "source_hash": "0508923cc00feb826e1cb3a6ee4a20725eafd92b8a2fdda9a890798c9cbe82e2",
+        "runtime_hash": "d507bad1a5f5fd9e815f0409b6e637411eb76b87aa69ac123a3b654b303902ff"
+      },
+      "replacements": [
+        {
+          "concept_id": "taxonomy_bd88124a52848a5b310cff3dcd1ebf4f837bd9d5008b9b317254ec13c90086b8",
+          "entity_type": "MAJOR",
+          "canonical": "Công nghệ thông tin",
+          "aliases": [
+            "Information Technogogy",
+            "Information Technologies",
+            "Information Technology",
+            "major in IT"
+          ],
+          "group": "MAJOR_COMPUTER_IT",
+          "relations": [
+            {
+              "type": "RELATED_TO",
+              "target_concept_id": "taxonomy_d2632b0c89866b3a106c12391a09fffbe9ee3ce17faed946bbaf46b980fc8070"
+            }
+          ]
+        }
+      ],
+      "removed_ids": [],
+      "concept_order": null
+    },
+    "4.3.1": {
+      "origin": "artifacts\\full-it-jd-repair-20261023-r1\\taxonomy_v4.3.1.candidate.json",
+      "sha256": "66a6a37d8e830e270598dd498cb843a82991662d2f700c65d2283b32290a1365",
+      "metadata": {
+        "version": "4.3.1",
+        "status": "VALIDATED",
+        "concept_count": 5255,
+        "alias_count": 2120,
+        "source_hash": "1c105d85b20e1d9c50c1b8fcf9d8ea16e62b082616056fe5f2cde520aff3bfc4",
+        "runtime_hash": "9cbdf43874752c54bd90440db661eb438ca4d0bb369204aa91d19b2cf27779c3"
+      },
+      "replacements": [
+        {
+          "concept_id": "taxonomy_bd88124a52848a5b310cff3dcd1ebf4f837bd9d5008b9b317254ec13c90086b8",
+          "entity_type": "MAJOR",
+          "canonical": "Công nghệ thông tin",
+          "aliases": [
+            "Information Technogogy",
+            "Information Technologies",
+            "Information Technology",
+            "major in IT"
+          ],
+          "group": "MAJOR_COMPUTER_IT",
+          "relations": [
+            {
+              "type": "RELATED_TO",
+              "target_concept_id": "taxonomy_d2632b0c89866b3a106c12391a09fffbe9ee3ce17faed946bbaf46b980fc8070"
+            }
+          ]
+        },
+        {
+          "concept_id": "taxonomy_e5fc63507a52172523d4d1cf29d223e5f804c87d465a13b922d2ac99d8a130ee",
+          "entity_type": "ROLE",
+          "canonical": "Systems Engineer",
+          "aliases": [
+            "System Engineer"
+          ],
+          "group": "ROLE_SYSTEMS_ENGINEERING"
+        }
+      ],
+      "removed_ids": [],
+      "concept_order": null
+    },
+    "4.3.2": {
+      "origin": "artifacts\\full-it-jd-repair-20261023-r1\\taxonomy_v4.3.2.candidate.json",
+      "sha256": "e5e6c897779908c1f3ad0482fe6922116385166da1c838bc884d2d8438034057",
+      "metadata": {
+        "version": "4.3.2",
+        "status": "VALIDATED",
+        "concept_count": 5255,
+        "alias_count": 2119,
+        "source_hash": "212cef75231a2c8ae6ed188332a5edf8d92c72249102c46e3134b6857abbf18d",
+        "runtime_hash": "6be9708b519f1e567342ee403bd02ae58ef35dea8571150db79567fc69e0b53d"
+      },
+      "replacements": [
+        {
+          "concept_id": "taxonomy_e5fc63507a52172523d4d1cf29d223e5f804c87d465a13b922d2ac99d8a130ee",
+          "entity_type": "ROLE",
+          "canonical": "Systems Engineer",
+          "aliases": [
+            "System Engineer"
+          ],
+          "group": "ROLE_SYSTEMS_ENGINEERING"
+        }
+      ],
+      "removed_ids": [],
+      "concept_order": null
+    },
+    "4.4.0": {
+      "origin": "artifacts\\full-it-jd-repair-20261023-r2\\taxonomy_v4.4.0.candidate.json",
+      "sha256": "efadd6f8fad42e4918e567313cc7b16a20ca81711833e501c1cd28ea17250644",
+      "metadata": {
+        "version": "4.4.0",
+        "status": "VALIDATED",
+        "concept_count": 5255,
+        "alias_count": 2120,
+        "source_hash": "20ed2f4f44851f91dcd1d02a7257277c83ec2c230612f191e0a657d30a18bce5",
+        "runtime_hash": "9cbdf43874752c54bd90440db661eb438ca4d0bb369204aa91d19b2cf27779c3"
+      },
+      "replacements": [
+        {
+          "concept_id": "taxonomy_bd88124a52848a5b310cff3dcd1ebf4f837bd9d5008b9b317254ec13c90086b8",
+          "entity_type": "MAJOR",
+          "canonical": "Công nghệ thông tin",
+          "aliases": [
+            "Information Technogogy",
+            "Information Technologies",
+            "Information Technology",
+            "major in IT"
+          ],
+          "group": "MAJOR_COMPUTER_IT",
+          "relations": [
+            {
+              "type": "RELATED_TO",
+              "target_concept_id": "taxonomy_d2632b0c89866b3a106c12391a09fffbe9ee3ce17faed946bbaf46b980fc8070"
+            }
+          ]
+        },
+        {
+          "concept_id": "taxonomy_e5fc63507a52172523d4d1cf29d223e5f804c87d465a13b922d2ac99d8a130ee",
+          "entity_type": "ROLE",
+          "canonical": "Systems Engineer",
+          "aliases": [
+            "System Engineer"
+          ],
+          "group": "ROLE_SYSTEMS_ENGINEERING"
+        }
+      ],
+      "removed_ids": [],
+      "concept_order": null
+    }
+  }
+}

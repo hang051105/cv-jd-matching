@@ -1,0 +1,106 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.idea/
+
+uploads/
+backups/
+artifacts/annotation-private/
+artifacts/handoff/
+artifacts/handoff*/
+mongo_backup*/
+.docker-smoke/
+.cache/huggingface/
+.semantic-cache/
+
+
+# --- Added for GitHub upload ---
+# Personal data / generated output
+artifacts/
+outputs/
+tmp/
+test 100jd-cv/
+*.docx
+*.zip
+
+# Large datasets: keep only what the app/Docker image needs (mirrors .dockerignore)
+data/*
+!data/config/
+!data/reference/
+!data/taxonomy_runtime/
+!data/NGUYEN_ATTRIBUTION.md
+
+# Local tool settings
+.claude/
+.codex/
+.agents/
+
+# Frontend build output
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# --- Match the submission ZIP (scripts/package_submission.py) ---
+# Local-only working files
+AGENTS.md
+docs/
+demo/
+compose.phase2.yml
+# data/config: only the files data_pipeline reads
+data/config/*
+!data/config/sources.json
+!data/config/role_title_discovery.json
+!data/config/role_title_rules_v2.json
+# taxonomy_runtime: taxonomy artifacts only, no review records or reports
+data/taxonomy_runtime/*.review.json
+data/taxonomy_runtime/REPORT.md
+data/taxonomy_runtime/summary.json
+# scripts: only those the Docker image and tests use
+scripts/**
+!scripts/jd_benchmark/
+!scripts/__init__.py
+!scripts/activate_reviewed_taxonomy.py
+!scripts/activation_fault_probe_worker.py
+!scripts/audit_nguyen_taxonomy.py
+!scripts/automatic_ranking_evaluation.py
+!scripts/benchmark_extraction.py
+!scripts/bootstrap_release.py
+!scripts/evaluation_integrity.py
+!scripts/extraction_benchmark_rerun.py
+!scripts/extraction_comparison_report.py
+!scripts/full_it_jd_audit.py
+!scripts/green_dotin_experiment.py
+!scripts/it_subset_experiment.py
+!scripts/jd_benchmark/__init__.py
+!scripts/jd_benchmark/__main__.py
+!scripts/jd_benchmark/journal.py
+!scripts/jd_benchmark/report.py
+!scripts/jd_benchmark/snapshot.py
+!scripts/jd_benchmark/supervisor.py
+!scripts/jd_benchmark/worker.py
+!scripts/jd_development_search.py
+!scripts/jd_extraction_delta.py
+!scripts/ocr_runtime_smoke.py
+!scripts/prepare_semantic_model.py
+!scripts/rapid_thesis_evaluation.py
+!scripts/real_runtime_smoke.py
+!scripts/remaining_jd_audit.py
+!scripts/repair_source_review.py
+!scripts/review_taxonomy_4212.py
+!scripts/reviewed_extraction_benchmark.py
+!scripts/rjdb_experiment.py
+!scripts/rjdb_parallel_system.py
+!scripts/seed_admin.py
+!scripts/seed_language_conversion.py
+!scripts/semantic_runtime_smoke.py
+!scripts/skillspan_experiment.py
+!scripts/synthetic_workflow_measurement.py
+!scripts/taxonomy_completion.py
+!scripts/taxonomy_completion_rules.py
+!scripts/thesis_evaluation.py
+!scripts/thesis_recovery.py
+!scripts/trace_extraction_errors.py

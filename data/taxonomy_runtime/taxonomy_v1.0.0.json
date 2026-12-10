@@ -1,0 +1,4577 @@
+{
+  "version": "1.0.0",
+  "status": "VALIDATED",
+  "concept_count": 569,
+  "alias_count": 375,
+  "source_hash": "a3032e8f87ed739e3ed9a341dcc0403a3931a3b291abbfceb5b3b810895d744a",
+  "runtime_hash": "859df8579f835253b718a2de1ff35f765c43f66ec953d14afd70f49a8e35ab19",
+  "concepts": [
+    {
+      "concept_id": "taxonomy_69b08b7264de90d632d8edefca5233ccb49609b89ee91719ad7b738d19d7080e",
+      "entity_type": "CERTIFICATION",
+      "canonical": "ACCA",
+      "aliases": [
+        "ACCA Qualification"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_234a4a3637b16517a85de605fb07db340161bd7f2a5319fe9907f1380f3f1357",
+      "entity_type": "CERTIFICATION",
+      "canonical": "AWS Certified Data Analytics – Specialty",
+      "aliases": [
+        "AWS Certified Data Analytics"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5071b11bf809aea3fbe72992d21ff15ddffdf3626ca2873822d7ba8af05e333d",
+      "entity_type": "CERTIFICATION",
+      "canonical": "AWS Certified Data Engineer – Associate",
+      "aliases": [
+        "AWS Certified Data Engineer"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_fa6f36ba64cd7ef5df32f36e991562b2c0aac209b1fddf896abf5a82525e6110",
+      "entity_type": "CERTIFICATION",
+      "canonical": "AWS Certified Developer – Associate",
+      "aliases": [
+        "AWS Certified Developer"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9523d9fbb3419117c0221c4c1d7a8389518f3badc3f3bf644d30db5d11e948df",
+      "entity_type": "CERTIFICATION",
+      "canonical": "AWS Certified Machine Learning – Specialty",
+      "aliases": [
+        "AWS Certified Machine Learning"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5d74e4b42be486d9e0f172a3ca1f1c63358b08ab7e1500a10574c580c5ba616f",
+      "entity_type": "CERTIFICATION",
+      "canonical": "AWS Certified Solutions Architect",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d067b92dba030707a76566c9278e3a5d766ac7a6746994c1c7d4489eab3f1017",
+      "entity_type": "CERTIFICATION",
+      "canonical": "CAST",
+      "aliases": [
+        "Certified Associate in Software Testing"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3b3bbc3f13bf8fad6df23d2531a2883d3b8e079e91d4bcc74908b0d2be5e203e",
+      "entity_type": "CERTIFICATION",
+      "canonical": "CBAP",
+      "aliases": [
+        "CBPA",
+        "Certified Business Analysis Professional"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e7fe7f0fe04884f55603a6dd3734251f37e658f4c9d89eb6a5dbfbb8ec3dac0f",
+      "entity_type": "CERTIFICATION",
+      "canonical": "CCBA",
+      "aliases": [
+        "Certification of Capability in Business Analysis"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a8d7728e4c5a3ed6dedd82f1d5d9a3381cd78658d35702c1bed762b513dcf9b1",
+      "entity_type": "CERTIFICATION",
+      "canonical": "CCNA",
+      "aliases": [
+        "Cisco Certified Network Associate"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_27471b6ab032969308588e709d6db79f3242adaeb3c254e7fb95590c06118d7b",
+      "entity_type": "CERTIFICATION",
+      "canonical": "CCNP",
+      "aliases": [
+        "Cisco Certified Network Professional"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f4d8b1bc18ad313f824ae77e5335b62e5f4b505370b5835b3652550832b307fa",
+      "entity_type": "CERTIFICATION",
+      "canonical": "Certified Business Analysis Thought Leader (CBATL)",
+      "aliases": [
+        "CBATL"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4356f780accec676572e84d3e53692eaa67170f214de34c476d46ff833514373",
+      "entity_type": "CERTIFICATION",
+      "canonical": "Certified ScrumMaster (CSM)",
+      "aliases": [
+        "Certified Scrum Master",
+        "CSM"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_efa291d27d1ce4e6ac2b48a3c57207d6e73d3f36b661bdce2598166f3cc87283",
+      "entity_type": "CERTIFICATION",
+      "canonical": "CSQA",
+      "aliases": [
+        "Certified Software Quality Analyst"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f38839487645064e11322e9583f0d216698e556da88530b68f1879b3a9ea8a13",
+      "entity_type": "CERTIFICATION",
+      "canonical": "CSTE",
+      "aliases": [
+        "Certified Software Tester"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1c1587ac2ba051964a6c85e7f0151a9d0659bca053e6ae499217d6c9066b846d",
+      "entity_type": "CERTIFICATION",
+      "canonical": "Data Analytics Professional Certificate",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6c8c528ce84e54d92103f5a3406e2f8b35d9dd5282bb76edff499b82d0ce240c",
+      "entity_type": "CERTIFICATION",
+      "canonical": "ECBA",
+      "aliases": [
+        "Entry Certificate in Business Analysis"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8885922a72ca13b8a951c619bd640d01d8a274889d6a75d3308dfda2f915dee1",
+      "entity_type": "CERTIFICATION",
+      "canonical": "HSK",
+      "aliases": [
+        "Chinese Proficiency Test",
+        "Hanyu Shuiping Kaoshi"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5e8f33ea0e1b18e32aa1a7165c2096e790c4ab8d119409de001ce276574149fb",
+      "entity_type": "CERTIFICATION",
+      "canonical": "IELTS",
+      "aliases": [
+        "International English Language Testing System"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_87b1ed781261201fc8dd402c2bf21cd446b9626b50c772f42adcd2aaf1ee215b",
+      "entity_type": "CERTIFICATION",
+      "canonical": "IIBA-AAC",
+      "aliases": [
+        "Agile Analysis Certification",
+        "IIBA Agile Analysis Certification"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4148226a98fc99d134d42518be0056d08db1f3ae27ca5e95b1eb48fb03dafecf",
+      "entity_type": "CERTIFICATION",
+      "canonical": "ISTQB",
+      "aliases": [
+        "có chứng chỉ ISTQB",
+        "ISTQB Certification"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_02468be0db3be37a3214df7f294356727929f334421a306764191fa2d234e958",
+      "entity_type": "CERTIFICATION",
+      "canonical": "ISTQB Certified Tester Foundation Level (CTFL)",
+      "aliases": [
+        "CTFL",
+        "ISTQB CTFL Certification",
+        "ISTQB Foundation Level"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cd31fc561996bc60830f47bbf078764fd521cf5ccab4837b27c170990c8fb663",
+      "entity_type": "CERTIFICATION",
+      "canonical": "ITIL Certification",
+      "aliases": [
+        "ITIL"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2ed4c71556bd6f59b4a9e3b95437c0c43ee8e4db77dd70c1cddf05663442e9f1",
+      "entity_type": "CERTIFICATION",
+      "canonical": "JLPT",
+      "aliases": [
+        "Japanese-Language Proficiency Test"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_54ee79a97a686b5614738a36c8b7a1bbf70b7bd8b4656f77fa18d0a9d7ac5088",
+      "entity_type": "CERTIFICATION",
+      "canonical": "MCSA",
+      "aliases": [
+        "Microsoft Certified Solutions Associate"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_aefbc678d58a6ac77e89450d0b1ebe138fb6a61f5b6debef88a749d2f5662aa2",
+      "entity_type": "CERTIFICATION",
+      "canonical": "Nielsen Norman Group UX Certification",
+      "aliases": [
+        "NN/g UX Certification"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_479b5cf8a40b431011d22656399f1fda54ed9e1b85baa072d140ff93ce37a962",
+      "entity_type": "CERTIFICATION",
+      "canonical": "Oracle Certified Professional (OCP)",
+      "aliases": [
+        "OCP",
+        "Oracle Certified Professional"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_eddd90c1e167fbfcc72b7b358365480cb9a46cede981b7f7eaf074b5cd18d09c",
+      "entity_type": "CERTIFICATION",
+      "canonical": "PMI-PBA",
+      "aliases": [
+        "PBA",
+        "PMI Professional in Business Analysis",
+        "PMI- PBA"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_abd03f0e4f3c53fb4977d0385b4a043a8538c3f0e5597f4b9c542863f5e13f81",
+      "entity_type": "CERTIFICATION",
+      "canonical": "PMP",
+      "aliases": [
+        "Project Management Professional"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_14d6e0d218dabeafc6c44e10369a1d3ffc9ee6483e1265c705cbe2a55dec1c71",
+      "entity_type": "CERTIFICATION",
+      "canonical": "PSM",
+      "aliases": [
+        "Professional Scrum Master"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f2a544af2a69a92937768b1e94e16fc75317541294ba838430ab912b05412a22",
+      "entity_type": "CERTIFICATION",
+      "canonical": "PSPO",
+      "aliases": [
+        "Professional Scrum Product Owner"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_fd03df407de6d131cbc2af530340fa7663056080c24053e92de007074c4f3b38",
+      "entity_type": "CERTIFICATION",
+      "canonical": "Scrum Master Certification",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8240c1ef0e64b29815fe6641e730611e22b246455fa21f684a8ef98209843012",
+      "entity_type": "CERTIFICATION",
+      "canonical": "Tableau Certification",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_afdf3a95c50688a69786a7e048794085aef8a139d2a28d84c39eb074ee1a0c75",
+      "entity_type": "CERTIFICATION",
+      "canonical": "TOEFL",
+      "aliases": [
+        "Test of English as a Foreign Language"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_15bba83dfc2e222850813f9e69ec0ea71041c05a62d04e23cf9be8609448e814",
+      "entity_type": "CERTIFICATION",
+      "canonical": "TOEIC",
+      "aliases": [
+        "Test of English for International Communication",
+        "Toeic 550 trở lên"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_29ced2221f0bf3e5975b0e8afb6bdd82244c47d5a712c429c0959eb9e479e060",
+      "entity_type": "CERTIFICATION",
+      "canonical": "TOGAF Certification",
+      "aliases": [
+        "TOGAF"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e2c8b5298ba3365dd662d7d22b79d7dcc5aad29a77bf64eea335f7569163fd08",
+      "entity_type": "CERTIFICATION",
+      "canonical": "TOPIK",
+      "aliases": [
+        "Test of Proficiency in Korean"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_dee9ce173e31b9ff08ff404e35fb18dc8429eebc70054a958e4f003cdd8f60ec",
+      "entity_type": "DEGREE",
+      "canonical": "Cao đẳng",
+      "aliases": [
+        "Associate Degree",
+        "College Degree"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5151d5810288d3f2c67ead4c146608d52aa8bc94457bbcd445a193ad9770d4b0",
+      "entity_type": "DEGREE",
+      "canonical": "Thạc sĩ",
+      "aliases": [
+        "Master",
+        "Master Degree",
+        "Master's degree"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_905b3aeaa7aab8d5bcba94dc87f4f16b726840a0ac2a56f4c4c4ee882c70969b",
+      "entity_type": "DEGREE",
+      "canonical": "Tiến sĩ",
+      "aliases": [
+        "PhD"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_413dc0ac3ee09ca8a63d80e8209c744765e3145b3866a2df843ed31263cc7703",
+      "entity_type": "DEGREE",
+      "canonical": "trung cấp",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4d759a393c998a0652ed781577d645564d39f5cd1022ce8f1af008ead8259d2b",
+      "entity_type": "DEGREE",
+      "canonical": "Đại học",
+      "aliases": [
+        "Bachelor",
+        "Bachelor Degree",
+        "Bachelor's Degree",
+        "Cử nhân"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_058c614bbc5227cf475681bda2cf88acac2f07ade8c19c32715de9f18fe6076d",
+      "entity_type": "INDUSTRY",
+      "canonical": "Bán lẻ",
+      "aliases": [
+        "Retail"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2c78405455cdce8add14574ef264f04deaa6e4260e1487d4e5e87aad9da17890",
+      "entity_type": "INDUSTRY",
+      "canonical": "Bảo hiểm",
+      "aliases": [
+        "Insurance"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cb2c5a6e96615c9a42022ad3072756ab4d8be8a3265def6c986b73f26b3e0f12",
+      "entity_type": "INDUSTRY",
+      "canonical": "Bất động sản",
+      "aliases": [
+        "Real Estate"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3c6fb550847c03ffbf2bd951a8d0d6370409182d1f27a03f8cd91f64c982254c",
+      "entity_type": "INDUSTRY",
+      "canonical": "Chuyển đổi số",
+      "aliases": [
+        "Digital Transformation"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_02b580e387ccc8680a67afc3e9a287c8c340707507968f435af54d0cf499dc6a",
+      "entity_type": "INDUSTRY",
+      "canonical": "Chính phủ",
+      "aliases": [
+        "Government"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5bc6ddfd555680a245d0f0d4140f0cabd3c715f3904a9d816e07d8d82c95a0f4",
+      "entity_type": "INDUSTRY",
+      "canonical": "Chứng khoán",
+      "aliases": [
+        "Securities"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d2632b0c89866b3a106c12391a09fffbe9ee3ce17faed946bbaf46b980fc8070",
+      "entity_type": "INDUSTRY",
+      "canonical": "Công nghệ thông tin",
+      "aliases": [
+        "CNTT",
+        "Information Technology",
+        "IT"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_50480c6644158faf5cc5673ed88126ad91b00d1ad74ee48c83a9a497a712e703",
+      "entity_type": "INDUSTRY",
+      "canonical": "Digital Marketing",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_162080a478724a2823da15403bb24ba32df0410accd4e6e3644f383833790a39",
+      "entity_type": "INDUSTRY",
+      "canonical": "Du lịch",
+      "aliases": [
+        "Tourism"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f2f711ca0a72925fa1ae0de7d7002ab65b79db7fc9dca7fb160463008379d809",
+      "entity_type": "INDUSTRY",
+      "canonical": "EdTech",
+      "aliases": [
+        "Education Technology"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b1d8aac349b5518b16431c2dce00c4f99d4fc385b11f8092da3c69ed5fe7dcad",
+      "entity_type": "INDUSTRY",
+      "canonical": "Esports",
+      "aliases": [
+        "esport"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_de903eba9fba4510be15d37c555c7cfb2c2fb76e30dae7dee2a5b03f6b729bc4",
+      "entity_type": "INDUSTRY",
+      "canonical": "Fintech",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_105ca65fbde914a03f594bfaf3f77237b9f9dc9d1a475c823656c3d23baaac47",
+      "entity_type": "INDUSTRY",
+      "canonical": "Food Industry",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4594759710b3591f4b540b50c4f1f2f44c00c7aa0521cbd033c233d9a565113b",
+      "entity_type": "INDUSTRY",
+      "canonical": "Giáo dục",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d6f70c318c97e00ce200928eda16a63017fe7e2cbdda888296dcdbc9daa0de85",
+      "entity_type": "INDUSTRY",
+      "canonical": "Hải quan",
+      "aliases": [
+        "Customs"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f60d51aeac95dfd793c54ba6995bd96a5198ce500661c060abfe00ee56635144",
+      "entity_type": "INDUSTRY",
+      "canonical": "Kế toán",
+      "aliases": [
+        "Accounting"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4858972b3a999f4210fe11a8bf7aebc684b7e4c333b2a1e66f459a3598c8ac90",
+      "entity_type": "INDUSTRY",
+      "canonical": "Logistics",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_41e778a465dbcdd00353faa22bb594b8cdffa0a2c5abe2fe22c911e9163769c1",
+      "entity_type": "INDUSTRY",
+      "canonical": "Ngân hàng",
+      "aliases": [
+        "Banking"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_16db13f5082d3bc4085eb60de93af43cdc6a3a3348f1d49a44147009c0b06350",
+      "entity_type": "INDUSTRY",
+      "canonical": "Phần mềm",
+      "aliases": [
+        "Software"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_124c47574d79cc7fb0ee3f9fd1fccb127a580a3fe7a268133eead1a29cf7b575",
+      "entity_type": "INDUSTRY",
+      "canonical": "Sản xuất",
+      "aliases": [
+        "Manufacturing"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_06d558a2dec7928292fa48154612b95f1026e762e376c67081a3f6ac28e6cebb",
+      "entity_type": "INDUSTRY",
+      "canonical": "Telesales",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_30c256a2b597f310c3f7d3f397605c04dba125f049a05f9f53d4a7e78d697df3",
+      "entity_type": "INDUSTRY",
+      "canonical": "Thanh toán",
+      "aliases": [
+        "Payments"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e7607062f296f16ff2d9f4bd190f99b42b54f05c59ba5783fac39536e6e5b53e",
+      "entity_type": "INDUSTRY",
+      "canonical": "Thanh toán điện tử",
+      "aliases": [
+        "Electronic Payments"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3acceea2422610611d96d28e02b397c848fbe3638ea1e63175ccca514ae534e9",
+      "entity_type": "INDUSTRY",
+      "canonical": "Thương mại điện tử",
+      "aliases": [
+        "E-Commerce",
+        "ECOMMERCE"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d662d4763717d89ee0e0fabf63723dede28862ce0be64246ff7ee593939e0555",
+      "entity_type": "INDUSTRY",
+      "canonical": "Tài chính",
+      "aliases": [
+        "Finance"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ac07ca6a30be69e80cae33c276704adba0a1269de14ddc324f76dd1716967ca3",
+      "entity_type": "INDUSTRY",
+      "canonical": "Tài chính tiêu dùng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d69a36ebf086224441095bad51fcb7c73695f67ff29e491d08dcacc8abeed07f",
+      "entity_type": "INDUSTRY",
+      "canonical": "Tài chính – Ngân hàng",
+      "aliases": [
+        "BFSI",
+        "tài chính ngân hàng"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c836ecbc85b6875690e58235be992a8242265e9a8ade2429a063937551115c37",
+      "entity_type": "INDUSTRY",
+      "canonical": "Viễn thông",
+      "aliases": [
+        "Telecom",
+        "Telecommunications"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_70169c62cfc2fc011bdd8911a45d99641c3b237296159ab9e03015f7eefd9f46",
+      "entity_type": "INDUSTRY",
+      "canonical": "Ví điện tử",
+      "aliases": [
+        "Digital Wallet"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5299230f1e3a2b3df12769cd499b1abea965d19a7ec11a17c820a994074865b1",
+      "entity_type": "INDUSTRY",
+      "canonical": "Y tế",
+      "aliases": [
+        "HEALTHCARE"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3264449273103765a5153b753fd92b0a43344489594753c162c83dfc5960e18b",
+      "entity_type": "LANGUAGE",
+      "canonical": "Mandarin",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_66d055a3b9200d203ef87d3173f5af89777f9ad1c8b08d83208c5111dddfd0af",
+      "entity_type": "LANGUAGE",
+      "canonical": "tiếng Anh",
+      "aliases": [
+        "biết tiếng Anh",
+        "ENGLISH",
+        "giao tiếp Tiếng Anh",
+        "tiếng Anh cơ bản",
+        "Tiếng Anh giao tiếp",
+        "trao đổi tiếng Anh cơ bản",
+        "đọc hiểu tài liệu Tiếng Anh"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_15d4b3c5b46279328760fee44c240b2e2fee3cd4f419f2c955b3e081b31e7bf8",
+      "entity_type": "LANGUAGE",
+      "canonical": "tiếng Hàn",
+      "aliases": [
+        "Korean"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_364133d29c697f143b2d8a4536fcc7d090b580aac2b8412bd7a6839f6638c26a",
+      "entity_type": "LANGUAGE",
+      "canonical": "tiếng Nhật",
+      "aliases": [
+        "Japanese"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_79cd629b1e81fbd893dc3d297320810602e7ce9d613096cce0f20bc149f137e9",
+      "entity_type": "LANGUAGE",
+      "canonical": "tiếng Pháp",
+      "aliases": [
+        "French"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d499d20ff5ffde41ff99cff2c347f7ec11866b02a28523c167eaad0f4675b5dc",
+      "entity_type": "LANGUAGE",
+      "canonical": "tiếng Trung",
+      "aliases": [
+        "Chinese"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9da25b83da6ca30f5890cc9d0a51215e51b55bb131d3d33d7574626e1a498d95",
+      "entity_type": "LANGUAGE",
+      "canonical": "tiếng Việt",
+      "aliases": [
+        "Vietnamese"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_26c0fb083347c04035850e9c9fd954c442d8b4006fb4e93a84583af0111452e6",
+      "entity_type": "LANGUAGE",
+      "canonical": "tiếng Đức",
+      "aliases": [
+        "German"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6bb49da006b3f698d1f3423f2e4158d317dde6c7000f5e6a29cfb6e93ea59cd4",
+      "entity_type": "MAJOR",
+      "canonical": "An toàn thông tin",
+      "aliases": [
+        "bảo mật hệ thống",
+        "Information Security"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d4cd42cf291a37c1af32167311d24da7c6fc69b3ad0c0b788e3b7933908c9a1c",
+      "entity_type": "MAJOR",
+      "canonical": "Automotive Engineering",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_699e1ec73321342f58da45514d74d449ffa722b064f8759fb9d1d338b30d6ff1",
+      "entity_type": "MAJOR",
+      "canonical": "Business Analytics",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_664adf22244340d4f9535a14be4ba47ffa6e76a773aede7852956ef0c094055f",
+      "entity_type": "MAJOR",
+      "canonical": "Business Intelligence",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ebcd058e764d477a7d8aba6b742c85ffd88862a3a6ef94a9e9676fe638e14738",
+      "entity_type": "MAJOR",
+      "canonical": "Business Studies",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0910779af7892156df40c20b006a4471da8e0b5e649215307a11337c6c6f5782",
+      "entity_type": "MAJOR",
+      "canonical": "Bán dẫn",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6a769804d1adb511cc7e0574b0608eabc173a8c7046c4349e038f67548a7fe78",
+      "entity_type": "MAJOR",
+      "canonical": "Báo chí",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f9e9e38fd77841a7c04d754fd468137186018fe097a6396f3b3a092862628759",
+      "entity_type": "MAJOR",
+      "canonical": "Bảo hiểm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_76d01db6d187f57de8049add8e5a40fc6f2a6567fc96bd20a9aba3b4601ddbcd",
+      "entity_type": "MAJOR",
+      "canonical": "Bảo vệ thực vật",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b0f801f065a832b13be7b153838882291bd098a318ac5df0a959fb627a6e7221",
+      "entity_type": "MAJOR",
+      "canonical": "Chuỗi cung ứng",
+      "aliases": [
+        "Supply Chain"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3ebdfa158595995210def1561c65e3edc22184529344eb66b81ec4af2812f88e",
+      "entity_type": "MAJOR",
+      "canonical": "Chứng khoán",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ae28ffd118e0bbe1242ac3cd6f17030df02a6406b875dad026480186145dbdb0",
+      "entity_type": "MAJOR",
+      "canonical": "Công nghệ chế tạo máy",
+      "aliases": [
+        "Machining Technology"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cb9f5fc77a2127657a0c5143fe18a6dbaef477c9bbac21ab4eac7b4890999186",
+      "entity_type": "MAJOR",
+      "canonical": "Công nghệ kỹ thuật số",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_71ff69f22a8ad8da905ca0c67e5e7edb832b25b49cff1d71e53296fad3062247",
+      "entity_type": "MAJOR",
+      "canonical": "Công nghệ sinh học",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bd88124a52848a5b310cff3dcd1ebf4f837bd9d5008b9b317254ec13c90086b8",
+      "entity_type": "MAJOR",
+      "canonical": "Công nghệ thông tin",
+      "aliases": [
+        "CNTT",
+        "Information Technogogy",
+        "Information Technologies",
+        "Information Technology",
+        "IT"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_49f168a11658fe401bb78de6d3daddbbcdf0b91fdec022893f85fba193563d94",
+      "entity_type": "MAJOR",
+      "canonical": "Công nghệ thực phẩm",
+      "aliases": [
+        "Công nghệ hóa thực phẩm",
+        "Food Engineering"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3b8894d89b304d7324231ffad8b8ef757b8cd93c60176888bf1fe23e1a2e2395",
+      "entity_type": "MAJOR",
+      "canonical": "Cơ điện",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b59b95eb7f2d65502772c6b6fad150678c633cd1bc304c252191c4ae97e712df",
+      "entity_type": "MAJOR",
+      "canonical": "Cơ điện tử",
+      "aliases": [
+        "Cơ điện tự",
+        "electromechanics",
+        "Mechatronic Engineering",
+        "Mechatronics Engineering"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e48d1ac83573e6db40b4444b9af989d8d60e8338acc5ae5ec85ec8f066200e55",
+      "entity_type": "MAJOR",
+      "canonical": "Cầu đường",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0e9000f5b811eeb913d6408b0e2785c1fe6dadcefaf3d75b2baaf30333874ed8",
+      "entity_type": "MAJOR",
+      "canonical": "Data Engineering",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bcc54c8f900cb775cb5e99120578b81758980498ce8f513b97e282fc9ca4b26f",
+      "entity_type": "MAJOR",
+      "canonical": "Du lịch",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4d74ce83a9a2ce9e6770fc4ebebdbf1c11bdaf408e2907986aba9f4d8b63162b",
+      "entity_type": "MAJOR",
+      "canonical": "Dược",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ba6d13f267d110542d657400aa331f64a3665d224df8953e68b8194c8ae4241d",
+      "entity_type": "MAJOR",
+      "canonical": "Dữ liệu",
+      "aliases": [
+        "Data"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_38debd509a76e5ba13e6288c6032507849e590a4570f7e90cecbf856cc6b891a",
+      "entity_type": "MAJOR",
+      "canonical": "Giao thông vận tải",
+      "aliases": [
+        "giao thông vân tải"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cd74fc675f383dc2b3f0442609ecf74b601633e516de293af04923cb42250b1c",
+      "entity_type": "MAJOR",
+      "canonical": "Hóa học",
+      "aliases": [
+        "Hóa"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a75dd1a8a889bc5749be023e132331721d165a38d6afaf8e717bdef672e59152",
+      "entity_type": "MAJOR",
+      "canonical": "Hóa phân tích",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2b8fc5f86ac015a42b733421b5c8a29573fcf412a85a7b5ad32ce025fac78b1d",
+      "entity_type": "MAJOR",
+      "canonical": "Hệ thống thông tin",
+      "aliases": [
+        "Computer Information Systems",
+        "HTTT",
+        "Hệ thông thông tin",
+        "hệ thống thông tin…",
+        "Information Systems",
+        "IS"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9afcc2d29547eacbdca91f225fdfe4a1422b0d7965fdb17dc0ebd20ed89ae581",
+      "entity_type": "MAJOR",
+      "canonical": "Hệ thống thông tin kinh tế",
+      "aliases": [
+        "hệ thống thông tin kinh tế…"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_550c643d8a6216b5adb7194c85942fa13eb87ccf81f5d278d6386f8b55e3fa2c",
+      "entity_type": "MAJOR",
+      "canonical": "Hệ thống thông tin quản lý",
+      "aliases": [
+        "HTTTQL",
+        "Hệ thống quản lý thông tin",
+        "Management Information",
+        "Management Information Systems",
+        "MIS",
+        "Tin học quản lý"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_30018b75d411698032be3d16168c684590e74a2ce6ccf98888a6efb528867ad0",
+      "entity_type": "MAJOR",
+      "canonical": "Hệ thống điện",
+      "aliases": [
+        "power system engineering"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6b10872dc525ad5d283753d9cd6eca2cbf66fe0f03520df4c23aabf5c8a7b374",
+      "entity_type": "MAJOR",
+      "canonical": "Information Technology Business Management",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1f86ee66f0d116437671fb4c0fb07583c0731e1a08c9158a76f07b2519bf1e97",
+      "entity_type": "MAJOR",
+      "canonical": "Khoa học cây trồng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_04274860035520ce0f48e0c3b336786d268585ed9b2f176d3f795745e0d3bf46",
+      "entity_type": "MAJOR",
+      "canonical": "Khoa học dữ liệu",
+      "aliases": [
+        "Data Science",
+        "Data Sciense",
+        "DS"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3098e095c2587ee560f34ff83f17c1bf7c0b45446b97243c28b8f7849c97b0b8",
+      "entity_type": "MAJOR",
+      "canonical": "Khoa học kỹ thuật",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1f67b7edef1c08b38729d563da821b502195e1fbdb68b8c94c021c6e3bfa335c",
+      "entity_type": "MAJOR",
+      "canonical": "Khoa học máy tính",
+      "aliases": [
+        "Computer Science",
+        "Computer Science Engineering",
+        "Computer Sciences",
+        "CS",
+        "KHMT",
+        "Khoa học máy",
+        "Khoa học máy tính…",
+        "Khoa học máytính"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5068d0fa81aa37e24c4b83b401c4436c66409fcf005a6a4bbeb73a4a7330f45e",
+      "entity_type": "MAJOR",
+      "canonical": "Khoa học thông tin",
+      "aliases": [
+        "Information Science"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_19a637c452acf387fa4c37cc3fe5cc6dd0f675e3fd2c095ee8de058867f33adf",
+      "entity_type": "MAJOR",
+      "canonical": "Khoa học vật liệu",
+      "aliases": [
+        "Materials",
+        "Materials Science",
+        "Vật liệu"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cfbf34a684ff4a668b64a6bb93f921c13e7679245d7a1fbeaf29ba4bf5fa09b8",
+      "entity_type": "MAJOR",
+      "canonical": "Kinh doanh",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c21c9e375362edc270436fd34e8970f9c6e6b70283fb66a81be5a3b8d20eb9bd",
+      "entity_type": "MAJOR",
+      "canonical": "Kinh doanh quốc tế",
+      "aliases": [
+        "thương mại quốc tế"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d8ba674acb5d14fdf21488997162cc7d232f88eb799bf9c25e88b39cdb4b0ba8",
+      "entity_type": "MAJOR",
+      "canonical": "Kinh tế",
+      "aliases": [
+        "Economics",
+        "Kinh tế học",
+        "Kinh tế…"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_083bd9357845572c20f468c8adb318b8247eb31e1a2f14dfc89ffbc549c6e626",
+      "entity_type": "MAJOR",
+      "canonical": "Kinh tế - Tài chính",
+      "aliases": [
+        "kinh tế tài chính"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_269be81848d7c0871aab1a25e2b8fdc5231921c5434bd06bedc3676cdff32130",
+      "entity_type": "MAJOR",
+      "canonical": "Kinh tế lao động",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e90fe1dfdc0f402d9f42ac94545bbe5217cbc10c9bbdcb3e2c6d89debef9ecc8",
+      "entity_type": "MAJOR",
+      "canonical": "Kinh tế lượng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_db41838e55bacd1c5938ca395f7f251081a13472384b4fb91620354314fdc287",
+      "entity_type": "MAJOR",
+      "canonical": "Kinh tế xây dựng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b38b10cd7c8a1792b8bc0ffb70bdc278fb062b584c4143d74b7921754d157077",
+      "entity_type": "MAJOR",
+      "canonical": "Kiến trúc",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2f177014b47d9e87f5c0ff2f1148596dbfb2595b9c4f4b62ea4fedf78e6e3b2e",
+      "entity_type": "MAJOR",
+      "canonical": "Kiểm toán",
+      "aliases": [
+        "Auditing"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_83970b32135651b733a79dd7b0361d768a97cb2ebbca66814aa282d6295bd102",
+      "entity_type": "MAJOR",
+      "canonical": "Kế toán",
+      "aliases": [
+        "Accounting"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ace63b7198cacf0137af937ef7c64cdbb464a4bbcc6f2ae1505b4b28f030f217",
+      "entity_type": "MAJOR",
+      "canonical": "Kế toán - Kiểm toán",
+      "aliases": [
+        "Kiểm toán kế toán",
+        "Kế toán Kiểm toán",
+        "Kế toán – Kiểm toán",
+        "Kế toán- Kiểm toán"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b601c040ea2e01339c3b0a5b75cdb0f97b76de510ff2ec30dad26c80f852792f",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật bao bì",
+      "aliases": [
+        "Packaging Engineering"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0b3e63945d73f468eb5b139e4179b474a324070aa3536cd8f1f00d434cd32fad",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật công nghiệp",
+      "aliases": [
+        "Industrial Engineering"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_801a77d31c616d165832f0f322a04dbb7cfeb5bb0d34ca6bfd0203b4a6b4833a",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật cơ khí",
+      "aliases": [
+        "Cơ khí",
+        "Mechanical",
+        "Mechanical Engineering",
+        "Mechanics"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c686779891c2111290d085cb6ec69c9d16dc552b3e2664b88b40776d877665c9",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật hóa học",
+      "aliases": [
+        "Chemical",
+        "Kỹ sư hóa"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bc7d56ef48854faa42dd43b324772fefdc7fb5bc1043e2989289ba5d2efaa5cf",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật kết cấu",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_46ac478f7c61e92a17e0ea11b8bcf77d0333d9311919c37c58c2a816159116eb",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật máy tính",
+      "aliases": [
+        "Computer Engineering",
+        "Công nghệ máy tính",
+        "Kỹ sư máy tính"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_afa3d218bcb3cbebd3da7bf2c17902d2eb786ff7a15945b0efc5b4f1caeacc13",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật nhiệt",
+      "aliases": [
+        "Nhiệt",
+        "Refrigeration Engineering"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_aa5c22773df131f12ac6d38b97b94bbeeb91327c17344917105a51ae61615e5b",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật nhựa",
+      "aliases": [
+        "Plastics Engineering",
+        "Vật liệu nhựa"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_eabd16e0d6c20b3b428e35aca6591b09a71536b7d078d0cc1dc257230eb2335b",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật phần mềm",
+      "aliases": [
+        "CNTT – phần mềm",
+        "CNTT-Phần mềm",
+        "Computer Software",
+        "Công nghệ Phần mềm",
+        "IT Phần mềm",
+        "IT Software",
+        "Kỹ sư Phần mềm",
+        "Phát triển phần mềm",
+        "Phần mềm",
+        "Phần mềm CNTT",
+        "SE",
+        "Software",
+        "Software Engineering"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ada20c519ef67efadeef193fffd02b5ab8c85412aa976cdae99069217f3a5a2b",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật xây dựng",
+      "aliases": [
+        "Civil Engineering"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d2ce85ed1e03f2cbf3d20a99eff91da12689bcfb19414d78f97b68bf65c0fe2f",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật y sinh",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7a1fc14a8afdc122f253dbfa87ed928a822c245fb17522999f6b5060c29e3be6",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật điện",
+      "aliases": [
+        "Electrical",
+        "Electrical Engineering",
+        "Điện"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b7242feaab4fb46e1ece56b78ba27e098dbab7492795760d867e5ddfaa353df1",
+      "entity_type": "MAJOR",
+      "canonical": "Kỹ thuật điện tử",
+      "aliases": [
+        "Electronic Engineering",
+        "Electronics Engineering"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e21c733920dabcc36bcb9379c9a2d12cfc3e01bacb9c0cbed6350dc98e388dfc",
+      "entity_type": "MAJOR",
+      "canonical": "Logistics",
+      "aliases": [
+        "vận tải logistics"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ab29b63522f15872ff7f5cacbb9512f3ee0a5f137f6db0a4c585113db179e3b9",
+      "entity_type": "MAJOR",
+      "canonical": "Logistics và Chuỗi cung ứng",
+      "aliases": [
+        "Logistics & Supply Chain",
+        "supply chain management"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_98755afcabd8837e4f6229987a1961f8acd08863132ae1cb4cc214c79866bd9d",
+      "entity_type": "MAJOR",
+      "canonical": "Luật",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_14b8cabafc2e8380cf4364f1466d625c4e5531c305cfa784b379607002c926bd",
+      "entity_type": "MAJOR",
+      "canonical": "Marketing",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_11cb5a0edacf3fcad43cc8dfd443ef3e4c72ff3c9dc9af16638bd762e8f2ab67",
+      "entity_type": "MAJOR",
+      "canonical": "Marketing số",
+      "aliases": [
+        "Digital Marketing"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1af569eb1beb8d9496ab2f4c75f5a9cca9884771caaefe6a393ce635e67923f2",
+      "entity_type": "MAJOR",
+      "canonical": "Mạng máy tính",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f1dd4ec6a6aa1c5b316437b93cd54af005dc48ce924df6ec376cb812aa1f475b",
+      "entity_type": "MAJOR",
+      "canonical": "Ngoại thương",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ea8422b8ba300840330d0afedf2c1e8baa4fcd343567f43dd025d7ae3aae2cbf",
+      "entity_type": "MAJOR",
+      "canonical": "Ngôn ngữ",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ffbcd3e16cb284f80f499d934d475d211ef6a0efef1bb44c06c3af1b0251d6b7",
+      "entity_type": "MAJOR",
+      "canonical": "Ngôn ngữ Hàn",
+      "aliases": [
+        "Korean Language Studies"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_360ffaf376a557c52710549ce0f918ad536ba029c68eddde2afa3b6f8b9a7965",
+      "entity_type": "MAJOR",
+      "canonical": "Ngôn ngữ Nhật",
+      "aliases": [
+        "chuyên ngành tiếng Nhật"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6db8cf059f9749541368f6659efeba4deb85759b2415cbc5df52980e6fafc53d",
+      "entity_type": "MAJOR",
+      "canonical": "Nông học",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b62ad7a10dcff276c579cc6d8829c830a650b16f0d5043959c49f372387cd8d9",
+      "entity_type": "MAJOR",
+      "canonical": "Nông nghiệp",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bb41e9170a271e36c4007ff5f33de2b47a625a8ee49df4dd878e281aa497ae27",
+      "entity_type": "MAJOR",
+      "canonical": "Năng lượng tái tạo",
+      "aliases": [
+        "Renewable Energy"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f5eb6fefcb824a5f59c826184ac0b1630c7ba77c99c0af20793d79d95fbae008",
+      "entity_type": "MAJOR",
+      "canonical": "Occupational Health and Safety",
+      "aliases": [
+        "Occupational Health",
+        "Safety"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0929e32b46c9ba6b660d84fdf218bf035454fb02160fc50ffa0d09e8cdbde938",
+      "entity_type": "MAJOR",
+      "canonical": "Phát triển tổ chức",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8532d4441334900f8ce767e326892897eb6f0f8b701e02c49e5810384569adcf",
+      "entity_type": "MAJOR",
+      "canonical": "Phân tích dữ liệu",
+      "aliases": [
+        "Data Analytics",
+        "Informations Analytics"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_44379827783fe3438ee60048a4c70b3252e8bdda16eaa46908e8db6ce0b484ac",
+      "entity_type": "MAJOR",
+      "canonical": "Phân tích kinh doanh",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4b6a584009191f593cc61d1ae78292849b7450ba65dcc98b7abc8e5ddd61aa7e",
+      "entity_type": "MAJOR",
+      "canonical": "Phân tích nghiệp vụ",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_32e8dad10ace70142b2695075492ce207a0b8687185631badb1a58e4ed3d6fb5",
+      "entity_type": "MAJOR",
+      "canonical": "Phân tích định lượng",
+      "aliases": [
+        "Quantitative Analysis"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_79bee50457a16b1acd65d6a91ccd9b11d681e349df859b587a985672528af628",
+      "entity_type": "MAJOR",
+      "canonical": "Phần mềm tự động hóa",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b175c15574975c4cd34c6927ebf0eb5d2bb61c4b645537e6d211ed35663c5621",
+      "entity_type": "MAJOR",
+      "canonical": "Polyme",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_776417e6603f882e8b6562acc4e426458e78d177e076d56b44ad51a42a89b45b",
+      "entity_type": "MAJOR",
+      "canonical": "Quang học",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0eb2f299a72b59d68ff143cfa5bf2375ee4916e0cfe7ac037ddf1d5b751ceb99",
+      "entity_type": "MAJOR",
+      "canonical": "Quay dựng video",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_db0eed0b065638c24e26d4fb5e7bf6e8ff5474ee65ffdc61628cd37a4bbac327",
+      "entity_type": "MAJOR",
+      "canonical": "Quản lý",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_91661474b55e6f1e81abd0f18799e47eb1b995316333f83995ba4b64034c9e51",
+      "entity_type": "MAJOR",
+      "canonical": "Quản lý chất lượng phần mềm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0ba85ae4dea7e0a24089fcad953f899a15f25ee665802d176902e80042943170",
+      "entity_type": "MAJOR",
+      "canonical": "Quản lý công nghiệp",
+      "aliases": [
+        "Industrial Management"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b1c90a7952585a9269442bab9b696b2222d3a80ea401c400361474a78938bc08",
+      "entity_type": "MAJOR",
+      "canonical": "Quản lý dự án",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2c70a0d9756829769fde18f841ca04d47efb9869760dc2d7a433931e72a4ab0a",
+      "entity_type": "MAJOR",
+      "canonical": "Quản lý thông tin",
+      "aliases": [
+        "Information Management"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_822c7ea614d9b974d39adad00c02a3a9b9eafce181d1dd1b2c9d654a90e12f77",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3b230e4dd04105d1875c0d5da42a9167becc3ca830c2803b56849b93ffd3959f",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị chất lượng",
+      "aliases": [
+        "quản lí chất lượng",
+        "Quản lý chất lượng",
+        "quản lý chất lượng…"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_48bcff3601bc9b69969e3017a8b2430054064b94657edd4cde636e0c1e62588d",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị doanh nghiệp",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9972ed98681946e19ac84c393e436f3a66232b8a9e4846156cf66bc8105de699",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị dữ liệu",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3efd353d94b6b40831877513b89256b0af6c0e2047c76ccdd70e2b74ca8e363a",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị hệ thống thông tin",
+      "aliases": [
+        "QTHTTT"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7b99b8a43533fad095daaf75c94b4a7fd47d8af957e53e045384277793b94ddd",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị kinh doanh",
+      "aliases": [
+        "Business Administration",
+        "chuyên ngành Quản trị kinh doanh",
+        "QTKD"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f83355fa79f9cff9a674e3d94dc5f302733e026cdd43b249e944a1d42233dc74",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị kinh tế",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2c3f504601493c55937b1204a290bce9bec4270d9799427eeadf7d105981d714",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị Nhân lực",
+      "aliases": [
+        "Human Resource Management",
+        "Human Resources",
+        "Quản trị nguồn nhân lực",
+        "Quản trị Nhân sự"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_44b97411a6d775c0f1d0cb99f38166c28ba8512c8947d342287928f5bf9eb7eb",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị rủi ro",
+      "aliases": [
+        "quản lý rủi ro"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_069395513c96c76274bd32919ecd5d050451c18c75398d7f09cccdde2e4c2331",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị sản xuất",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_80e2fa5f6678118a8ed2bc3b644d74c1a038431d888fa843b12a857e56fb5b8a",
+      "entity_type": "MAJOR",
+      "canonical": "Quản trị vận hành",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b232d8878408e88e029b8c1aeb9323ad611efb1036638b208344dbd6fcc180f0",
+      "entity_type": "MAJOR",
+      "canonical": "Sư phạm Toán",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_89b3c945a244778f92155d27520a79261080011566ec68c87b6f1b6fa9fca159",
+      "entity_type": "MAJOR",
+      "canonical": "Sản xuất",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_52098e751fc2c7fb05a9cd0d580da630c96e372297c2a9c0ffe015358e3a9bed",
+      "entity_type": "MAJOR",
+      "canonical": "Thiết kế Game",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_690d37d2e817e55f3512ad3f9027b9173e6602e3b349c0ac23f3296c1298e148",
+      "entity_type": "MAJOR",
+      "canonical": "Thiết kế đồ họa",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c4b69a751c9752cb20697b0486589481d359679a7b262259f2b02f79ee49c0ab",
+      "entity_type": "MAJOR",
+      "canonical": "Thương mại",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5b2054daecdd3c89a8c6c96105f9d70f9cfd1b35e9334bdb5fdec6cd7b48b57f",
+      "entity_type": "MAJOR",
+      "canonical": "Thương mại điện tử",
+      "aliases": [
+        "E- Commerce",
+        "TMĐT"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ba73769037b3304fc2270b463481499dfb0320460d892da63d4eb1b30b7dbb64",
+      "entity_type": "MAJOR",
+      "canonical": "Thống kê",
+      "aliases": [
+        "Statistics",
+        "– Statistics"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_fa32c14e1cd180c7c5b590c60216f84648b5b2e15a9d60df531dab70ec35ebdb",
+      "entity_type": "MAJOR",
+      "canonical": "Thống kê tin học",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_87e946dc258be26bd7f26ce581f3b9c7272e0f3c8e2bdda0059b7d70da3d0190",
+      "entity_type": "MAJOR",
+      "canonical": "Tin học",
+      "aliases": [
+        "Informatics"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_979243a76540ea3e9ca7dc497e0019968e8871b98df64b9e50291829925b8574",
+      "entity_type": "MAJOR",
+      "canonical": "Tin học kinh tế",
+      "aliases": [
+        "Tin Kinh tế"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_304fdd49098ffebb88186b8ba0518337dfdea68fa2b56ef6951454450ca369af",
+      "entity_type": "MAJOR",
+      "canonical": "Tin học tài chính kế toán",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3198d556e7692f5f85318a6a9358fff403bc01c8254d3e1a8d211ec4375417b8",
+      "entity_type": "MAJOR",
+      "canonical": "Tin học ứng dụng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9ec7cbed66390ff7c7765cefc577846516b2670816bba7357b8f6537c80313ed",
+      "entity_type": "MAJOR",
+      "canonical": "Tiếng Anh thương mại",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_eb5622e540d4847c780499d4f7bf18b874fa9691c48b6b9c50e688853eb15661",
+      "entity_type": "MAJOR",
+      "canonical": "Toán - Thống kê",
+      "aliases": [
+        "Toán thống kê",
+        "Toán – Thống kê"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_42131d4762b0b98dff484f5b18ca76342b134a5bb85c163e7bca28a88473ade5",
+      "entity_type": "MAJOR",
+      "canonical": "Toán học",
+      "aliases": [
+        "Math",
+        "Mathematics",
+        "Toán"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bcdca1c77baa8c5990df39d3b3d7ac6bdd70ce20c5566e547f118fc4c7f21059",
+      "entity_type": "MAJOR",
+      "canonical": "Toán kinh tế",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_fd1b427f3c13d9e6147191e9d434396bb0ee20363eeef5a64b6d92f1796717d7",
+      "entity_type": "MAJOR",
+      "canonical": "Toán tin",
+      "aliases": [
+        "Computer Mathematics",
+        "Toán Tin Ứng dụng",
+        "Toán – Tin",
+        "Toán – Tin học",
+        "Toán- Tin",
+        "Toán-Tin",
+        "Toán–Tin"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_97b01acaf5ed4d3ea3afca6e1944b358a000a18074ec4ca2dc195f99efff23c6",
+      "entity_type": "MAJOR",
+      "canonical": "Toán ứng dụng",
+      "aliases": [
+        "Toán học ứng dụng"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8e6f39a00493a0c40d282c186cc45d8bd39f47989a9540b02454b7d18f612add",
+      "entity_type": "MAJOR",
+      "canonical": "Truyền thông",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_fda5e51f5e001ac7d01dfbce7649a5c12250ef01f51c8ec4b467e6583b8ba5f4",
+      "entity_type": "MAJOR",
+      "canonical": "Truyền thông online",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_34d2629ef9ccdd7cd9fcb457a12bb7261430d6a169415ef167fb26f07ff6b55f",
+      "entity_type": "MAJOR",
+      "canonical": "Trí tuệ nhân tạo",
+      "aliases": [
+        "AI",
+        "Artificial Intelligence",
+        "trí tuệ nhân tạo AI"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_89474277cd922e411311bb189b6c761eb6c7ce9a9f5f8b8185fe03925c60cb37",
+      "entity_type": "MAJOR",
+      "canonical": "Tài chính",
+      "aliases": [
+        "Finance"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e70944adb04ff787cfb9956aa02c6cb0a508ceae8bc787d9603bd5cc71ff4346",
+      "entity_type": "MAJOR",
+      "canonical": "Tài chính - Bảo hiểm",
+      "aliases": [
+        "Tài chính bảo hiểm"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_22f2d4790816c084fbc05318a5deafbcf951701bdf0dfd773a85b907f41948f5",
+      "entity_type": "MAJOR",
+      "canonical": "Tài chính - Kế toán",
+      "aliases": [
+        "Kế toán tài chính",
+        "Kế toán – Tài chính",
+        "Tài chính Kế toán",
+        "Tài chính – Kế toán"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4bd1d884e3989563efd4d74762182d2bc85a5c2154202e18be63da08a3d81b33",
+      "entity_type": "MAJOR",
+      "canonical": "Tài chính - Ngân hàng",
+      "aliases": [
+        "Finance & Banking",
+        "Finance- Banking",
+        "ngân hàng tài chính",
+        "Tài Chính Ngân hàng",
+        "Tài chính – Ngân hàng",
+        "Tài chính- Ngân hàng",
+        "Tài chính-Ngân hàng"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_babce6df80313922cbbf4c63d2b3d10553d97c7598ba800485f2cd383eb76518",
+      "entity_type": "MAJOR",
+      "canonical": "Tài chính doanh nghiệp",
+      "aliases": [
+        "Corporate Finance"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7177307a6cf13e067c41de636590c04e9f40176923688ae5928a27065498d35c",
+      "entity_type": "MAJOR",
+      "canonical": "Tài chính định lượng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5959147023aca37fc715b19aee713a1ef32ced143ff4b4001f85bb1d07120a64",
+      "entity_type": "MAJOR",
+      "canonical": "Tổ chức sự kiện",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d4b7b8dea7871079d5a1ed35110d64a0fafc5322369b9135a3910629f7ac1ec4",
+      "entity_type": "MAJOR",
+      "canonical": "Tự động hóa",
+      "aliases": [
+        "Automation",
+        "Tự Động Hoá",
+        "Tự động hóa…"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0bd67397d1e19821a163557d621d834d700677948c792a1a970fe0dacc95bc12",
+      "entity_type": "MAJOR",
+      "canonical": "Viễn thông",
+      "aliases": [
+        "Kỹ thuật viễn thông",
+        "Telecommunications",
+        "Viễn thông…"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_325dfb6e4d00eded83509b151bc14d20025f845b05bae3d1744f0d197b531c06",
+      "entity_type": "MAJOR",
+      "canonical": "Vật lý",
+      "aliases": [
+        "Physics"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4a6da391934d3ebd71549521567d3387641c00b6fd69925558be578f5afce210",
+      "entity_type": "MAJOR",
+      "canonical": "Xuất nhập khẩu",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9f0001385faa47cc1974122bfcf24b1a7248c03b22e3776c218fbd147b24cd0b",
+      "entity_type": "MAJOR",
+      "canonical": "Xây dựng",
+      "aliases": [
+        "Construction"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ea456c37bfbac6d2a6dfb0f0f969ab3f33b787907291fb8a449911567fd9da1c",
+      "entity_type": "MAJOR",
+      "canonical": "Xây dựng dân dụng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_02e9f8b47bd3ba68656fe03900dce511f8143748ae175f36bbf6cd8f15c52c39",
+      "entity_type": "MAJOR",
+      "canonical": "Điều khiển và Tự động hóa",
+      "aliases": [
+        "Control and Automation Engineering",
+        "điều khiển"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3372d4a2d2f2fe4494d2f244444adddd90111de7ff8f92a0cc289e3b46431e05",
+      "entity_type": "MAJOR",
+      "canonical": "Điện - Điện tử",
+      "aliases": [
+        "Electricity – electronics",
+        "Điện / Điện tử",
+        "Điện điện tử",
+        "Điện – điện tử",
+        "Điện- Điện tử"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_40185abc0837198eef4c08c17b8c224d72c8bb10d590c488fa4dce37c2645252",
+      "entity_type": "MAJOR",
+      "canonical": "Điện - Điện tử - Tự động hóa",
+      "aliases": [
+        "Điện – Điện tử tự động"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5d4675a28f72b2a1a73c6829bd8eafa8e7d22285119405cfb1a56705e98d9dc5",
+      "entity_type": "MAJOR",
+      "canonical": "Điện tử",
+      "aliases": [
+        "Electronic",
+        "Electronics"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_49e973bd72f556511a8093ebae8c36e1bc37520060164499b391508a26d0a4d6",
+      "entity_type": "MAJOR",
+      "canonical": "Điện tử viễn thông",
+      "aliases": [
+        "Electronic & Telecommunication",
+        "Telecommunication Engineering",
+        "Telecommunications Engineering",
+        "Điện tử – Viễn thông",
+        "Điện tử- Viễn thông",
+        "ĐTVT"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_071feddc7dbf563051c3648df7fd5bf6172c6d37f42007f19e45551bc592fd67",
+      "entity_type": "MAJOR",
+      "canonical": "Đảm bảo chất lượng phần mềm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_458e9ee548efecf1f84a08ee441ab18d9e3389a53cd90dd0049245d25cf67d62",
+      "entity_type": "MAJOR",
+      "canonical": "Đầu tư",
+      "aliases": [
+        "Investment"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0fd735ed05db419dbb8eebda9aa2e24bcc2acd4c7227c802d6f3ef083385fc32",
+      "entity_type": "ROLE",
+      "canonical": "Automation Tester",
+      "aliases": [],
+      "group": "QA_QC_TEST"
+    },
+    {
+      "concept_id": "taxonomy_a426fa618f96754cb00a7a7e78c0f146f8d829a0c735f1039d95cc59776b3aa0",
+      "entity_type": "ROLE",
+      "canonical": "Backend Developer",
+      "aliases": [
+        "Back End Developer",
+        "Back End Engineer",
+        "Back-End Developer",
+        "Back-End Engineer",
+        "BackEnd Engineer",
+        "Lập Trình Viên Back End",
+        "Lập Trình Viên BAck-End",
+        "Lập Trình Viên BACKEND"
+      ],
+      "group": "BACKEND"
+    },
+    {
+      "concept_id": "taxonomy_852c15d7dd2c79b2ed36439d709226a6eaa9fb6edecb5e5633fd99fad864561b",
+      "entity_type": "ROLE",
+      "canonical": "Biên tập viên",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d342d863afbd9e5c6df023fb8ed7903584637a5270c23a70927d6e58b2e90015",
+      "entity_type": "ROLE",
+      "canonical": "Business Analyst",
+      "aliases": [
+        "BA",
+        "PHÂN TÍCH NGHIỆP VỤ"
+      ],
+      "group": "BUSINESS_ANALYST"
+    },
+    {
+      "concept_id": "taxonomy_16b94aa53208a961d1bf12dcc1e9e05949ff5b746c59b50a8bf437a294a04a4e",
+      "entity_type": "ROLE",
+      "canonical": "Consultant",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4469f55eb5a1ed96bcf254f9d970dfee2fad5d6ca57f2cfdb9afe9c8e5a66c30",
+      "entity_type": "ROLE",
+      "canonical": "Data Analyst",
+      "aliases": [
+        "Chuyên Viên Phân Tích Dữ Liệu"
+      ],
+      "group": "DATA_ANALYST"
+    },
+    {
+      "concept_id": "taxonomy_aa034796c0caf54342b5a482b6c0aea2e04fee59a5ef098b462f4264f38a7d2f",
+      "entity_type": "ROLE",
+      "canonical": "Developer",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_864d4fd2bf4d3afdb5554bd126758541a8f1a4b44cef772282d75dcc9c3f2b5b",
+      "entity_type": "ROLE",
+      "canonical": "Frontend Developer",
+      "aliases": [
+        "Front End Developer",
+        "Front End Engineer",
+        "Front-End Developer",
+        "FRONT-END ENGINEER",
+        "Frontend Engineer",
+        "Lập Trình Viên Front End",
+        "Lập Trình Viên Front-End",
+        "Lập Trình Viên Frontend"
+      ],
+      "group": "FRONTEND"
+    },
+    {
+      "concept_id": "taxonomy_79401c334e37f5b50f39b7b70bc0fcaa9ce4162539b6503de089e99d318ccdc0",
+      "entity_type": "ROLE",
+      "canonical": "Fullstack Developer",
+      "aliases": [
+        "FULL STACK DEVELOPER",
+        "Full Stack Engineer",
+        "Full-Stack Developer",
+        "Full-Stack Engineer",
+        "Fullstack Engineer"
+      ],
+      "group": "FULLSTACK"
+    },
+    {
+      "concept_id": "taxonomy_2db67597ac50bc8e4bc031633d24ca7b5fb583488aa420302cc509a3352b5ae3",
+      "entity_type": "ROLE",
+      "canonical": "Kiểm Thử Phần Mềm",
+      "aliases": [
+        "Software Tester"
+      ],
+      "group": "QA_QC_TEST"
+    },
+    {
+      "concept_id": "taxonomy_e35dbff3db75abf6e23a8d7564475480695bb132eff6128df4d6b2d6a3373897",
+      "entity_type": "ROLE",
+      "canonical": "Lập trình viên",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_31345aeb533630633b8d43c8f94185c451b8113fc6d89c4fda5a2cf06284276c",
+      "entity_type": "ROLE",
+      "canonical": "Manual Tester",
+      "aliases": [],
+      "group": "QA_QC_TEST"
+    },
+    {
+      "concept_id": "taxonomy_ca7d774935131a16f67ffa5d5c72a054fe79143420709fd7c6671f76c7d06715",
+      "entity_type": "ROLE",
+      "canonical": "Product Owner",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_60dd887371dfe72efa07bcdb3d4941bc3c9c2b4ce47ad643963d862f366c3f09",
+      "entity_type": "ROLE",
+      "canonical": "QA Engineer",
+      "aliases": [],
+      "group": "QA_QC_TEST"
+    },
+    {
+      "concept_id": "taxonomy_77f41df66dfc729ccc80f7fb33619d3494fa21aec4065d2debfff9d732e2c8ee",
+      "entity_type": "ROLE",
+      "canonical": "QA/QC",
+      "aliases": [
+        "QC/QA"
+      ],
+      "group": "QA_QC_TEST"
+    },
+    {
+      "concept_id": "taxonomy_4b1a90adba94e70d9722f9f626617bee00b43618f9fe2c8af7ec5b3aa068c960",
+      "entity_type": "ROLE",
+      "canonical": "QC Engineer",
+      "aliases": [],
+      "group": "QA_QC_TEST"
+    },
+    {
+      "concept_id": "taxonomy_13f50043641d62609a18469d08e02765452c179f9bd882f9b5964bb31fff92cb",
+      "entity_type": "ROLE",
+      "canonical": "Software Engineer",
+      "aliases": [
+        "Software Engineer ing"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d7b472cbc14895903e7df345389ea7e3ff84712f4a844f40aa15574b5ed45614",
+      "entity_type": "ROLE",
+      "canonical": "Test Engineer",
+      "aliases": [],
+      "group": "QA_QC_TEST"
+    },
+    {
+      "concept_id": "taxonomy_314f768cd3b852c6593f7b56a5e6b981b34e9e1f00921fb89c2c5770fa1323a8",
+      "entity_type": "ROLE",
+      "canonical": "Test Lead",
+      "aliases": [
+        "tester leader"
+      ],
+      "group": "QA_QC_TEST"
+    },
+    {
+      "concept_id": "taxonomy_4afebbe1cc238ca65219f50c951e535e30808365fb9b853ab0724a0f1564fa1b",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "accuracy",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b1d12c8881883fc81d3ffab49796ba5624115ea6bb3ca5019dbc2296592c7fe8",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "accuracy + Open mindset",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9bad42eae522c20a647a31bbdf087bab0f0a0c186838ff968a6a9b8d35597733",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "adaptable in a fast-paced environment",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_20b1c0a4eacef437b9059622c039830fb8ec71078d02087ad80acf475a593e31",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "analytical skills",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_849f6c4cb46e00546e3dbdb6166a1b2b5b1d41e8cc70553e1908d56fa0d2a35c",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "as part of a team",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_061d674aa5de4adabf6fba4941dba44e16725c9af0e5da18aef543accf3b6c67",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "chú ý đến chi tiết",
+      "aliases": [
+        "Attention to Detail"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f2d77068f9ec6bde3c0caab48dcda1afa66f9aee8c3bf22c0053ad18880a083a",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "Chịu khó",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4fc46b93891af3a0881413548c52880d06688bbcad72ded73772d7b843a2146d",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "chịu được áp lực công việc",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_dbd8ff58392860f55d36cb67aca2fd0780a658e49edd99bd09a238d4fc559ba1",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "chủ động",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f48dcfaeeaadf5ab30714a8a62bcfafdef1e376a90683692e13b6dfa31a30c3b",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "chủ động trong công việc",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5d6516e4a56e50a7c6c6ea8fdd109356bd150b20e6387a6721579a4ecb72e36f",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "có kỹ năng tổ chức",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_571bf728c8c4380efcf3f7c8c78922c2be07779cd7774c45d484a9a033868167",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "có tinh thần đồng đội",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5dbc730c8d4ede053804f6feeb07bd00c5f61a7dd186e6cca9a4c8346869f5ec",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "có trách nghiệm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cd139029a82d4522f334a719ab7315dd63df27acca7e67ffccaf75bf18242d84",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "có trách nhiệm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_05699af72224138c2fc0000c866aed10a284e2381ea943251e9b2441f10b2547",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "có tư duy logic",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_869441825470927f33e92599abe71893a7290d6348710b75ab8c0efc6a5750e7",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "cầu tiến",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0316527a28ba4fe277f75673f7c0a2e7a42ffcf08ada44c2c4095c9553c4f929",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "cầu tiến trong công việc",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6b15989778fdead4d5b6df09baab53afb6cbe56085d757d9883bfa754056c1c4",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "cẩn thận",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3381e410fe41309f45a749e1c071805865989a724c0bf2227f85f5b5369fb508",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "giao tiếp cơ bản trở lên",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a92f67b5d19348f7a5b66c565b298afc82c378aef395de1f9a94847f98b5b429",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "Giao tiếp hiệu quả",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0265cf9d9c908498f8e8f3f150533dab9c563b525fb20d9a9d1befab4772ae14",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "giải quyết vấn đề",
+      "aliases": [
+        "Problem Solving",
+        "Problem-Solving"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8ff13041d18a68adf06486de87852fea351ebc81860852fd06d09d3b07006aec",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "giải quyết vấn đề tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d9020cfeca8f9ddfe7687dab924b2fe9c2bd743b4f713c34a5f9c126d36ffd91",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "gắn bó lâu dài",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_489fbf9b820220e1c0e2454cbea3f69f21b1e71349344c9f57dbb51ceea516d4",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "ham học hỏi",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b6ab56924b4e20282efc22808ff24f04801fcc5c79b247cf3ca960fc9cd4d1e9",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "hoạt bát",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_179480f131b7b5b0f262e098277fa99dab2b0977d81b2d9eced1af70ac30e022",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "hòa đồng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c34d9fc6358c43e5f9b1e27c231f91485455c11dcbd9e5a6f033d7d72528a919",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "hợp tác tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_60f3eceb64309027aa362fc6b6e2577da46f56a3233efaff2dd095b71dc7c2a0",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "Influencing",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_82a0f976a33028a9196e9bd69d358a6829539b7791a0fccd1351022da13fdfbd",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "khả năng lãnh đạo",
+      "aliases": [
+        "Leadership"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_42a2f4badfc02741806cad52ec396b259d37177096773ddfc0b7f3b46fed74c2",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "kĩ năng phân tích",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_98c5c2a5cfe83215ec74fe064360b004e3b3f76132ec942c6f1ac51b882bd8ec",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "Kỹ năng giao tiếp",
+      "aliases": [
+        "Communication Skills",
+        "Giao Tiếp Tốt"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d6dd48aae259b16f02cfd5d99d054315cf72cf0579feeb63b725102ba5903cd8",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "kỹ năng làm việc nhóm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ff08cc3c74e734be723b7c8da21e72721a030f7959e86900d375b58f1cc66e76",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "kỹ năng thuyết trình",
+      "aliases": [
+        "Presentation skills"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9386f79d354e1ad3f7955474fa211a2170fc4087df34912839028133d3882f2e",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "kỹ năng tương tác cá nhân",
+      "aliases": [
+        "Interpersonal Skills"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_395cfac4fb011bdf5760565bea85050f907a3b0b04b6ae5858995da722e6a154",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "kỹ năng đàm phán",
+      "aliases": [
+        "negotiation skills"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c9dc3895d9d5d941e95136e1a6286a828049f8f81f72bda5a37dfeccb316b9ed",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "linh hoạt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bd380082b9430eb0dee492e5cd70496f80f9f7567a6a144fffc003c3b1983915",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "logic",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_62a1aa9f36fb3b075837850736cd3a21dadfcf5db8b26bf5996b77facfeb4e3e",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "làm theo nhóm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9c63bf7e0889c00dc0012363e664f639a886dc28c27077a0e6075337355b354f",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "làm việc nhóm",
+      "aliases": [
+        "Team Work",
+        "TeamWork"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bca6a63a71b4fb1edb1e3035f3108b40e19e09ef460a8efd70827ef0c15de384",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "làm việc nhóm tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f79bce0a90202be34c1dcab62e2eda5dce05a372524daab3e1c2394b622a41ee",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "làm việc theo nhóm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a240efbb81db8d142afb3c09037062f08512ffef909e2b4ee5b0c0dd9f45360a",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "làm việc độc lập",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0f2ef0d749a7484bca20bf2d2ab4be89be66f7132bb3e9f89bfdc6655d751f71",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "lập kế hoạch tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b49530969c19ecd9b9986c2df50b292c12f347f1094eabd4887c3455f61a2044",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "Multi-tasking",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3b20bca062174f57c76842cf21c7c41924c5c58f2f0c6a505dbf5e6530ccbd84",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "mạch lạc",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6f2a599eeeeffc07d258730b9111a3fdab2706124fb61c752995b7ed094fbe54",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "nhanh nhẹn",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_267e4f49109e1411bf99d0b38fa9d8b7d9501cf3cf77a5ab313acac01ff47fc1",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "nhiệt tình",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bf7c5d2fa30fccde94d6950feb7492228f85577c759178e785fc2a5b3bda5136",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "nhạy bén",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1a27e85d8ea449093ebcb8d9871a40fd3c69f4cfa2ea55ee5baa2be83a85a29d",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "năng động",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e8293dcbab691890bd9f15b77c841baff004d1029eea4ba1cdf1dcfe428b5d37",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "nắm bắt nghiệp vụ nhanh",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_63a54fc86d7a0673f5852729015c46498c1a89c786a2c6b8b91f120db05cc47e",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "nắm bắt vấn đề nhanh",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d2aa51d7e7ff07b564ff455786a1119c748216fd97a8e301cb3c4572ded1b78c",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "oral communication skills",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_55274f75eb5474abf38ea9d770e3d0caae9368b1f1a175b622c24a054949fb8a",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "proactive",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f518d9ec217771809f4d30b467c3b88f6642c5b6857af04f66d53f204fb075d5",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "problem- solving skills",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_26c8a786c1ebcc376fef06005a74874ca1a3ae54b1bea403a64f02ae936564cf",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "progressive spirit",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_13d6306e96087724a790040a9729863f1ed030fed2b0627e08301a5e142ca3f1",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "quản lý thời gian",
+      "aliases": [
+        "Time Management"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7030677d29668254a64ad85a5974aaab8c38f3746d13b2e3a2ff001a25c2a9ee",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "siêng năng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b2e086ec8f02a7b11ccfe741d637bc3f3802c9d3acd859a5573c3e7bd93f9664",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "suy nghĩ có hệ thống",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d6f8d82873dc20d148bcbf5c50b11ccf68a61707ec5c4e3ab072c2ebcb2901e4",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "sáng tạo",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9201365495055f42b131d6c2723e4fe0ff01025caba2e98eb54321a319b60fb1",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "thuyết trình",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3a8d5754d1fc4b71e27082c28661120358ad8c8a55a35787e829820711214d2b",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "thái độ tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_28a8775a080c1d9403fb67190dbb26821545b9e3f97a5b1c0b253fc566190853",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "thân thiện",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2354ad6726b601ed704f1de1fce824480ec19bafc2a880bdf803a215ce669452",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "thích tìm tòi",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c7d485bb67dfc595f82972a35870072e83776b66f409f47a08573dec8267d66a",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "Tinh thần chủ động",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b9ba6dc78f25663c11327bb254b4045f19c0f50e4c1f96a2861f6ea277f140f6",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "trung thực",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e7ac9f7cbcd17a68f98874328110be8ff32e787a0e7d62b9088b79f358d64dd8",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "trung thực Tích cực",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c05a2657d0f4d645c107f486fae18eb6dd72411e25c795b3bded15a301feefaa",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "trách nhiệm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_acd0ced2f6ecdb53ece090588e04ec34279500da3e112677688ded0801eea465",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "trách nhiệm cao",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_32836a335d0ad49a352f66287749459a4407023881e3cf76f318aac0c30bac28",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "trách nhiệm cao trong công việc",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_75161220ceaac5ef48a12bbd57947709de401053665d97871468dd8361e2b2a3",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "trách nhiệm trong công việc",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c6eee51789e33e92db6804252ed45a1048236691b7a1c1b462b2d631097b87f9",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "trình bày",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_09019057c670a1598f1290d39ad73f4011f6ca6227d12e0d0c5bba8ca9c82bfa",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "trình bày tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_de2567f62e5a4eed84741aae7a216ce5948c76bae2e9cacfeb92fc62f59be700",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "trình bày vấn đề rõ ràng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_595f3ba60fc263c7931edfed9679824f19cbec5e6b5000af51154ff4307a50ac",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy chiến lược",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_75d428b92ec98b0d6ddcee085a303977ae06fdf71c12c740ac0674522aa5459e",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy dịch vụ",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b08bc64194f3dca2352f648b15723773be77268f40ed8759656bbf5ce8584cab",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy hướng người dùng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8838159461f27f381dcc8920a2dce0ad11332224b55dd10b7a70c239a3287127",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy hệ thống",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_04ab4f5dad4325ac3a183724984e322aad738e1aac48dd20549ea5a25637a622",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy logic",
+      "aliases": [
+        "Logical Thinking"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_778bbe4a8eaffcd3febdd4d8ff88c0d0cf2025cd127f08da9e9f5f66887d3f61",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy làm sản phẩm cao",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a8f13d87ad15856b3a20e1765b52826a0c3c8857e3e14252042daca07907a82c",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy lập trình tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6c7ded0043ec1758746d720a7f5792a7599d9980dde31cc98f54a8b5a2d7dd88",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy mở",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8000e00746797a963feae4cecb9708edb63034e44481ebbc495e484f951eac30",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "Tư duy phát triển Growth Mindset",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a3c260b4ad3a8320397c0559a222a962df915f46fbe9cc3c5ad39275a36ae6e3",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy phản biện",
+      "aliases": [
+        "Critical Thinking"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_92aab4faec185ad59196290752d5656f98b33df55827b4ea45cb76897d9969ed",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy phản biện cao",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2f588aa89b776f8a1603aaae247e34ab099410188017113509d3ae67de22d096",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9ce3328666449282c096abc1d670f4dc07c71573c30b15118c5a2126cf8ffd69",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tư duy tự học",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6f1e7ef589f86104fc06e38241bb5a8308130d62bda19defa0f210e5f0a18962",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tỉ mỉ",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2f72fe2a020684853d279a15240a844fed353313aebddbe528b980375fc32cb0",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tự học",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bf62528e40650880646cd86758a2588fc9cb6aaf5af4f96a61c84a2c9eb0bdce",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "tự làm việc độc lập",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7ff4ca9a529a0ae45fdee58e198f2194dc27ec70a44348492b82c42f9e80676e",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "vui vẻ",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9e89d29b3d229b131beddb67629628a93e6f93a451d3956bbf8d9642ada91a66",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "written communication",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8ed89bbcbbefd57e0aa157681cd2c287960c4a967c0c9e2f9e1bfb28828da023",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "written communication skills",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8e4fbda6b9da220e6d74c53b9bda9a4cbb33942f78f70671917ab2a78c2e165f",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "written communication skills in English",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5473826b589d1a75be9a150e2fc5d56947b0ff8eb286ef957294a2bc7bd8b4ef",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "xử lý thông tin tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0cdbfdec449eac42d1e2fd463f89f6f54d6ba931f4dfc933264053cc31e2b910",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "xử lý tình huống tốt",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_48136cb58483b56eb56f813f6fea3fc0d15b9b97af93505089bf6e569df14443",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "đàm phán",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ef4dcbcf42b67441653f1bafa8ae1f13e15abb831cf98417969ab339232e9f7b",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "đáng tin cậy",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4e772ba50e626665acb54738acc831ba663f775f83cb14fbd3a0c399584f0f99",
+      "entity_type": "SOFT_SKILL",
+      "canonical": "độc lập",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d8fa70371bb3c23a90da3f565a9e46b1583bc4d5f3d6cd2635689e1495c685db",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Adobe XD",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4267dc9a372fd60cac52e8c67292847263b3206cdc42fe46b4b3fbe4de27fd3a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "AI/ML",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4d79a7f77a11cd43a003d60c59b396effebc251d0975d45f1bcff409695f6446",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Ajax",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8bbf43ae41db36d8ab448c748a78f40f0ecd10e27a2a079c3977fcd0f948861e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Algorithms",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e642ad6d9d67db59627778a09fea63de296a953fff4bc5426ee81f7d8d23c576",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Alipay",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8d817e51210986be496e0a1fec8d635d3f4e1f81661e2481334d8123ebb1132f",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Angular",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3cbc07db8afb3ccb324d6f8f185f2065885e94becb2e4674c683b4df4ca23f63",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Antd design",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_42319e9b64dd6d463101748d7fcbd4fec37cd5068a407e108c15af3549e28fa1",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "API",
+      "aliases": [
+        "API tool tương tự"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ee614a1998c457ba71403f26502f2263043fee907b7aaa1789c70c998fbc5fbc",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "API Design",
+      "aliases": [
+        "các chuẩn API"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e0beffe2786e48015f1a44b56b2482094419d071dec0a7823c89600ff558e8b6",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "API Development",
+      "aliases": [
+        "lập trình API"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_363cf7abb1d710a59c03e99d36b9256b6597c04413a382025de648c0e07bd264",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Appium",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_40b5475d6d533fa3b1b36672f56a76998b35823005ea750f75674887acc34fe6",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Argon",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_647b157c2a43a512195ff4c652ea1b7e82425f64042db204d9e5686fc75aab2b",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Artificial Intelligence (AI)",
+      "aliases": [
+        "AI"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1d216188c10ff6d834279c78a486dba3e4a1aa12dca12511fc8f474488f33375",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "ASP",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d028aba5aa32107b0928a8e185cd659ea838a1ea9a66d3f15e22214b6ee59b8c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Authorization",
+      "aliases": [
+        "authorization between multiple systems"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_70aaf2c9757433092936a311aa5e74de7084074fa3877acf0fcd955d6d44623d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Automation Testing",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cc0b9d6f2b6f42890c3de823283851abccd16cb3480c71f4b49f3eec86d7a473",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "AWS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2bb0547c361d67804137c2a9ac1fb4db17fd24e53a104d077b3bb4b6efd0cd40",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Backend",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0876296c2d972024b1f53d55795528a32d417bf10bbaa7df0c68cdd1c14ffbc9",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Bash",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5b4036f43bdd35839d883066dda567938bfcf6aead12f65948e678090983b9b6",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "BI tools",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_67d6903e26546271e9b3cce6e2851221c6700cc06909e18aa624a31defd9efa2",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Blockchain",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_97bb6c09699a64935ff976b01e2f9a2724979b9002327fe4add9424f6857b3b2",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Boostrap",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_34d15b8a799b0b044f1e0a2840771d3f92c7ba3df7b4b3c67a2ef431827ca589",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "BOOTSTRAP",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_840b7321200d9e659ca0da5880d975308860e32a118c885baa176db6032106bc",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Bugzilla",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6f4fc5f6e6d01988ea39f81268c2744b735ff744d6e722a314309a7c04878f7a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Báo cáo kiểm thử",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4bdc5171c6f4b14fae8603a1c39ff78d2082145fba3b09978484ce313ce59217",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "C#",
+      "aliases": [
+        "C Sharp",
+        "lập trình các ngôn ngữ: C#",
+        "proficiency in C#",
+        "programming languages: C#"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_02e6b51b5a70d6919d903e28178dca2bbcea5046e973903395298b534e7b6b1c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "C++",
+      "aliases": [
+        "Am hiểu chương trình C++"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3656ac5e619093ef4ee70a152460cc8c57c195eaf5dfb19819d77155cb832112",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "CDP",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_62add91802b8ff322904da45f5b28947e2712fbc5f083a1100e30bb2fdbe4d41",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "chiến lược kiểm thử",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1092d91caa8f9fa3b55e0f3a01c63bc99229344ca45caa821248853f0b062897",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "CI/CD",
+      "aliases": [
+        "manage deployment pipelines for backend services"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e5b8d45309bcb1d20fc9438931c13bd063b9eb7f2be5b94479fc2a8b568c33ca",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Confluence",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4b16fc47f1e73ebd336def0b54f5e63d0101c24e4d4c6af9e37b502a9d74910e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Containerization",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e32b50f8f7b2559b58655fd0601124dad108b569df581f02873b8de2f16962b8",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "CRM",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a5bb041fa65aedd53a7d182045afcee57c6feb241ed03ec560b81779aca8a739",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Cryptocurrency",
+      "aliases": [
+        "Crypto"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_82b7df9f9b28d5f8db525c4253a9add09eac49a0f7ca12b0d002f8f2826730d9",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "CSS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8af08a0067c31ea00e6796af54be56c310a7d5a4d8cfc0c58d9ea535bbe26b96",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "CSS Flexbox",
+      "aliases": [
+        "CSS nâng cao: Flexbox"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_81db80bcc7650d7fdf3ce45b1bb0c41accec615b775d3cbdea573fed94485e06",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "CSS3",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0b1a8cb0a39d3158eaf07e68ea5a9c7a86e18d7952415a4f7da215afc0605a9e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Cơ sở dữ liệu",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_89b2bd83df3a2f61df4e7a84c895c25203f23d01bd7dabb470dd243172267a18",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Cảnh báo bảo mật",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d5f4bf918ddd7c7b803f9a88b759c2d9f761c579825d626e0113e966d4cf652c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "DAMA-DMBOK",
+      "aliases": [
+        "DAMA DMBOK"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c273e151f006ae369486bf45fef091b060676053f6c63cdafc8117129c341e2d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Data Lineage",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4089a2d45243a0b3bd297bda252e9d1b0183d3b8eb4c94ec9d991c00a6db9114",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "data mining",
+      "aliases": [
+        "data mining Proficient with SQL"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_80e83d0f48ca5c2c78bef983f767d6863ca438fc39f109c8634917265b90f300",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "data modeling",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_42b68e2bc03556c85eb44c4fda8ea617788dde35224962a3901a304c9d249112",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Data Quality",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_06187fbfb74145af701f5e629276086884fcaf1d17ac858c5998fe553beda185",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Data Structure",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f8932d46fad8722ebd07d06c982b64912a69feada566e8e9389653090eb63b2d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Database Design",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c3b68359b6a05f443c7e7d103a06931a9c6af2ec80d95f25669bcb25d4b89059",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Dax",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c1b2e799a0fb5b038fe4e35741de4b9ad7a80a554a4b5a098ff6ff621c4f89d1",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Debugging",
+      "aliases": [
+        "debug backend"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a592de27549a46188f44e8301ecc56208171a346d28ab162ee16cb4186c4e869",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Dependency Injection (DI)",
+      "aliases": [
+        "DI"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f1dbf6cb3c7222f4dae284143b2445675ede54e90c686e43d3758ed8bb8caeb7",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "design pattern",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0104c5513cf5cf3b51c0d4a0ae5b8fe172603e4cae7ef8ff2916880fa3682d57",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "DevOps",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_aa40ad10f1aaad8725a411c9a8ada00976d87468745b837f19d559912900a681",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Django",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_99dec377d221aacccdae20a047748627e4b16b0428475652159cde2fd5032c11",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Docker",
+      "aliases": [
+        "liên quan Kiến thức về Docker"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_514f6950027011ff8533bd938a247b997e16c3e09456628b038d363e225e847d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Domain Driven Desing",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1decd1ad04ae3dc14bfacb6d7bc0f128098a897e1edcf0fe1704ecee9d68a5f7",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Draw",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ce4cce1e7608ed19e75d3de7ab73e3cffbef5de95fbc13cd8e6925f8c9df671f",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Elastic Search",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8977090fd710690bbd269951f9ebdf928813b6b922852e5e5e0185d7c7361303",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "ERP",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3d778fc242e9cb898408689a162f92388ea56f231172841cdecdfe951cf78452",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "ES6",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4fbc934956f65271ad98982cc333e0ec4f70c0f17a5e70cb9d76520101dd3405",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Event Sourcing",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8764ab7c8dcd65f9505be02665f8c70445b6d3c5f18dd4a0bd284289a7b77761",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Excel",
+      "aliases": [
+        "Advanced in Microsoft Excel"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c62785f5cb6fa0c5ae9f280f6054a25390f369898755da6606e247f712aebe70",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "exception handling",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1ac60d7ee8f2b4183db925a9ac705c5daf8194a3db33c6f1069084252519d87d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "ExpressJS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6eb301a3b3670461ad7abf13c56c73a644c60cc0722bb60188f8e73e5511803f",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Figma",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d6b14566b5192158a8aad87cf8b8171a4091a59b75bff6f5ce009b98b9ac2c2d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Flask",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c7df16658d57a3c9c9a6723e7cd7dd8bafb64ca19967c78c60b4c94d5eccd34c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Flutter",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d07c9ecd28ba280aae21eaed6b451583e017e31dbaa41661f6aa27e4d51fb7bd",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "functional analysis",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e4107510182b025c8c6fbbca6f349ab0f8679875f4b9dc95ba6a7a1eb7226e0e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Git",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c83dbb23183a5fc7f79c3ae94cb6d9d5a5b0c40be9547308442f7cda609f22ae",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "giải thuật cơ bản",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_09297a27151e1331758f7c23e408dd9adb7b7499068966046e19cc23dd4ec06b",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Google Sheets",
+      "aliases": [
+        "G oogle Sheet",
+        "Google Sheet",
+        "Google Spreadsheet"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0456b74fbf31163ff09da53be3a0e19d60b0fe2eb733f5795d8a27a6addae482",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "GraphQL",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_74352772f5c798a0482cb24126ab83764b054f8c310ba98a2fb15d9440fb5266",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Grid",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6c2f2f80587a1af4d66a62c66115385c0f502e5a2face7d639281ba289965593",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Hardware Security Module (HSM)",
+      "aliases": [
+        "HSM"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_156bde2f18eda929000228afa28536426b9385d59aa8d7f5d63618b3f71c0735",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "HTML",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_122b10999e7239ddbe1323375bb245bb2595a863dba47c5c4059e78608beb553",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "hộp trắng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2c683e722cdad714ce314d9b2e30aa485cbe3142851f051197a9f7eb2c15bf40",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "indexing",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_bfb83e7ab73c47c10e2c8c9fbee5df889ed5e6cdc39a64b678a7e6098764c1cb",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "infrastructure as code",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a897e80aaca843d47bd4cdbf63323c92747bb3fb68d03c3b8f7504e614d8c04a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Integration Test",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a0ac69872fc64acec9c5c68125265badcc01a8f92962ed375ba58719664fd209",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Internet of Things (IoT)",
+      "aliases": [
+        "IoT"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_acf519b0adc9eb0d4386089422b5f4e3c0aa3e914c7f50e7c5e440948ad44a95",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "J2EE",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_916b09710171ba83d621fc6f8a39dd39667aa803ee1af83e083bfce1bc98d9b5",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Java",
+      "aliases": [
+        "Java best practices",
+        "kiến thức sâu về Java"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_530400c3a24781cca4c3b4538322e57ec5e653d54c9982ed38eec397b7e9dd21",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Java Core",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_60366e2d77e98fb9a700415adc5803442602034764ff1a6f971d6cca59f443fb",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Java EE",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e8848100fe7a9f76cf2cb56da65301ca904e54f7664187b2bbdd862051ada4b1",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "JavaScript",
+      "aliases": [
+        "javacript",
+        "JS"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6b03c5de01c452b0d60009bd354763ac6299ec66baeb462730594c8fdbd60830",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Jira",
+      "aliases": [
+        "bug tracking tools such as JIRA"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e6451f260c95712fe1002f7d076406762165b2d7b4afbea245fcb1cb6e7213ea",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "JMeter",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_05a6f3621af03b3d6bdc7f106deffe804e4b80c204e245688208ed54fb522ccf",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "JPA",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f7773c945df90599452202968cc438f56c10f45a1569ac86d40e1dc6e5987dfd",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "jQuery",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9c98c6a6195646c5b7636c4eb6f5ffbc59020799737ea8a50d76ab4c26667741",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "JSON",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3c74fcb513b7a91d181815cebee19041fb712d9653da633ee2ef5635dce3066a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "JSP",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5454907dd1398743a3150be43cea836aacd266ca59fa0710278d44f3489e7a00",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "JST",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a51513a012cd03e1cadf52597384980583e914173655ba4451d2bf95a26aeef1",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "JWT",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d9623457c042e74cee14525f88c328734e2f0afdee3dc4eedaa6e4649ff910d3",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Kafka",
+      "aliases": [
+        "such as Kafka"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b218aa69b0e74dda6749f7e81d92e21415af73380a8af739c585ec84707721d0",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "kiểm thử hệ thống",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7c05839a1f22902addbefdfe027ce909f108b8002040b9e7f13f22649e0687c7",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "KYC",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_232c803b31c2d445b31342709cc7ad8b9f522b4aef9d47cec974eca435467906",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Kỹ thuật Lập trình",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a90376ed4b1ba207ee1903e0581190d0bb81ea36f84f76554cc402ddf2358c88",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "LangGraph",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_14ce3a51276ecf310027e05d60e5244526c467c4a83e6cacc439af45e928c42c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Laravel",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_73d9b3eeea7b0e716ec83c816c1b20dbcf6fa7bb30fc3d55e0f7c57743150086",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Linear",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2cf96164a3c3d988a249f6ab9b7395924bb980f223c16189ed8c4a2794cee4aa",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Linux",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3b41b749a0f1e612bc2417ef11b0b83c454cc3959b487db5f7f78501f2b6e57e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Linux terminal",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3447b9d726b3b96a2f05f068dda413f5d2ebad2d7b637d01ca81aa67f211da53",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Looker",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0fe6ba26e22bcf6c3603d164dd3beca7ebdc46d6288a41318419cdee53fcc6ac",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "LOS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_de17949c8de2631a8cd211a96b07505bba7966968c549cd9497143388d865263",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "lập trình",
+      "aliases": [
+        "computer programming",
+        "lập trình máy tính",
+        "lập trình phần mềm",
+        "Lập Trình…"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_20856b2caf2dad9cdfc1041b43fc5a67fff63d27e1db1a96c1a1e25036a439d6",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Lập trình website",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d99e208bb1d326d7142443b834b9af4c7483168103831e86f114cb348886b807",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "MariaDB",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_165a714fb275d888884a65289148d5606ee06e8b5f48a2577ef4a9150a084814",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Master Data",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_196b471f51a9b96126fd28a7e2fb6f89dd50c2bbaa5f70fc9e0eccab4df93fb4",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Maya",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cea4f9eddda7f1326e3814cf243974642fce6a542d7cb87804bba65de85bf57e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Metabase",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ad147a51d1b724c84c2320ff891827e5220f405e322099c8e7c08e8fbfcbb328",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Microsoft Agent Framework",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7e587f20ff43ac0ad9ea7b2ba4c7bebc01ff0c77d5744d892826dc2ee00634b1",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Microsoft office",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cbb54a4819bde481e1b0791b601b5b4459075731a32b89b417efb98cc7bf04fc",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Mobile Development",
+      "aliases": [
+        "Mobile"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8e236aaa012adf003c531eddbc29542c6aa4572357cdb6cb1d07dffe307d6ed6",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Mockup | Wireframe",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_246600c0a0590c0f7b09d8e1af065cafb7b2388fc35a42ceb4b009095ea9e1b2",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "MongoDB",
+      "aliases": [
+        "MongoDB Kỹ năng giao tiếp"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4acc497103db29ff1a06550fd8655171ade530b08fac5e633b93021427316c25",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "MongoDB for reporting",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_965989d1124e193cd4ccd238c818434a5f1a2d72c69ef783ba30269406a3bc9e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "MS Office",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_18e8ee4cf28590ccc82e1de6c5671bd8850f21f22f72b9f2369cd33562358ba4",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "MS SQL Server",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f12f4605accf676036af58ccacf93f9f68987f6ffa6931b9b6e897b23dbddf45",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "MSA",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_23703e57cf17c6a313c732557a4c33c3af067559fe71671cac68d0f2775c17cd",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "multi- threading",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3c6783b9430accdee228abac7453e16e1ac8e4ecb287373033ddcb1cc5716f27",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "MySQL",
+      "aliases": [
+        "hiểu biết MySQL"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_598d5bf780295235a94aba9612a7a47c30f3d40b05c5e7aef4c0165c3a0c94ee",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "MySQL Optimization",
+      "aliases": [
+        "Mysql: sql optimization"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2f7d57e34c77351f0b3363987643b456f71f1474cc5b46d6d75954556b07fce6",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "NestJS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4924184de7da34bd189a8da45b95255b8a5e49357d123a115b7b4d1479295fcf",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Netword",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b003fd4e3ca2158a5601ed9d9649c99b269ac4d0b337a92bd5a3dd6c2b6ad148",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Networking",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_387c46b4cd05d188e5fc147909866bf9cb8b8b2ac068a0ea3a38fb92d8793381",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "nguyên lý SOLID",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0c036ad166fb5502695e415ddd874f760aa0ef8ce80c85c843e93bfb949d2ec3",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Ngôn ngữ lập trình",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5c2f57793359b60f2f9cee1fca1c1620db10bea92454e3ac3e5f44a13fcde170",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Node",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_71a64d4894961bfa4a08d79a90b30dd7c1eeb4399016f603056939b055b96d48",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "OAuth2 Monitoring",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1dadb405dcc157927ba8d58096e8ba55ddf5146d893edfe5a8b66d2c20cdaf19",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Object",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4ea08dc837e3ba857badb43419d274177131460c02f9a7b777083a189cc709e4",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Oracle",
+      "aliases": [
+        "Sử dụng tốt Oracle"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1975903dc12a4e8ea5ce7e6d2a9d8a612c2548977d834ca6f539af7a76ee700a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Oracle Database",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2cb8ea5172f5d7590ce02eddf34900ba037d7275c8883d2b61c27a698caefdf2",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "orchestration",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_06e0d4699ce3ec42838cc4dcdd7dfb576df4aefe883a74835e94b1ff3f35d634",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "PBI",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_db651c0aef74d2833efc0affb1125bc843df67322a97ce4e95804ddb7dc9d36b",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "PCI DSS",
+      "aliases": [
+        "PCI- DSS"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9b01a269b232a4f79c767497d4c976200f3b64223c2b24be14e619c62fca90eb",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "performance testing script",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e36e12620ed279bb8d9c1ee98f32681a7fb955d1a51b8b1005e04f1088494805",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Performance Tuning",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ed0c160ad1432f39e831c17c236d15cb34892781a5c8f4678def02d1011bff3e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "phi chức năng",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_062c39aaf0030eaea8111e09a2ab33b81e6c651fc8159616ae6cb51cc1c50ce8",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "PHP",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0d86e33cc7e0c6e709923f2ec07aa6dd3d6455179cfedd99dace8c0abf3d2002",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "PHP Lavarel",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b4b9bf73fd53de9a5dd44588c2e572ac75879836649c85353a27d8e8fe444096",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "PHP Lavrel",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6d18598b056ae5447d44dd8f6199b655f74b88810e93cde9cdbc1a044ab7b6c2",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Phát triển website",
+      "aliases": [
+        "xây dựng Website bán hàng"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a3013e55822f97b23f3124e22fa5e8bf5a1ecb5e2f683a3c725a977be6807908",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Phát triển ứng dụng di động",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_80fd122bf82312d9076ff323ef7de30d27420687e79c40db3c94997019d33418",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Phân tích & thiết kế hệ thống",
+      "aliases": [
+        "phân tích thiết kế hệ thống"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c88054fdc3ebbc746585f08e0d4e4efdeaee22d552bcb8e0b07d9c52616519b1",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "phân tích requirement",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7326712e6e1231cf081c16158446c93d6271a1f8ceef2e294d306456e0b62de9",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "phân tích yêu cầu",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_49f1f599a33b9cd6e7e4c64a6c928d4cc0b1689ea223b1c919fb99ccc72a7f76",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Pivot Table",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_84ccf9e859206db20d1d509b924e267e6b04d8077757dad88ac44df9e5f9c1ab",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "PMO",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9221b346753b20695ac69c0c88e050bdef8997ef78ac17a748c05ac1d26bde41",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "PostgreSQL",
+      "aliases": [
+        "Postgres"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_76091526837be0632add93a0cc10bed72f0a7f8dfff94178ea03f44052188f2a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Postman",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a889a710eb7b7b690838749e6108a725a7b880f10854b85f5bae292e16753f1c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Power BI",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_01336cf5828726048ec246cc6a67832777b078dedc54be70c727c4bdbdffed9d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Power BI…",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_25edff821f5527450c13626040962d283388d75d27039fadc1e4c4c803842e19",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Power Query",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_099dcd3647d5ea57c3adbe6fc6b58554e78a66aefef9c438fbcf639624d006bf",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "PowerBI",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d442984389e44845a69d321a8017094d8f000e6bad30f92c24449b0d7aaa93bf",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "PowerPoint",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_85413324ca315760c1d1e3b4b9f5419f638703d4a86c23de9fc6095c00196ba9",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Python",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e3bdd92275dafea01f1b8c17a4175ac87f70b0206ddab8225999880c16938d36",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "quy trình kiểm thử",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_0a2fd072ae6850d3514149de13bb2278a4b7ef66786353140f7c941b3f60657d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "quy trình làm việc Git Flow",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3befee0b990eaa49fb575a7e2c742a2d7de7bf628f54ebcc601a91c73135c06e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "quy trình phát triển phần mềm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e4104a5c837f08d0d3f3470ebcde24f822a6573dfc7c880b54f6c68d44d9833c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Quản lý quy trình nghiệp vụ",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8d5fd2b8597d17eaecd81e2fcbd6bac84018f7a6fdf64f5db86bdb8748a13434",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "React",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4d308821b96c1467eaed336cbf4fe1c6b18296644877d0cee4a2fa3e523a5f7d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "ReactJS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_24646256c91fec3cc15b91395dab65dfc0e9d33701dae6530fbd5668e3fc56f9",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Redis",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3c15e1879f616afe6f9cb1f4427b3bbaeaee7d28abc2206508722d0db4f4a62b",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "redmine",
+      "aliases": [
+        "redmine…"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_123a81932e4087e18ed65a7c352a1d0eee528a7f2dae1bb22f98db2982c3ea80",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Redux",
+      "aliases": [
+        "Redux Hiểu biết về RESTful API"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_512325332660468e97aadcb9c6c8e87c2af56bc7147b9e8eaa0762bd9baeaf6c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Redux saga",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_1f96388c5ddcc54491260cb55d15a161d03c809f5593a64665687eec471b9f4a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Redux Toolkit",
+      "aliases": [
+        "Redux toolkit Đã biết"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d54c0e8ded9461225db6465381c36a2f15bd59b3252024afd2c37d19cb9292b9",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "REST API",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4b8ef3bd82468e5facdb7f4c4cbfb9bda9e1403a643847e6e3a0cf4821f7ce36",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "RESTful API",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b418f2c6921cd06c6839d62932b69f81665ee6c0f7a29d3ae9bdc4126e01e13a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "RLOS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_739b77dca4c43401e2c0f0b31b02d1e7ad90ae439d26d52cc08d4a02d155accc",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "router",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_632fae06dd751de0ac308f3e7e4758d9d922bfdde319c6ba8f2b7c0f9f6b8c1f",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "SAP ERP",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5996cb793988711adbb357d121d66d904823e9524f0d847db1a93f5a33ae86b5",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "SASS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_e70b266576748896783b7317c4ae0a4091b2c3175f94acdd33324a5c83a5af2c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "SCSS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_83c6d2305a39f8b398b5e3cb5bf5963c9574412d4dd6d9ab11df242ec656e8ec",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Semantic Kernel",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5e2ce107b50c2e595922ae0f9f792ad21b8076f75e53b3d646816cd0be7f31fc",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "SOAPUI để test API",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4dfc05cbd7125ae4022540e3606ae6c1f58024a7922ac73579d86e5bff020d6c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Software Development",
+      "aliases": [
+        "phát triển phần mềm"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6c51c6d662850e7a17bc098d69a6ae1af5630f4dd3706459d41cf2d883bc900b",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Software Testing",
+      "aliases": [
+        "Kiểm thử",
+        "Kiểm thử Phần mềm"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4b43ea47c6f9f83c9fd5f0691a40be30b9af6ed6855cbe7d56a81e51546c51b4",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "SOLID",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7b6c350e57711f1f9b3fe819233b59fd50bd4929b81c9fad325fb756007f5f8e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Spring",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_88240789cff1c5f0e4d2b19550a8b415c13b81eba8a3a0d2cdefbab3819bdcd9",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Spring Boot",
+      "aliases": [
+        "bao gồm Spring Boot"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_56090baabcf141046b2520a9f3947ee7bce6daca7c06a469a3fd185db79c7c2a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Spring Core",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f88c46c48091dfc905dd1fe636fda719390e444a987cc00a75b602dc1ef30682",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Spring Data",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6ee4b2d59d6185612617b69f389b7950527dbc73ade92fc367bf8bd7d270d817",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Spring Framework",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_65fb0c3ee1b55b9d15118fe487782f3f694df9065a6f3d8ead7ab0e5258c8917",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Spring MVC",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_374b88307d66b80f7e008ffa535f1363b9ffe630c41b0a6a9dc65779c150cabd",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Spring Security",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4b4993cd4346490d69c5a8017633a27a931fca6586d4f0ac96a1e305edfb1ef9",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Spring Security: Authentication",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_90f1ca42496a1dd9f3537ed1ef7a83fbc7c074f8d5bfa64427e4aef40610c100",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Spring5",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_17afed54cb6c065d595f160dbe85d0e271f0252d84224f887ff1b66e6e8d5771",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "SQL",
+      "aliases": [
+        "biến đổi dữ liệu: SQL"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_192d27b47b41c1b1e17155e99396169f57cdc39c88e9d62d0df3afc3f50f0511",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "SQL JOIN",
+      "aliases": [
+        "JOIN"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_cf3dfcd85e6eac78e0ac8dd66994690c669cf7c90017f70977750e4f7847ab33",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "SQL Server",
+      "aliases": [
+        "SQL server trong quá trình test"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_a38aa39cababc49b4dead4b20fe25fd7d641955523c08b07c4f883c862014da2",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Sqlserver",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_eb464577cc1ac4a700cec0fb1b5d05d859f2f2ff04b9c729052944d4c5ff2fee",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "SRS",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_13897e7655fd9271c52aeb7d9423b5123b9715790eca4e12f9490d9687bf9826",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Store Procedure",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_fc75ded1a4d1c2dc5fa5f6a5bb3623b60e3555a5aa5197dcdca3a7444c8ff536",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "System Architectures",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d2ba3f22e1fa8d8152e1f7bf3c3d360ca1fe863a874ce6719c80d773a9bd198e",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "System Testing",
+      "aliases": [
+        "System Test…"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_394b57711c7218f4fbc3cd3fdaab2473d9e1b6b352780fc92a9c271fd78324d0",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Tableau",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ada5703542e332d493a257338ac4787af1ed42255e3c1e412a600374de72cfbf",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Tailwind CSS",
+      "aliases": [
+        "các framework như Tailwind CSS"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_8dd59a7d7b6b46e8f9bc639dee4fff4039b643e3b609fda1e3c5888569aec47a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "test case",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_417f1ac11dd61b502116168bf605daa68c5c1e82da1185f82e112633ee215d33",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "test plan",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f98f3ac411db6b6a0c961b5aea3a1ad497fc3394ee122b5cf46c246849920332",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Testable Codes",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c3c0cbf6e2080b7f896ddf122e1d42692d6e53bc52fdcb82162d6afadecab650",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Testing",
+      "aliases": [
+        "liên quan testing"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_beed433241460ed6f7112e92fc3dc35564bb862d2f14ff64609b29bbc00c6afd",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "thiết kế cơ sở dữ liệu",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_75bebf4c4feab090baf181131696016bf4699b5b588547fba62e4028787a151f",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Thiết kế phần mềm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ed78355c99f8a97ecbe88ca26ef928c2cace278c0bb4e2ce293874a4d09640c3",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "thiết kế website",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_54561d6b6af20dbe74d4bdb60ec1b2c5f522735f51fa6aca48dc4b6655b4e0c8",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "thiết kế Wireframe",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_302f343dc4734d420d9652acc3fbbb529d97c0b1ad3f722caa2969fade75d755",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "thuật toán",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3933ee190b47f6848ce012c205bbf4b2691c0a57d808a426de1a58c97676003c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Thực hiện test case",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_704482d23ce9e891aea608b1592d917a5dab0f083d71e95318fb1b0b222996d8",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Toán rời rạc",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_845d30e9f2c1282f854a82a53a12c2a2df1237e52fcd1883d794cf18d7709869",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Trello",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_f21397fb84eda4e7a6eaef19e46c5547abd4a793137950b4374b6082418822de",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Triển khai phần mềm",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_39ae90472b44a72eb99d4bc608df0a22cbf09e0856446463ac7b7e7ad5dc108f",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Typescript",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4693c51ebefcc2f7361aaa0f96980a96c97e56a16eb25f01253b529518b563c1",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "tài liệu hóa",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_aead8204af5da031e7ae62a4f1fe9763a50d14ef4f3a2eb94b18be06f84fbfd1",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "UML",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_6e28472810ac3373f8148ec224e49746d8ecc5e211c4108441104d67cb793d6b",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "User Guide",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_487e516ecfc5dcbe311136295b25b655d4b470e39c22935e1d70d559d0f3927d",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Vault",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7231291ab76ac1b5fe95df3f4d4ff5a2c27a4e8f1f7fb638762e57559ffbdb0a",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Visio",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c3205f652c1f42fcbca8de4657e33e199842131d35054086aae5a1c29037a394",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Viết testcase",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_ab7d2f1d42f4951b19c6270eb4290db08ccdfd89d5df110fd97d8e7646fca6e1",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Viết tài liệu",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_b374f6217b61c6a85ae080bd6201d6c3708bf085b8adf6404754c915c02308fa",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Vue",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_409eb163d023385848660de7a9b20ddbee561e25178aa6e2141b9b7080b199e8",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Vuejs",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_5fa647e323583dd9ba045a04d7bfc00ce1b2b52b7786eb9a5f41a93eddde3d93",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Vận hành doanh nghiệp",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_c2f07757ae658a72b033348adc3739558cc28832a49aa0b19d59bb50184944f0",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Web",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9b0c3917943da0f9f83f6a687bd41cc565bc7a4086775b16070faa8e7d394c77",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Web Development",
+      "aliases": [
+        "phát triển web"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_9cf842619b5be09beec6fb4c08038b5f89558ba1a3e41dc59f247eb1d9d96135",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Webpack",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_83c70374482b5b3634920c6b396f4e78efe9ddd541f641829c5014e12c38c6b7",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "WebSocket",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_49ba9b8ced91a9c2d17c503b6e20eea6e5d5385fc22b5451a0e687bf0a0b7d74",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Windows Application Development",
+      "aliases": [
+        "window app"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_86e483ea5531476aec7a8be841330cf70aeb3e1dc527764bd21b4a02ca4eb895",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Word",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_7399ed454db669f5ad3ef1961ce3dffc2c7e3c8a3ba015a8fced8a994ed3e663",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "XML",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_d945ccb50f06baba12118618bf6286db671d4620eb0b02306ccccef73f0a267c",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "xử lý dữ liệu",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_3e7c0ceceae415de8b170e2c48754ffe9bcd747bfe308095858feed1f922ad65",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "Xử lý tài sản bảo đảm và thu hồi nợ",
+      "aliases": [
+        "Xử lý TSBD thu hồi nợ"
+      ],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_2dc57e087bfb72fcb152bed9579f336f0b516b085a87705145612f6103c19ed4",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "đặc tả API",
+      "aliases": [],
+      "group": null
+    },
+    {
+      "concept_id": "taxonomy_4b2453e8488e36f4e7f815a4caa88949d92d20581639e64c218f4c3c61a81826",
+      "entity_type": "TECHNICAL_SKILL",
+      "canonical": "ứng dụng web",
+      "aliases": [],
+      "group": null
+    }
+  ]
+}

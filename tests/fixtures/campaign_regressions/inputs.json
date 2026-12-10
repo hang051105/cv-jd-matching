@@ -1,0 +1,231 @@
+{
+  "purpose": "Verbatim source inputs only; not extraction outputs or whole-JD gold.",
+  "origins": {
+    "test_jd_collection_root_causes:it_job_posting-84779bd8c95379a8042a59eb": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\4169d7d0a9ad21096deaaceead23a4f1390d1d4ebc70254f22f812fb5b6bcea0\\0001\\details\\it_job_posting-84779bd8c95379a8042a59eb.json.gz",
+    "test_jd_collection_root_causes:it_job_posting-e138ce4e320b5e87ef5517ec": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\9c93b553397c91e20aa91fc7e09ebbb2acd056a97b6ba49e1a30e660d8c1b399\\0001\\details\\it_job_posting-e138ce4e320b5e87ef5517ec.json.gz",
+    "test_jd_collection_root_causes:tinix-0c8f0fa7e6538143edfbf5a3": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\1f28ce2c335712d43610cf8f1d1fd7c46b89020c5c6eea9d28146cddebdbfcf3\\0001\\details\\tinix-0c8f0fa7e6538143edfbf5a3.json.gz",
+    "test_jd_collection_root_causes:tinix-7941ac33445a3f173b4d985d": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\684525abe38f5bf25ebf023b27e2a31aa84ec82ab20b175acba2fb8a4907fe75\\0001\\details\\tinix-7941ac33445a3f173b4d985d.json.gz",
+    "test_jd_collection_root_causes:tinix-9bbcb7d2030a487e979b234b": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\3874dbb716c95950fe884fee9fd7df46c48bd4c07585a6c46210a0406dd27f98\\0001\\details\\tinix-9bbcb7d2030a487e979b234b.json.gz",
+    "test_jd_collection_root_causes:tinix-a4b323db9579b030ea02274c": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\74b76c8c5eda28d478d194af42f17e3537bc291ce6ef2d76e50eb00cbb2fd005\\0001\\details\\tinix-a4b323db9579b030ea02274c.json.gz",
+    "test_jd_collection_root_causes:tinix-a82854b13f64986bcb5d2d0b": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\d4728f3a8c65baf2488b63476fe2b65fc0f9bb6ae0f18cb9935628e9396728aa\\0001\\details\\tinix-a82854b13f64986bcb5d2d0b.json.gz",
+    "test_jd_collection_root_causes:tinix-b4b96a08ba734a6db3bb4a09": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\730f79ce3fdb492a22767d1dfeb63011c126bfe8c062f21756186df0eb543e4a\\0001\\details\\tinix-b4b96a08ba734a6db3bb4a09.json.gz",
+    "test_jd_collection_root_causes:tinix-e9c69af4c4e5bc5db19a38d3": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\d94e576b33ffcad5667fc89b17451c2b7eddeed7468b9950167bb1aff1d3d40a\\0001\\details\\tinix-e9c69af4c4e5bc5db19a38d3.json.gz",
+    "test_jd_collection_root_causes:vietjobs-0be829a91c49d951f77df321": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\7dc4c5864d0269b5b52b27c5e436b4764349a25ba8fd2b648141a3fd7ddf7bc2\\0001\\details\\vietjobs-0be829a91c49d951f77df321.json.gz",
+    "test_jd_collection_root_causes:vietjobs-0c1dfa22aec5fe485b7c07a2": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\617b45859051ea94c407112489e294aa2c28cb61cfe1a52e01f6c8e07d9b1694\\0001\\details\\vietjobs-0c1dfa22aec5fe485b7c07a2.json.gz",
+    "test_jd_collection_root_causes:vietjobs-709913c38cb0f8de1191e273": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\2881831a201ca89d1d60c4b3c26c82c6431911af25eb454e6ad0ef7a50a364a6\\0001\\details\\vietjobs-709913c38cb0f8de1191e273.json.gz",
+    "test_jd_collection_root_causes:vietjobs-a76a4abd05906a7f4e32fc7c": "artifacts\\jd-benchmark-collection-20261026\\attempts\\lexical\\bc9fe473ed11ec6f7b955643bc0c778988f7a952b5b08371998dc3e4053aa250\\0001\\details\\vietjobs-a76a4abd05906a7f4e32fc7c.json.gz",
+    "test_full_it_candidate_431:vietjobs-2e42e7188c5e9f7e0f9317ef": "artifacts\\full-it-jd-audit-v2-20261023\\details\\vietjobs-2e42e7188c5e9f7e0f9317ef.json.gz",
+    "test_jd_duration_exceptions:rjdb-11a034588f20349fac3edd9b": "artifacts\\full-it-jd-audit-v2-20261023\\details\\rjdb-11a034588f20349fac3edd9b.json.gz",
+    "test_jd_duration_exceptions:rjdb-47d2ae4ce4d2c6cec4da8c45": "artifacts\\full-it-jd-audit-v2-20261023\\details\\rjdb-47d2ae4ce4d2c6cec4da8c45.json.gz",
+    "test_jd_duration_exceptions:rjdb-85555b9cd9c44b2b17b74efe": "artifacts\\full-it-jd-audit-v2-20261023\\details\\rjdb-85555b9cd9c44b2b17b74efe.json.gz",
+    "test_jd_duration_exceptions:rjdb-a83a36402ed31a676499d214": "artifacts\\full-it-jd-audit-v2-20261023\\details\\rjdb-a83a36402ed31a676499d214.json.gz",
+    "test_jd_duration_exceptions:tinix-1cc1bf1e803654216c067521": "artifacts\\full-it-jd-audit-v2-20261023\\details\\tinix-1cc1bf1e803654216c067521.json.gz",
+    "test_full_it_industry_knowledge:it_job_posting-e301aca60fd62fedeebf0e2b": "artifacts\\full-it-jd-audit-v2-20261023\\details\\it_job_posting-e301aca60fd62fedeebf0e2b.json.gz",
+    "test_jd_local_definitions_list_terms:it_job_posting-0060c0d8cbd789347fbaec19": "artifacts\\full-it-jd-audit-v2-20261023\\details\\it_job_posting-0060c0d8cbd789347fbaec19.json.gz",
+    "test_jd_local_definitions_list_terms:vietjobs-0be829a91c49d951f77df321": "artifacts\\full-it-jd-audit-v2-20261023\\details\\vietjobs-0be829a91c49d951f77df321.json.gz",
+    "test_jd_local_definitions_list_terms:vietjobs-300da6477832efa07fcb2e56": "artifacts\\full-it-jd-audit-v2-20261023\\details\\vietjobs-300da6477832efa07fcb2e56.json.gz",
+    "test_jd_local_definitions_list_terms:vietjobs-a76a4abd05906a7f4e32fc7c": "artifacts\\full-it-jd-audit-v2-20261023\\details\\vietjobs-a76a4abd05906a7f4e32fc7c.json.gz",
+    "test_jd_major_contexts": "artifacts\\full-it-jd-repair-20261023-r1\\taxonomy-comparison\\pass-to-blocked-review.json",
+    "test_jd_upper_bound_tail:tinix-3404bfe77c9b56a61ba0ce87": "artifacts\\full-it-jd-repair-20261025-r9\\engine-final-4.2\\details\\tinix-3404bfe77c9b56a61ba0ce87.json.gz",
+    "test_jd_upper_bound_tail:tinix-38218492fd0e9c98469c0bc4": "artifacts\\full-it-jd-repair-20261025-r9\\engine-final-4.2\\details\\tinix-38218492fd0e9c98469c0bc4.json.gz",
+    "test_jd_upper_bound_tail:tinix-df5cbf29332ba8ca6e7205f9": "artifacts\\full-it-jd-repair-20261025-r9\\engine-final-4.2\\details\\tinix-df5cbf29332ba8ca6e7205f9.json.gz",
+    "test_jd_trailing_duration:tinix-91ba092b40a5a8704cf0e77a": "artifacts\\full-it-jd-repair-20261024-r5\\engine-final-4.2\\details\\tinix-91ba092b40a5a8704cf0e77a.json.gz",
+    "test_jd_trailing_duration:tinix-b72b39fe3766d1739916ecdd": "artifacts\\full-it-jd-repair-20261024-r5\\engine-final-4.2\\details\\tinix-b72b39fe3766d1739916ecdd.json.gz",
+    "test_jd_section_recovery:it_job_posting-fe398e204dbf40d378011fa9": "artifacts\\jd-core-10226-final-20261028\\attempts\\lexical\\a478aed246ac8aa62c042da631437e5d483f0c4dd589c0c238504133544e6e3d\\0001\\details\\it_job_posting-fe398e204dbf40d378011fa9.json.gz",
+    "test_jd_leading_duration_scope:tinix-2881bbea3244cad40d806d06": "artifacts\\full-it-jd-repair-20261024-r6\\engine-final-4.2\\details\\tinix-2881bbea3244cad40d806d06.json.gz"
+  },
+  "cases": {
+    "test_jd_collection_root_causes": {
+      "it_job_posting-84779bd8c95379a8042a59eb": {
+        "id": "it_job_posting-84779bd8c95379a8042a59eb",
+        "text": "Yêu cầu công việc\n■ Kỹ năng/kinh nghiệm bắt buộc\nCó từ 3 năm kinh nghiệm ở vai trò BrSE/PM của dự án.\nKinh nghiệm quản lý trong quản lý tiến độ, quản lý chất lượng.\nKinh nghiệm tạo basic design và thực hiện kiểm thử/testing.\nNăng lực tiếng Nhật từ N2 trở lên, sử dụng tốt cả 4 kỹ năng trong công việc.\nCó định hướng làm product.\n■ Ưu tiên\nCó kinh nghiệm với phát triển Web, ứng dụng.\nKinh nghiệm thực hiện các hoạt động cải tiến trong hoạt động phát triển với quy trình PDCA.\nCó kinh nghiệm đào tạo nhân viên.\n■ Chân dung nhân sự muốn tìm kiếm\nThái độ tích cực không ngừng đối mặt với thách thức để mang tới trải nghiệm tốt nhất có thể cho người dùng.\nTích cực giao tiếp với các thành viên khác trong công ty để chủ động tiếp cận, hoàn thành các dự án phát triển mà mình tham gia.\nSuy nghĩ thấu đáo về mục tiêu bản thân đang hướng tới mình muốn trở thành người như thế nào để luôn luôn có những cải tiến mang lại ảnh hưởng.\n\nĐãi ngộ và quyền lợi cho CO-WELLers\nThưởng và review tăng lương 2 lần/năm\nThử việc hưởng 100% lương\nCa làm việc linh hoạt: 8h-17h; 8h30 – 17h30; 9h – 18h\nNgày phép: 14+ ngày/năm\nBảo hiểm sức khỏe cao cấp cho toàn bộ nhân viên.\nKiểm tra sức khỏe định kỳ 1 năm/lần\nBHXH, BHYT, BHTN mức cao, đảm bảo quyền lợi người lao động.\nTrợ cấp hoạt động teambuilding hàng tháng, du lịch công ty 1 năm/lần\nDành riêng cho nhân viên nữ:\nNghỉ sinh lý 2,5h/tháng\nHưởng 100% lương trong thời gian thai sản\nThêm 5 ngày nghỉ khám thai trong thai kì\n\nMôi trường làm việc tuyệt vời\nTrang bị thiết bị làm việc trọn bộ, hiện đại, đáp ứng yêu cầu dự án.\nLàm việc và hướng dẫn bởi các chuyên gia/Senior nhiều kinh nghiệm thực tế.\nTrợ cấp hàng tháng cho các hoạt động của CLB thể thao (Yoga, Zumba, bóng đá…)\nThông tin chính sách mới/cải tiến được cập nhật đều đặn tới nhân viên.\nCó riêng khu vực thư giãn phục vụ hoạt động giải trí, ẩm thực.\nKhông gian làm việc mở, tiện nghi.\n\nCơ hội đào tạo và phát triển bản thân\nThường xuyên tổ chức các buổi đào tạo, seminar cập nhật xu hướng công nghệ.\nĐào tạo kiến thức chuyên môn, kĩ năng quản lý, kỹ năng mềm,… theo định hướng công ty và nhu cầu khảo sát nhân viên.\nHỗ trợ chi phí thi chứng chỉ chuyên môn. Trợ cấp chứng chỉ tiếng Nhật, chứng chỉ chuyên môn (lên tới 108 triệu) theo định hướng phát triển của Công ty.\nCác lớp đào tạo tiếng Nhật (sơ cấp – cao cấp) với giáo viên bản ngữ trong giờ hành chính.\nCơ hội làm việc tại Nhật Bản với các nhân sự có tiếng Nhật.",
+        "input_context": "REQUIREMENTS"
+      },
+      "it_job_posting-e138ce4e320b5e87ef5517ec": {
+        "id": "it_job_posting-e138ce4e320b5e87ef5517ec",
+        "text": "Are you passionate about modern cloud technologies and want to help shape innovative IT environments? As a Cloud Engineer for Microsoft 365 at Dinotronic, you will:\nMaintain, improve, and support customer environments using Microsoft 365 and Azure technologies\nWork on M365 Intune (configuration, software packaging & deployment), Entra ID and other Cloud technologies\nOnboard customers to standardized M365 & Azure environments, manage migrations, conduct proof of concepts (PoC), and suggest solutions together with our international team\nHandle support incidents, daily operational tasks, maintain the security of our services and work on modern cloud technologies depending on your skills and preferences\nOptional, if interested: Work on automating our onboarding-tasks and enforcing our standards by using PowerShell scripts and Azure DevOps as well as Power Platform, supporting our vision of a fully-automated managed service provider\n\nWe’re looking for someone who combines technical expertise with a passion for learning. Here’s what we’d love to see:\nA degree in IT (e.g. computer science, information technology)\nSolid knowledge of Microsoft 365 backend like Intune, Entra ID, and Exchange Online\nFamiliar with Azure cloud services (IaaS, PaaS, SaaS)\nA good level of English, a self-driven and innovative mindset, reliable, and a passion for IT\nBonus points if you have (optional):\nExperience in cloud automation (PowerShell, DevOps, or Power Automate)\nKnowledge of network/firewall administration\nKnowledge of Windows Server OS and Microsoft technologies for patch management, device management, backup, security\nInterest or experience in security, information & identity protection, AVD/W365, ARM, infrastructure-as-code, Azure Automation, Power Automate, or related fields\nMicrosoft certifications (not a must, but always a plus)\n\nAt Dinotronic, IT isn’t just a job—it’s our passion. We’re a cloud-only managed service provider with a dynamic, international team spanning our Vietnam office and Swiss headquarters. Between both teams we work together on interesting technologies, follow processes according to ITIL and we love what we do.\n\nHere’s why you’ll love being part of our team:\nWork with cutting-edge cloud technologies\nReceive training for the job and enough time for learning—plus support to earn Microsoft certifications\nEnjoy a positive, respectful working environment in an inspiring team, with flexible conditions, an attractive salary & benefits package\nGrow your career in exciting fields like M365, security, cloud infrastructure, scripting, or related fields\n\nLooking forward to welcoming you onboard our team soon!",
+        "input_context": "AUTO"
+      },
+      "tinix-0c8f0fa7e6538143edfbf5a3": {
+        "id": "tinix-0c8f0fa7e6538143edfbf5a3",
+        "text": "Có thể đi xa trong địa bàn tỉnh Thanh Hoá được - Có kinh nghiệm ít nhất 1 năm",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-7941ac33445a3f173b4d985d": {
+        "id": "tinix-7941ac33445a3f173b4d985d",
+        "text": "Có 2 năm kinh nghiệm làm việc với NodeJS. Có kinh nghiệm về ReactJS hoặc Angular là một lợi thế. Có kinh nghiệm với NestJS và TypeORM là một lợi thế. Tiếng Anh giao tiếp thành thạo. Kỹ năng yêu cầu: Git, Javascript, Node.js, RESTful APIs, Express.js, NestJS, Fastify, TypeORM",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-9bbcb7d2030a487e979b234b": {
+        "id": "tinix-9bbcb7d2030a487e979b234b",
+        "text": "Nam tốt nghiệp trung cấp chuyên ngành Công nghệ thông tin trở lên. - Có kinh nghiệm là một lợi thế.",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-a4b323db9579b030ea02274c": {
+        "id": "tinix-a4b323db9579b030ea02274c",
+        "text": "Tốt nghiệp trung cấp cơ khí hoặc gia công cơ khí trở lên -Tốt nghiệp trung cấp cơ khí hoặc gia công cơ khí trở lên - Có kinh nghiệm về lập trình (không có kinh nghiệm sẽ được đào tạo)",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-a82854b13f64986bcb5d2d0b": {
+        "id": "tinix-a82854b13f64986bcb5d2d0b",
+        "text": "Nam/Nữ từ 18 tuổi trở lên không yêu cầu kinh nghiệm. - Tốt nghiệp từ THPT, Cao Đẳng, Đại Học.",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-b4b96a08ba734a6db3bb4a09": {
+        "id": "tinix-b4b96a08ba734a6db3bb4a09",
+        "text": "Nữ, tuổi từ 30 tuổi trở lên - Tốt nghiệp Cao đẳng trở lên, ngành Công nghệ thực phẩm",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-e9c69af4c4e5bc5db19a38d3": {
+        "id": "tinix-e9c69af4c4e5bc5db19a38d3",
+        "text": "Có nhận học việc - mới ra trường - Tốt nghiệp Cao đẳng trở lên các ngành công nghệ thông tin, kỹ thuật điện, điện tử",
+        "input_context": "REQUIREMENTS"
+      },
+      "vietjobs-0be829a91c49d951f77df321": {
+        "id": "vietjobs-0be829a91c49d951f77df321",
+        "text": "5+ years of experience in data engineering (DE), data analytics (DA), or business intelligence projects. Proven skills in building and maintaining data warehouses, including data pipelines and ETL processes. Strong SQL skills and experience with data modeling, data normalization, and query optimization. Hands-on experience with BI tools such as Power BI, Tableau, or Qlik. Familiarity with cloud data platforms (e.g., Azure Data Factory, AWS Redshift, Google BigQuery). Familiarity with Bravo ERP is a plus. Excellent project management skills including planning, execution, risk control, and vendor coordination. Strong communication skills to liaise with both technical teams and business users.",
+        "input_context": "REQUIREMENTS"
+      },
+      "vietjobs-0c1dfa22aec5fe485b7c07a2": {
+        "id": "vietjobs-0c1dfa22aec5fe485b7c07a2",
+        "text": "Kinh nghiệm từ 4 năm trở lên lập trình trên React native. Có kiến thức về Mobile Native: Swift, Kotlin, mô hình MVVM. Có khả năng làm việc độc lập và phối hợp đội nhóm. Có khả năng đào tạo, hướng dẫn các thành viên trong dự án. Có kinh nghiệm giải quyết các bài toán về performance cho ứng dụng Mobile. Có kinh nghiệm xây dựng các ứng dụng sử dụng Client server và sử dụng RESTFUL API. Có kinh nghiệm làm việc ở các dự án triển khai Super app or chuyển đổi từ Native sang React Native là một lợi thế. Có kỹ năng giải quyết vấn đề tổng quát, tiếp thu & xử lý vấn đề nhanh. Tiếng Anh: Đọc, hiểu tốt tài liệu kỹ thuật. Ưu tiên các ứng viên có kinh nghiệm làm ở các công ty làm phần mềm, có khả năng nghiên cứu & ứng dụng công nghệ mới (AI…).",
+        "input_context": "REQUIREMENTS"
+      },
+      "vietjobs-709913c38cb0f8de1191e273": {
+        "id": "vietjobs-709913c38cb0f8de1191e273",
+        "text": "- Độ tuổi từ 20-35.\n- Khả năng giao tiếp và xử lý tình huống tốt.\n- Ưu tiên đã có kinh nghiệm làm telesales, tư vấn...(không kinh nghiệm sẽ đào tạo)\n- Giọng nói dễ nghe, không nói ngọng, nói lắp hay nói tiếng địa phương.\n- Chăm chỉ, nhiệt tình, mong muốn làm việc gắn bó lâu dài.",
+        "input_context": "REQUIREMENTS"
+      },
+      "vietjobs-a76a4abd05906a7f4e32fc7c": {
+        "id": "vietjobs-a76a4abd05906a7f4e32fc7c",
+        "text": "2 năm kinh nghiệm phát triển backend. Thành thạo ít nhất một ngôn ngữ lập trình backend như Java, Python, Node.js, PHP, Go, Ruby on Rails, v.v... Hiểu biết sâu sắc về kiến trúc hệ thống phân tán. Có kinh nghiệm làm việc với các cơ sở dữ liệu quan hệ (SQL) và NoSQL. Thành thạo các kỹ thuật thiết kế API RESTful. Có kinh nghiệm sử dụng hệ thống quản lý phiên bản như Git. Có khả năng làm việc độc lập và làm việc nhóm. Khả năng giải quyết vấn đề tốt và tư duy logic. Kỹ năng giao tiếp tốt và khả năng làm việc dưới áp lực. Có kinh nghiệm với các công cụ containerization như Docker là một lợi thế. Có kinh nghiệm với các nền tảng cloud computing như AWS, Google Cloud, Azure là một lợi thế. Có kinh nghiệm với các framework phổ biến như Spring Boot (Java), Django/Flask (Python), Express.js (Node.js) là một lợi thế.",
+        "input_context": "REQUIREMENTS"
+      }
+    },
+    "test_full_it_candidate_431": {
+      "vietjobs-2e42e7188c5e9f7e0f9317ef": {
+        "text": "Từ 2 năm kinh nghiệm tại các vị trí: System Engineer/SRE hoặc Devops engineer. Có kinh nghiệm quản trị vận hành Linux và các ứng dụng phổ biến trên Linux như docker, web server, LB, ... Có kiến thức về network (switch, firewall). Có kinh nghiệm triển khai, vận hành với Kubernetes, Ceph storage, VMWare ESXi và các công cụ giám sát là một lợi thế. Có khả năng coding: Bash/Python, Terraform/Pulumi. Khả năng đọc hiểu các tài liệu tiếng Anh. Tư duy logic tốt, linh hoạt, nhanh nhẹn.",
+        "input_context": "REQUIREMENTS"
+      }
+    },
+    "test_jd_duration_exceptions": {
+      "rjdb-11a034588f20349fac3edd9b": {
+        "text": "## Required Skills\n- Aerospace understanding\n- Assembly efficiencies\n- Mechanical comprehension\n- Modeling capabilities\n- ISO standards\n- Familiarity with various materials\n- Sales acumen\n\n## Required Experience\n- 3 years of experience as a Systems Analyst / Engineer\n- 5 years of experience as a Semiconductor Manufacturing Technician in various shifts\n- 2 years of experience with Robert Half Technology Staffing Support CS\n- 2 years of experience as an Application Development Lead/Software Engineer Technical Lead 4\n- 2 years of experience as an Electrical Engineer I/II\n- 3 years of previous engagement as a Drafter 3",
+        "input_context": "REQUIREMENTS"
+      },
+      "rjdb-47d2ae4ce4d2c6cec4da8c45": {
+        "text": "## Required Skills\n- Expertise in Airwatch\n- Mastery in VMware\n- Proven Engineering Skills\n- Proficient Architectural capabilities\n\n## Required Experience\n- Minimum 3 years experience buffering as a Cloud Platform Engineer\n- 4 years history as a Storage Support Engineer 004352\n- 3 years of practitioner's experience as an AirWatch Architect/Engineer",
+        "input_context": "REQUIREMENTS"
+      },
+      "rjdb-85555b9cd9c44b2b17b74efe": {
+        "text": "## Required Skills\n- Expert knowledge in CAD\n- Extensive experience with assembly\n- Familiarity with ISO standards\n- Working knowledge of HTTP\n\n## Required Experience\n- 2 years of work experience as a Test Equipment Hardware Design Engineer 3\n- 1 year of experience as a Drafter 3",
+        "input_context": "REQUIREMENTS"
+      },
+      "rjdb-a83a36402ed31a676499d214": {
+        "text": "## Required Skills\nThe desired candidate must have solid skills in:\n1. Retail\n2. JIRA: Experience in using this issue-tracking tool is mandatory for project management purposes.\n3. TestRails: Proficient in using TestRails for managing testing activities.\n4. HTML: Demonstrable knowledge and use of HTML in web development.\n5. Apple iOS testing\n\n## Required Experience\n- 2 years experience as a Salesforce Developer (7309U) 22236\n- 1 year experience as a Senior Retail Business Analyst - Payment Processing\n- 5 years experience as a Junior Quality Analyst III",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-1cc1bf1e803654216c067521": {
+        "text": "Tốt nghiệp ĐH trở lên chuyên ngành Kinh tế. - Tuổi: 25- 30 - 3 năm kinh nghiệm tại vị trí tương tự. - Thành thạo: Excel BI Querry SQL - Có kinh nghiệm: DMS / CRM Google Sheet / SharePoint ERP (SAP / Oracle / Bravo / Odoo…) Power BI Service - Chủ động, tốc độ cao, chịu áp lực tốt. PHÚC LỢI CÔNG VIỆC: - Mức lương: 16 – 18 triệu - Các chế độ phúc lợi khác như: BHXH, Phụ cấp, thưởng hiệu quả, Teambuilding, YEP, laptop....",
+        "input_context": "REQUIREMENTS"
+      }
+    },
+    "test_full_it_industry_knowledge": {
+      "it_job_posting-e301aca60fd62fedeebf0e2b": {
+        "text": "Your skills and experience\n- Có bằng Đại học chính quy trở lên về chuyên ngành CNTT, Điện tử Viễn thông, Tài chính, Kinh tế\n- 3 năm kinh nghiệm trở lên trong lĩnh vực hỗ trợ dịch vụ công nghệ trong đó có 1 năm kinh nghiệm trở lên tại vị trí tương đương\n- Có kinh nghiệm về mảng Vận hành Dịch vụ Data là một lợi thế\n- Hiểu biết về lĩnh vực ngân hàng, thương mại điện tử, chăm sóc khách hàng trung thành (loyalty) là một lợi thế\n- Có kinh nghiệm trong việc vận hành và chăm sóc khách hàng, dịch vụ hỗ trợ công nghệ theo ITIL, Agile\n- Nắm vững hệ thống internet banking, thẻ, ví, Loyalty\n- Tham gia dự án sản phẩm tài chính ngan hàng liên quan\n- Có kinh nghiệm sử dụng công nghệ container (Kubenetes, docker)\n- Có kiến thức tốt và kinh nghiệm về các nền tảng và dịch vụ Cloud (AWS là lợi thế).\n- Có kiến thức về scripting languages (bash hoặc python)\n- Hiểu biết về centralized logging: Elasticsearch, Logstash, Kibana\n- Hiểu biết về quy trình Devops, CI/CD\n- Có kinh nghiệm tham gia xây dựng kiến trúc các dự án về hybrid cloud, microservices là lợi thế.\n- Có các chứng chỉ về Cloud, DevOps là lợi thế.\n- Tiếng Anh đọc hiểu tài liệu tiếng anh chuyên ngành tốt, giao tiếp tốt là một lợi thế.\n- Cẩn thận, trung thực, nhanh nhẹn\n- Kỹ năng giao tiếp, đàm phán\n- Lập kế hoạch, thực thi, quản lý công việc được giao\n- Có khả năng tổng hợp phân tích đánh giá vấn đề/yêu cầu.\n- Có khả năng đọc hiểu tài liệu bằng tiếng Anh",
+        "input_context": "REQUIREMENTS"
+      }
+    },
+    "test_jd_local_definitions_list_terms": {
+      "it_job_posting-0060c0d8cbd789347fbaec19": {
+        "text": "Your skills and experience:\nSkills required:\n- A bachelor's degree in computer science or information technology, and an accredited qualification in management consultancy, or similar.\n- 3+ years of experience with extensive experience in technical business analysis in a related industry.\n- Advanced knowledge of programming languages like SQL and system integration solutions. With a preference for backend experience to analyze data models for product design and task documentation.\n- Ability to design and maintain efficient customer portal support and feedback channels.\n- Ensuring optimal system functionality via integrated diagnostics.\n- Exceptional communication skills toward facilitating the user of new software systems.\n- Knowledge of relevant licensing and industry compliance regulations.\n- Excellent in English\n- Technical writing skills and process modeling: proficient in writing/drawing diagrams, creating technical documents.\n- Experience in data analysis to leverage insights for feature suggestions, improvements, and product ideation debates.\n- Experience in business domains such as healthcare preferred.\n- Strong negotiation skills for roadmap planning, conflict resolution, decision-making, presentations, and persuasion.\n- Ability to work on estimates and propose budgets with development team for a development requirement.",
+        "input_context": "REQUIREMENTS"
+      },
+      "vietjobs-0be829a91c49d951f77df321": {
+        "text": "5+ years of experience in data engineering (DE), data analytics (DA), or business intelligence projects. Proven skills in building and maintaining data warehouses, including data pipelines and ETL processes. Strong SQL skills and experience with data modeling, data normalization, and query optimization. Hands-on experience with BI tools such as Power BI, Tableau, or Qlik. Familiarity with cloud data platforms (e.g., Azure Data Factory, AWS Redshift, Google BigQuery). Familiarity with Bravo ERP is a plus. Excellent project management skills including planning, execution, risk control, and vendor coordination. Strong communication skills to liaise with both technical teams and business users.",
+        "input_context": "REQUIREMENTS"
+      },
+      "vietjobs-300da6477832efa07fcb2e56": {
+        "text": "Bachelor's degree in Information Technology, Computer Science, or related field. Proven experience (3+ years) in a System Administrator or similar role. Strong hands-on expertise in Microsoft 365, VMware, Active Directory, and Exchange. Familiarity with enterprise data protection tools (Veritas, Veeam) and disaster recovery strategies. Experience with infrastructure management, including server/storage, RDS, SCCM. Knowledge of cloud platforms, especially Azure and VMware replication. Experience managing physical systems such as PABX, CCTV, and access control is a plus. Good understanding of cybersecurity practices and system hardening. Relevant certifications (e.g., MCSA, VMware, Azure, Veeam) are a plus.",
+        "input_context": "REQUIREMENTS"
+      },
+      "vietjobs-a76a4abd05906a7f4e32fc7c": {
+        "text": "2 năm kinh nghiệm phát triển backend. Thành thạo ít nhất một ngôn ngữ lập trình backend như Java, Python, Node.js, PHP, Go, Ruby on Rails, v.v... Hiểu biết sâu sắc về kiến trúc hệ thống phân tán. Có kinh nghiệm làm việc với các cơ sở dữ liệu quan hệ (SQL) và NoSQL. Thành thạo các kỹ thuật thiết kế API RESTful. Có kinh nghiệm sử dụng hệ thống quản lý phiên bản như Git. Có khả năng làm việc độc lập và làm việc nhóm. Khả năng giải quyết vấn đề tốt và tư duy logic. Kỹ năng giao tiếp tốt và khả năng làm việc dưới áp lực. Có kinh nghiệm với các công cụ containerization như Docker là một lợi thế. Có kinh nghiệm với các nền tảng cloud computing như AWS, Google Cloud, Azure là một lợi thế. Có kinh nghiệm với các framework phổ biến như Spring Boot (Java), Django/Flask (Python), Express.js (Node.js) là một lợi thế.",
+        "input_context": "REQUIREMENTS"
+      }
+    },
+    "test_jd_major_contexts": [
+      {
+        "id": "it_job_posting-05d7c25728444d00f2440f5d",
+        "input": {
+          "text": "Yêu cầu công việc\n\n- Bachelor’s degree (or final-year student) in Information Technology or a related field.\n- Basic knowledge of NodeJS, RESTful API, NestJS, Java, ReactJS, and Python.\n- Experience with version control systems (e.g., Git, Gitflow, GitLab).\n- Understanding of database management systems (SQL, NoSQL, MongoDB, Redis, MySQL).\n- Familiarity with Linux, Docker, ExpressJS framework, WebSockets, and Microservices technology.\n- Intermediate English language skills (written and verbal).\n\nTại sao bạn yêu thích làm việc tại đây\n\n- Full-time internship allowance: 2.000000 VND/month and parking fee support: 400.000 VND/month.\n- Participate in company training programs (professional skills, communication skills).\n- Support for internship certification stamping (if required).\n- Opportunity to join team-building activities, internal events, and other company recreational activities.\n- Dynamic and professional working environment, with opportunities to work and learn about investment knowledge directly from industry experts in the securities sector.",
+          "input_context": "REQUIREMENTS"
+        }
+      },
+      {
+        "id": "tinix-0c058a0c0c0574981b1b36f8",
+        "input": {
+          "text": "Basic knowledge of Java/PHP, NodeJS, RESTful API, NestJS,, ReactJS, and Python Bachelor’s degree (or final- year student) in Information Technology or a related field. Intermediate English language skills (written and verbal). Familiarity with Linux, Docker, ExpressJS framework, WebSockets, and Microservices technology. Experience with version control systems (e.g., Git, Gitflow, GitLab). Understanding of database management systems (SQL, NoSQL, MongoDB, Redis, MySQL).",
+          "input_context": "REQUIREMENTS"
+        }
+      },
+      {
+        "id": "tinix-3ee3a8f443eb0b4147c5874e",
+        "input": {
+          "text": "Bachelor’s degree or up majoring in Computer Science/Information Technology or equivalent",
+          "input_context": "REQUIREMENTS"
+        }
+      },
+      {
+        "id": "tinix-1111d7239eb41adb30eedab0",
+        "input": {
+          "text": "Bachelor degree or higher with Information Technology major - At least 3 years of experience in the same position - Good English - Able to work independently",
+          "input_context": "REQUIREMENTS"
+        }
+      },
+      {
+        "id": "tinix-39f7d0735fbcf15166be287a",
+        "input": {
+          "text": "Bachelor’s degree (or final-year student) in Information Technology or a related field. Basic knowledge of NodeJS, RESTful API, NestJS, Java, ReactJS, and Python. Experience with version control systems (e.g., Git, Gitflow, GitLab). Understanding of database management systems (SQL, NoSQL, MongoDB, Redis, MySQL). Familiarity with Linux, Docker, ExpressJS framework, WebSockets, and Microservices technology. Intermediate English language skills (written and verbal). Kỹ năng yêu cầu: Git, NestJS, Cơ sở dữ liệu, SQL, NoSQL, ReactJS, Javascript, Node.js, RESTful API, Java, Python, Gitflow, GitLab, MongoDB, Redis, MySQL, Linux, Docker, ExpressJS, WebSockets, Microservices",
+          "input_context": "REQUIREMENTS"
+        }
+      }
+    ],
+    "test_jd_upper_bound_tail": {
+      "tinix-3404bfe77c9b56a61ba0ce87": {
+        "text": "Tốt nghiệp cao đẳng, đại học chuyên ngành cơ khí - Biết đọc hiểu bản vẽ và biết bóc tách khối lượng ( sẽ được hướng dẫn nếu chưa biết) - Kinh nghiệm 1 năm trở xuống - Có tinh thần trách nhiệm cao, làm việc lâu dài. - Tốt nghiệp trung cấp, cao đẳng các chuyên ngành liên quan tới cơ khí - Không yêu cầu kinh nghiệm (sẽ được công ty đào tạo) hoặc kinh nghiệm 1 năm trở xuống - Có tinh thần trách nhiệm cao, làm việc lâu dài. (Nội dung công việc sẽ nói rõ khi trao đổi trực tiếp)",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-38218492fd0e9c98469c0bc4": {
+        "text": "Tốt nghiệp cao đẳng, đại học chuyên ngành cơ khí - Biết đọc hiểu bản vẽ và biết bóc tách khối lượng ( sẽ được hướng dẫn nếu chưa biết) - Kinh nghiệm 1 năm trở xuống - Có tinh thần trách nhiệm cao, làm việc lâu dài. - Tốt nghiệp trung cấp, cao đẳng các chuyên ngành liên quan tới cơ khí - Không yêu cầu kinh nghiệm (sẽ được công ty đào tạo) hoặc kinh nghiệm 1 năm trở xuống - Có tinh thần trách nhiệm cao, làm việc lâu dài. (Nội dung công việc sẽ nói rõ khi trao đổi trực tiếp)",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-df5cbf29332ba8ca6e7205f9": {
+        "text": "Tốt nghiệp cao đẳng, đại học chuyên ngành cơ khí - Biết đọc hiểu bản vẽ và biết bóc tách khối lượng ( sẽ được hướng dẫn nếu chưa biết) - Kinh nghiệm 1 năm trở xuống - Có tinh thần trách nhiệm cao, làm việc lâu dài. - Tuổi đời dưới 30 tuổi - Tốt nghiệp trung cấp, cao đẳng, đại học các chuyên ngành liên quan tới cơ khí - Không yêu cầu kinh nghiệm ( sẽ được công ty đào tạo) hoặc kinh nghiệm 1 năm trở xuống - Có tinh thần trách nhiệm cao, làm việc lâu dài. *** Ưu tiên ứng viên có nhu cầu gắn bó lâu dài",
+        "input_context": "REQUIREMENTS"
+      }
+    },
+    "test_jd_trailing_duration": {
+      "tinix-91ba092b40a5a8704cf0e77a": {
+        "text": "Học vấn: Sinh viên năm 3, năm 4 hoặc tốt nghiệp Đại học/ Cao đẳng Chuyên ngành Công nghệ thông tin hoặc khối ngành Công nghệ -Kinh nghiệm: Không yêu cầu kinh nghiệm (được đào tạo bài bản) -Kiến thức: ✓ Có kiến thức về JAVA CORE (Backend), có kiến thức về OOP, MVC, có kiến thức làm việc với RESTful API. ✓ Sử dụng được một trong các hệ quản trị cơ sở dữ liệu: SQL SERVER, MySQL, Oracle, ... -Thái độ/ tố chất cần có: ✓ Có trách nhiệm cao trong công việc ✓ Có tinh thần cầu tiến ✓ Nhiệt tình, ham học hỏi ✓ Có tư duy logic",
+        "input_context": "REQUIREMENTS"
+      },
+      "tinix-b72b39fe3766d1739916ecdd": {
+        "text": "Học vấn: Sinh viên năm 3, năm 4 hoặc tốt nghiệp Đại học/ Cao đẳng Chuyên ngành Công nghệ thông tin hoặc khối ngành Công nghệ -Kinh nghiệm: Không yêu cầu kinh nghiệm (được đào tạo bài bản) -Kiến thức: ✓ Có kiến thức về JAVA CORE (Backend), có kiến thức về OOP, MVC, có kiến thức làm việc với RESTful API. ✓ Sử dụng được một trong các hệ quản trị cơ sở dữ liệu: SQL SERVER, MySQL, Oracle, ... -Thái độ/ tố chất cần có: ✓ Có trách nhiệm cao trong công việc ✓ Có tinh thần cầu tiến ✓ Nhiệt tình, ham học hỏi ✓ Có tư duy logic",
+        "input_context": "REQUIREMENTS"
+      }
+    },
+    "test_jd_section_recovery": {
+      "it_job_posting-fe398e204dbf40d378011fa9": {
+        "text": "Chúng tôi đang tìm kiếm Developer Flutter có ít nhất 2 năm kinh nghiệm để gia nhập đội ngũ phát triển sản phẩm lâu dài tại PickoNow. Nhân sự mới sẽ làm việc chặt chẽ với Product Owner, UI/UX Designer và các thành viên khác trong dự án để xây dựng và phát triển ứng dụng PickoNow, mang đến trải nghiệm tuyệt vời cho cộng đồng pickleball.\n\nPhát triển và bảo trì ứng dụng mobile trên nền tảng Flutter (Android/iOS).\nLàm việc với Product Owner và UI/UX Designer để hiện thực hóa giao diện người dùng.\nTích hợp API, Firebase hoặc các hệ thống backend khác.\nCải thiện hiệu suất ứng dụng, xử lý vấn đề về state management.\nKiểm tra, sửa lỗi và tối ưu ứng dụng trên nhiều thiết bị.\n\nCó tối thiểu 2 năm kinh nghiệm ở vị trí tương ứng (.NET hoặc Flutter).\nThành thạo lập trình hướng đối tượng (OOP), có hiểu biết về mô hình MVC hoặc MVVM.\nCó kinh nghiệm làm việc với các hệ thống API (RESTful API, GraphQL).\nKinh nghiệm với Git (GitHub, GitLab, hoặc Bitbucket).\nCó trách nhiệm với công việc, sẵn sàng học hỏi công nghệ mới.\nNếu biết cả .NET và Flutter là một lợi thế nhưng không bắt buộc.\nƯu tiên ứng viên có kinh nghiệm làm việc với CI/CD, Docker, Kubernetes.\n\nMức lương cạnh tranh theo năng lực.\nMôi trường làm việc năng động, chuyên nghiệp, có cơ hội thăng tiến.\nĐược làm việc với đội ngũ giàu kinh nghiệm, học hỏi và phát triển kỹ năng.\nHỗ trợ đào tạo, tham gia các khóa học nâng cao chuyên môn.\nĐược tham gia bảo hiểm và các phúc lợi theo quy định của công ty.\nChế độ thưởng theo dự án, hiệu suất làm việc.\nCơ hội làm việc trong ngành công nghệ thể thao và startup sáng tạo.",
+        "input_context": "AUTO"
+      }
+    },
+    "test_jd_leading_duration_scope": {
+      "tinix-2881bbea3244cad40d806d06": {
+        "text": "+ Tinh thần làm việc có trách nhiệm cao, hoàn thành tốt các công việc được giao + Tốt nghiệp cao đẳng chuyên ngành cầu đường + Kinh nghiệm 2 năm, có ít nhất 1 năm kinh nghiệm thi công tại công trường + Làm việc tại Dự án cải thiện môi trường nước thành phố Hồ Chí Minh + Và những yêu cầu khác sẽ được trao đổi trong lúc phỏng vấn",
+        "input_context": "REQUIREMENTS"
+      }
+    }
+  }
+}
